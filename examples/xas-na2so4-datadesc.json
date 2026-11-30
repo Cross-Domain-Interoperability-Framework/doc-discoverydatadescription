@@ -148,7 +148,7 @@
         }
       ],
       "schema:unitText": "eV",
-      "cdif:identifier": "should be URI from nexusFormat organization",
+      "schema:identifier": "should be URI from nexusFormat organization",
       "cdif:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#decimal"
       ],
@@ -179,7 +179,7 @@
       "schema:measurementTechnique": {
         "@id": "xas:Detector10cmN2"
       },
-      "cdif:identifier": "should be URI from nexusFormat organization",
+      "schema:identifier": "should be URI from nexusFormat organization",
       "cdif:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#decimal"
       ],
@@ -212,7 +212,7 @@
       "cdif:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#decimal"
       ],
-      "cdif:identifier": "should be URI from nexusFormat organization",
+      "schema:identifier": "should be URI from nexusFormat organization",
       "cdif:uses": [
         "xas:Transmitted_Intensity"
       ],
