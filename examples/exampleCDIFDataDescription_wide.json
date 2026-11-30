@@ -68,8 +68,7 @@
         "text/csv"
       ],
       "cdi:characterSet": "UTF-8",
-      "cdif:fileSize": 312,
-      "cdif:fileSizeUofM": "KB",
+      "schema:contentSize": "312 KB",
       "spdx:checksum": {
         "@type": [
           "spdx:Checksum"

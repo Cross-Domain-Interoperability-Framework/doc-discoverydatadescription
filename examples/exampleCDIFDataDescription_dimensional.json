@@ -67,8 +67,7 @@
       "schema:encodingFormat": [
         "application/x-netcdf"
       ],
-      "cdif:fileSize": 184.6,
-      "cdif:fileSizeUofM": "MB",
+      "schema:contentSize": "184.6 MB",
       "spdx:checksum": {
         "@type": [
           "spdx:Checksum"
