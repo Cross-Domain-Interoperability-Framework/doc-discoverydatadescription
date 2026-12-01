@@ -168,7 +168,7 @@
       "schema:name": "station_id",
       "schema:description": "Monitoring station identifier; unit of observation.",
       "cdif:physicalDataType": "string",
-      "cdi:intendedDataType": "https://www.w3.org/TR/xmlschema-2/#string",
+      "cdi:intendedDataType": "xsd:string",
       "cdif:role": "UnitIdentifier",
       "cdif:displayLabel": [
         "Monitoring station"
@@ -183,7 +183,7 @@
       "schema:name": "sample_date",
       "schema:description": "Date the water sample was collected.",
       "cdif:physicalDataType": "date",
-      "cdi:intendedDataType": "https://www.w3.org/TR/xmlschema-2/#date",
+      "cdi:intendedDataType": "xsd:date",
       "cdif:role": "Dimension",
       "cdif:displayLabel": [
         "Sampling date"
@@ -198,7 +198,7 @@
       "schema:name": "parameter",
       "schema:description": "Descriptor column. Each value names the measured property whose numeric reading is recorded in the value column. Permitted codes are ph, temperature, salinity, dissolved_oxygen.",
       "cdif:physicalDataType": "string",
-      "cdi:intendedDataType": "https://www.w3.org/TR/xmlschema-2/#string",
+      "cdi:intendedDataType": "xsd:string",
       "cdif:role": "Descriptor",
       "cdif:displayLabel": [
         "Parameter"
@@ -213,7 +213,7 @@
       "schema:name": "value",
       "schema:description": "Reference column. Holds the numeric value of whichever parameter is named in the descriptor column for that row.",
       "cdif:physicalDataType": "float64",
-      "cdi:intendedDataType": "https://www.w3.org/TR/xmlschema-2/#decimal",
+      "cdi:intendedDataType": "xsd:decimal",
       "cdif:role": "ReferenceVariable",
       "cdif:displayLabel": [
         "Measured value"
@@ -228,7 +228,7 @@
       "schema:name": "unit",
       "schema:description": "Reporting unit symbol for the row's value (e.g., Cel, 1, mg/L).",
       "cdif:physicalDataType": "string",
-      "cdi:intendedDataType": "https://www.w3.org/TR/xmlschema-2/#string",
+      "cdi:intendedDataType": "xsd:string",
       "cdif:role": "Attribute",
       "cdif:displayLabel": [
         "Unit of measure"
@@ -247,7 +247,7 @@
       "schema:description": "pH parameter. Rows whose descriptor column equals 'ph' record values for this variable.",
       "schema:measurementTechnique": "Glass electrode, two-point calibration",
       "cdif:physicalDataType": "float64",
-      "cdi:intendedDataType": "https://www.w3.org/TR/xmlschema-2/#decimal",
+      "cdi:intendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 14.0,
@@ -271,7 +271,7 @@
       "schema:description": "Temperature parameter. Rows whose descriptor column equals 'temperature' record values for this variable.",
       "schema:measurementTechnique": "CTD profiler",
       "cdif:physicalDataType": "float64",
-      "cdi:intendedDataType": "https://www.w3.org/TR/xmlschema-2/#decimal",
+      "cdi:intendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": -2.0,
       "schema:maxValue": 30.0,
@@ -297,7 +297,7 @@
       "schema:description": "Practical salinity parameter. Rows whose descriptor column equals 'salinity' record values for this variable.",
       "schema:measurementTechnique": "CTD profiler",
       "cdif:physicalDataType": "float64",
-      "cdi:intendedDataType": "https://www.w3.org/TR/xmlschema-2/#decimal",
+      "cdi:intendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 42.0,
@@ -321,7 +321,7 @@
       "schema:description": "Dissolved oxygen parameter. Rows whose descriptor column equals 'dissolved_oxygen' record values for this variable.",
       "schema:measurementTechnique": "Optode sensor",
       "cdif:physicalDataType": "float64",
-      "cdi:intendedDataType": "https://www.w3.org/TR/xmlschema-2/#decimal",
+      "cdi:intendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 15.0,

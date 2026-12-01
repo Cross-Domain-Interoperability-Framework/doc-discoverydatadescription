@@ -142,10 +142,10 @@
             "schema:Organization"
           ],
           "schema:additionalType": [
-            "schema:GovernmentOrganization",
-            "schema:ResearchOrganization",
-            "schema:ResearchOrganization",
-            "schema:Project"
+            {"@id": "schema:GovernmentOrganization"},
+            {"@id": "schema:ResearchOrganization"},
+            {"@id": "schema:ResearchOrganization"},
+            {"@id": "schema:Project"}
           ],
           "schema:name": "mDjEBamofgiqGBqfQGfe",
           "schema:alternateName": "TrAuXgjTOCmJVTaf",
@@ -250,7 +250,7 @@
       "schema:Organization"
     ],
     "schema:additionalType": [
-      "schema:ResearchOrganization",
+      {"@id": "schema:ResearchOrganization"},
       "university"
     ],
     "schema:name": "University of Arizona",
@@ -397,7 +397,7 @@
               "schema:Organization"
             ],
             "schema:additionalType": [
-              "schema:NGO"
+              {"@id": "schema:NGO"}
             ],
             "schema:name": "Some Data Repository",
             "schema:alternateName": "leJqYoxQIH",
@@ -774,7 +774,7 @@
       "schema:url": "http://example.com/resource?foo=bar#furlong",
       "schema:identifier": "ex:KJTFKurNFu",
       "cdif:physicalDataType": "float64",
-      "cdi:intendedDataType": "https://www.w3.org/TR/xmlschema-2/#decimal",
+      "cdi:intendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "cdif:name": [
         "RbMivCtraTmzms"
@@ -838,7 +838,7 @@
       "schema:url": "http://example.com/resource?foo=bar#stone",
       "schema:identifier": "ex:OjHgIDO",
       "cdif:physicalDataType": "float32",
-      "cdi:intendedDataType": "https://www.w3.org/TR/xmlschema-2/#float",
+      "cdi:intendedDataType": "xsd:float",
       "cdif:role": "Dimension",
       "cdif:name": [
         "jzgZCegiTFYBSmsSh"
