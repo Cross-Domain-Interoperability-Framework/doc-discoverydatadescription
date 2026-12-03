@@ -21,7 +21,7 @@ The JSON syntax is defined by the [ECMA JSON specification](https://www.ecma-in
   - [cdif:EnumerationDomain](#cdifenumerationdomain)
   - [cdif:Key](#cdifkey)
   - [cdif:SentinelValueDomain](#cdifsentinelvaluedomain)
-  - [cdif:StatisticsCollection](#cdifstatisticscollection)
+  - [cdi:StatisticsCollection](#cdistatisticscollection)
   - [cdif:SubstantiveValueDomain](#cdifsubstantivevaluedomain)
   - [cdi:InstanceVariable](#cdiinstancevariable)
   - [CdifPhysicalMapping](#cdifphysicalmapping)
@@ -90,7 +90,7 @@ The classes this document specification uses, in alphabetical order. The root `s
 |[cdif:EnumerationDomain](#cdifenumerationdomain)|`cdif:EnumerationDomain`|A codelist documented as an enumerated value domain; the value of `cdif:takesValuesFrom`.|
 |[cdif:Key](#cdifkey)|`cdif:Key`|The primary key of the dataset; the value of `cdif:has_PrimaryKey`.|
 |[cdif:SentinelValueDomain](#cdifsentinelvaluedomain)|`cdif:SentinelValueDomain`|The sentinel (missing, not-applicable) codes of a variable; the value of `cdi:takesSentinelValuesFrom`.|
-|[cdif:StatisticsCollection](#cdifstatisticscollection)|`cdif:StatisticsCollection`|A group of `cdi:Statistics` nodes; the value of `cdif:isDescribedBy_StatisticsCollection`, or an item of `cdif:statistics`.|
+|[cdi:StatisticsCollection](#cdistatisticscollection)|`cdi:StatisticsCollection`|A group of `cdi:Statistics` nodes; the value of `cdif:isDescribedBy_StatisticsCollection`, or an item of `cdif:statistics`.|
 |[cdif:SubstantiveValueDomain](#cdifsubstantivevaluedomain)|`cdif:SubstantiveValueDomain`|The valid, meaningful values of a variable; the value of `cdi:takesSubstantiveValuesFrom`.|
 |[cdi:InstanceVariable](#cdiinstancevariable)|`cdi:InstanceVariable` (with `schema:PropertyValue` or `schema:PropertyValueSpecification`)|A variable the dataset measures; the item type of `schema:variableMeasured`.|
 |[CdifPhysicalMapping](#cdifphysicalmapping)|`cdif:PhysicalMapping`, `cdif:TextMapping` or `cdif:LocatorMapping`|How one variable is realized in a distribution; an item of `cdif:hasPhysicalMapping`.|
@@ -220,7 +220,7 @@ This profile applies to description of resources that can be described using the
 |`temporalCoverage`|Optional, Repeatable|string (ISO 8601) or [time:ProperInterval](#timeproper-interval)|
 |`dqv:hasQualityMeasurement`|Optional, Repeatable|[dqv:QualityMeasurement](#dqvqualitymeasurement)|
 |`cdif:has_PrimaryKey`|Optional|[cdif:Key](#cdifkey)|
-|`cdif:statistics`|Optional, Repeatable|[cdi:Statistics](#cdistatistics), [cdi:CategoryStatistics](#cdicategorystatistics), or [cdif:StatisticsCollection](#cdifstatisticscollection); inline or `@id`-reference|
+|`cdif:statistics`|Optional, Repeatable|[cdi:Statistics](#cdistatistics), [cdi:CategoryStatistics](#cdicategorystatistics), or [cdi:StatisticsCollection](#cdistatisticscollection); inline or `@id`-reference|
 
 **Required Properties from cdif Core profile** <a id="required-properties-from-cdif-core-profile"></a>
 
@@ -439,8 +439,8 @@ This profile applies to description of resources that can be described using the
 ### cdif:statistics
 
 * **Cardinality:** Optional, Repeatable
-* **Content:** [cdi:Statistics](#cdistatistics), [cdi:CategoryStatistics](#cdicategorystatistics), or [cdif:StatisticsCollection](#cdifstatisticscollection); inline or `@id`-reference
-* **Description:** Summary statistics describing the dataset's values. Each entry is a `cdi:Statistics` bundle (one or more Statistic value objects, optionally weighted by an InstanceVariable, optionally broken down by Category), a `cdi:CategoryStatistics` (per-category statistics), or a `cdif:StatisticsCollection` (groups multiple Statistics nodes and records which InstanceVariables they index). Either inline a node here, or use an `@id`-reference to one declared elsewhere in the document.
+* **Content:** [cdi:Statistics](#cdistatistics), [cdi:CategoryStatistics](#cdicategorystatistics), or [cdi:StatisticsCollection](#cdistatisticscollection); inline or `@id`-reference
+* **Description:** Summary statistics describing the dataset's values. Each entry is a `cdi:Statistics` bundle (one or more Statistic value objects, optionally weighted by an InstanceVariable, optionally broken down by Category), a `cdi:CategoryStatistics` (per-category statistics), or a `cdi:StatisticsCollection` (groups multiple Statistics nodes and records which InstanceVariables they index). Either inline a node here, or use an `@id`-reference to one declared elsewhere in the document.
 
 ## cdi:Category
 
@@ -723,7 +723,7 @@ The set of sentinel (missing / not-applicable / refusal / etc.) codes for an Ins
 * **Content:** [xsdDataType](#xsddatatype)
 * **Description:** One or more XSD data type tokens recommended for values from this domain. Required if `cdif:takesValuesFrom` is not provided; a SubstantiveValueDomain node MUST carry at least one of `cdif:takesValuesFrom` or `cdif:recommendedDataType`.
 
-## cdif:StatisticsCollection
+## cdi:StatisticsCollection
 
 [^ Back to TOC](#table-of-contents)
 
@@ -747,7 +747,7 @@ Groups one or more `cdi:Statistics` nodes. A typical use is a dataset-level coll
 
 * **Cardinality:** Required, Repeatable
 * **Content:** string.uri
-* **Description:** MUST include `cdif:StatisticsCollection`.
+* **Description:** MUST include `cdi:StatisticsCollection`.
 
 ### **cdif:has_Statistics**
 
@@ -828,7 +828,7 @@ A `schema:variableMeasured` item at the Data Description level is a CDIF profile
 |`cdif:role`|Optional|string (controlled-vocabulary entry)|
 |`cdif:simpleUnitOfMeasure`|Optional|string, [DefinedTerm](#defined-term), or [skos:Concept](#skosconcept)|
 |`cdif:uses_Concept`|Optional, Repeatable|Array of [cdifConceptOrTermOrString](#cdifconceptortermorstring): string, [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept|
-|`cdif:isDescribedBy_StatisticsCollection`|Optional|[cdif:StatisticsCollection](#cdifstatisticscollection) or [object reference](#object-reference)|
+|`cdif:isDescribedBy_StatisticsCollection`|Optional|[cdi:StatisticsCollection](#cdistatisticscollection) or [object reference](#object-reference)|
 |`cdif:function`|Optional, Repeatable|Array of [cdifConceptOrTermOrString](#cdifconceptortermorstring): string, [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept|
 |`cdif:platformType`|Optional|[cdifConceptOrTermOrString](#cdifconceptortermorstring): string, [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept|
 |`cdif:source`|Optional|[object reference](#object-reference) or string|
@@ -882,7 +882,7 @@ A `schema:variableMeasured` item at the Data Description level is a CDIF profile
 ### **cdif:isDescribedBy_StatisticsCollection**
 
 * **Cardinality:** Optional
-* **Content:** [cdif:StatisticsCollection](#cdifstatisticscollection) or [object reference](#object-reference)
+* **Content:** [cdi:StatisticsCollection](#cdistatisticscollection) or [object reference](#object-reference)
 * **Description:** The StatisticsCollection holding summary / category statistics for this InstanceVariable (InstanceVariable.isDescribedBy). `cdif:` namespaced and target-suffixed because the DDI-CDI `isDescribedBy` association is polymorphic.
 
 ### **cdif:function**
