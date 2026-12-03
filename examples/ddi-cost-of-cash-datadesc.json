@@ -1016,6 +1016,7 @@
         "schema:DataDownload",
         "cdi:TabularTextDataSet"
       ],
+      "cdi:isDelimited": true,
       "schema:name": "country-public.tab",
       "schema:contentUrl": "https://dataverse.harvard.edu/api/access/datafile/7101636",
       "schema:encodingFormat": [
@@ -1130,6 +1131,7 @@
         "schema:DataDownload",
         "cdi:TabularTextDataSet"
       ],
+      "cdi:isDelimited": true,
       "schema:name": "lab-public.tab",
       "schema:contentUrl": "https://dataverse.harvard.edu/api/access/datafile/7101635",
       "schema:encodingFormat": [
@@ -1356,6 +1358,7 @@
         "schema:DataDownload",
         "cdi:TabularTextDataSet"
       ],
+      "cdi:isDelimited": true,
       "schema:name": "survey-public.tab",
       "schema:contentUrl": "https://dataverse.harvard.edu/api/access/datafile/7101637",
       "schema:encodingFormat": [

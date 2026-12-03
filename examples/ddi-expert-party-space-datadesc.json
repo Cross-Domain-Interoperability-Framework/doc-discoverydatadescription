@@ -801,6 +801,7 @@
         "schema:DataDownload",
         "cdi:TabularTextDataSet"
       ],
+      "cdi:isDelimited": true,
       "schema:name": "Stata.tab",
       "schema:contentUrl": "https://dataverse.harvard.edu/api/access/datafile/113990",
       "schema:encodingFormat": [
@@ -1043,6 +1044,7 @@
         "schema:DataDownload",
         "cdi:TabularTextDataSet"
       ],
+      "cdi:isDelimited": true,
       "schema:name": "Survey data.tab",
       "schema:contentUrl": "https://dataverse.harvard.edu/api/access/datafile/655002",
       "schema:encodingFormat": [

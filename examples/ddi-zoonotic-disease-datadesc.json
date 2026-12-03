@@ -142,6 +142,7 @@
         "schema:DataDownload",
         "cdi:TabularTextDataSet"
       ],
+      "cdi:isDelimited": true,
       "schema:name": "0727 zion data.tab",
       "schema:contentUrl": "https://dataverse.harvard.edu/api/access/datafile/10407725",
       "schema:encodingFormat": [

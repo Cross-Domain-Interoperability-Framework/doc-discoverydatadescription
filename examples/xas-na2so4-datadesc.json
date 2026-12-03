@@ -49,6 +49,7 @@
         "schema:DataDownload",
         "cdi:TabularTextDataSet"
       ],
+      "cdi:isDelimited": true,
       "schema:contentUrl": "https://raw.githubusercontent.com/XraySpectroscopy/XASDataLibrary/master/data/Se/Se_Na2SeO4_rt_01.xdi",
       "schema:description": "Distribution = PhysicalDataSet text file conformant with XDI specification",
       "schema:contentSize": "18789",
@@ -149,9 +150,7 @@
       ],
       "schema:unitText": "eV",
       "schema:identifier": "should be URI from nexusFormat organization",
-      "cdif:physicalDataType": [
-        "https://www.w3.org/TR/xmlschema-2/#decimal"
-      ],
+      "cdif:physicalDataType": "https://www.w3.org/TR/xmlschema-2/#decimal",
       "cdi:simpleUnitOfMeasure": "eV",
       "cdif:uses": [
         "xas:Monochromator_Energy"
@@ -180,9 +179,7 @@
         "@id": "xas:Detector10cmN2"
       },
       "schema:identifier": "should be URI from nexusFormat organization",
-      "cdif:physicalDataType": [
-        "https://www.w3.org/TR/xmlschema-2/#decimal"
-      ],
+      "cdif:physicalDataType": "https://www.w3.org/TR/xmlschema-2/#decimal",
       "cdif:uses": [
         "xas:Incident_Intensity"
       ],
@@ -209,9 +206,7 @@
       "schema:measurementTechnique": {
         "@id": "xas:Detector10cmN2"
       },
-      "cdif:physicalDataType": [
-        "https://www.w3.org/TR/xmlschema-2/#decimal"
-      ],
+      "cdif:physicalDataType": "https://www.w3.org/TR/xmlschema-2/#decimal",
       "schema:identifier": "should be URI from nexusFormat organization",
       "cdif:uses": [
         "xas:Transmitted_Intensity"

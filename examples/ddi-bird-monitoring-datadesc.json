@@ -1036,6 +1036,7 @@
         "schema:DataDownload",
         "cdi:TabularTextDataSet"
       ],
+      "cdi:isDelimited": true,
       "schema:name": "Latta_et_al_mistnet_long.tab",
       "schema:contentUrl": "https://dataverse.harvard.edu/api/access/datafile/3017278",
       "schema:encodingFormat": [
@@ -1318,6 +1319,7 @@
         "schema:DataDownload",
         "cdi:TabularTextDataSet"
       ],
+      "cdi:isDelimited": true,
       "schema:name": "Latta_et_al_mistnet_wide.tab",
       "schema:contentUrl": "https://dataverse.harvard.edu/api/access/datafile/3017281",
       "schema:encodingFormat": [
@@ -1664,6 +1666,7 @@
         "schema:DataDownload",
         "cdi:TabularTextDataSet"
       ],
+      "cdi:isDelimited": true,
       "schema:name": "Latta_et_al_mistnet_wide_README.tab",
       "schema:contentUrl": "https://dataverse.harvard.edu/api/access/datafile/3017276",
       "schema:encodingFormat": [
@@ -1706,6 +1709,7 @@
         "schema:DataDownload",
         "cdi:TabularTextDataSet"
       ],
+      "cdi:isDelimited": true,
       "schema:name": "Latta_et_al_point_counts_long.tab",
       "schema:contentUrl": "https://dataverse.harvard.edu/api/access/datafile/3017279",
       "schema:encodingFormat": [
@@ -1772,6 +1776,7 @@
         "schema:DataDownload",
         "cdi:TabularTextDataSet"
       ],
+      "cdi:isDelimited": true,
       "schema:name": "Latta_et_al_species_codes_for_spp_with_sig_trends.tab",
       "schema:contentUrl": "https://dataverse.harvard.edu/api/access/datafile/3017277",
       "schema:encodingFormat": [
