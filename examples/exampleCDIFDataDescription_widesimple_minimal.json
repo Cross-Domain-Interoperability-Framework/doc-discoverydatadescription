@@ -28,6 +28,7 @@
       "schema:encodingFormat": [
         "text/csv"
       ],
+      "cdi:isDelimited": true,
       "cdif:hasPhysicalMapping": [
         {
           "cdif:index": 0,

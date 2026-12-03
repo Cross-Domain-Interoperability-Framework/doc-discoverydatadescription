@@ -220,7 +220,7 @@
         "pH"
       ],
       "cdif:simpleUnitOfMeasure": "1",
-      "cdif:uses": [
+      "cdif:uses_Concept": [
         {
           "@id": "http://vocab.nerc.ac.uk/collection/P01/current/PHXXZZXX/"
         }
@@ -270,7 +270,7 @@
         "Practical salinity"
       ],
       "cdif:simpleUnitOfMeasure": "1",
-      "cdif:uses": [
+      "cdif:uses_Concept": [
         {
           "@id": "http://vocab.nerc.ac.uk/collection/P01/current/PSALST01/"
         }
@@ -303,7 +303,7 @@
       "cdif:simpleUnitOfMeasure": "mg/L"
     }
   ],
-  "cdif:hasPrimaryKey": {
+  "cdif:has_PrimaryKey": {
     "@type": [
       "cdif:Key"
     ],

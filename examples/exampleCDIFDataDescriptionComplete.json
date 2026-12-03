@@ -467,7 +467,7 @@
       "schema:description": "Source archive for the hourly inputs to this dataset."
     }
   ],
-  "cdif:hasPrimaryKey": {
+  "cdif:has_PrimaryKey": {
     "@id": "ex:key/airtemp-flg-2024",
     "@type": [
       "cdif:Key"
@@ -533,7 +533,7 @@
       "cdif:function": [
         "temporalDesignation"
       ],
-      "cdif:uses": [
+      "cdif:uses_Concept": [
         {
           "@type": [
             "schema:DefinedTerm"
@@ -580,7 +580,7 @@
       },
       "cdif:platformType": "R statistical environment, v4.3",
       "cdif:source": "Aggregated from NOAA ISD hourly air temperature.",
-      "cdif:uses": [
+      "cdif:uses_Concept": [
         {
           "@type": [
             "schema:DefinedTerm"
@@ -685,7 +685,7 @@
         "@type": [
           "cdif:SubstantiveValueDomain"
         ],
-        "cdif:displayLabel": "Air temperature in degrees Celsius",
+        "cdif:displayLabel": ["Air temperature in degrees Celsius"],
         "cdif:recommendedDataType": [
           "xsd:decimal"
         ],
@@ -719,7 +719,7 @@
           "@type": [
             "cdif:SentinelValueDomain"
           ],
-          "cdif:displayLabel": "Missing-value codes for temperature",
+          "cdif:displayLabel": ["Missing-value codes for temperature"],
           "cdif:recommendedDataType": [
             "xsd:string"
           ],
@@ -830,7 +830,7 @@
         "@type": [
           "cdif:SubstantiveValueDomain"
         ],
-        "cdif:displayLabel": "QC flag codes",
+        "cdif:displayLabel": ["QC flag codes"],
         "cdif:recommendedDataType": [
           "xsd:string"
         ],

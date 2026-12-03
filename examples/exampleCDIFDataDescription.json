@@ -791,7 +791,7 @@
         "schema:inDefinedTermSet": "http://qudt.org/vocab/unit/"
       },
       "cdi:simpleUnitOfMeasure": "Cel",
-      "cdif:uses": [
+      "cdif:uses_Concept": [
         {
           "@id": "http://vocab.nerc.ac.uk/collection/P01/current/TEMPST01/"
         }
@@ -888,9 +888,7 @@
           "sf:Polygon"
         ],
         "geosparql:asWKT": {
-          "@type": [
-            "geosparql:wktLiteral"
-          ],
+          "@type": "geosparql:wktLiteral",
           "@value": "POLYGON((-71 41,-65 41,-65 45,-71 45,-71 41))"
         },
         "geosparql:crs": {
@@ -964,14 +962,7 @@
       "dqv:isMeasurementOf": {
         "@id": "https://example.org/quality/temperatureAccuracy"
       },
-      "dqv:value": {
-        "@type": [
-          "schema:DefinedTerm"
-        ],
-        "schema:name": "high accuracy",
-        "schema:identifier": "https://example.org/quality/levels/high",
-        "schema:termCode": "HIGH"
-      }
+      "dqv:value": "high accuracy"
     },
     {
       "@type": [
