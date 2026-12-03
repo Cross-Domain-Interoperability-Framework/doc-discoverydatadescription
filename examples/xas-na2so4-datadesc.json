@@ -152,7 +152,7 @@
       "schema:identifier": "should be URI from nexusFormat organization",
       "cdif:physicalDataType": "https://www.w3.org/TR/xmlschema-2/#decimal",
       "cdi:simpleUnitOfMeasure": "eV",
-      "cdif:uses": [
+      "cdif:uses_Concept": [
         "xas:Monochromator_Energy"
       ],
       "cdif:name": "energy",
@@ -180,7 +180,7 @@
       },
       "schema:identifier": "should be URI from nexusFormat organization",
       "cdif:physicalDataType": "https://www.w3.org/TR/xmlschema-2/#decimal",
-      "cdif:uses": [
+      "cdif:uses_Concept": [
         "xas:Incident_Intensity"
       ],
       "cdif:name": "i0",
@@ -208,7 +208,7 @@
       },
       "cdif:physicalDataType": "https://www.w3.org/TR/xmlschema-2/#decimal",
       "schema:identifier": "should be URI from nexusFormat organization",
-      "cdif:uses": [
+      "cdif:uses_Concept": [
         "xas:Transmitted_Intensity"
       ],
       "cdif:name": "itrans",

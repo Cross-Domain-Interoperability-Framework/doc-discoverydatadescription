@@ -14,7 +14,7 @@ Repository for the CDIF Data Description profile — extends the Discovery profi
 The Data Description profile composes cdifCore + Discovery's variable / coverage / quality properties + additional Data-Description-only constraints:
 
 - **`schema:variableMeasured`** items must have `@id` and `@type` including `cdi:InstanceVariable`, extended with the full DDI-CDI InstanceVariable / RepresentedVariable property set. See the [InstanceVariable across CDIF profiles](CDIFDataDescriptionImplementationGuide.md#variablemeasured) note in the IG for what Discovery, DataDescription, and DataStructure each carry. Key Data-Description-level properties:
-  - `cdif:physicalDataType`, `cdif:role`, `cdif:simpleUnitOfMeasure`, `cdif:uses`
+  - `cdif:physicalDataType`, `cdif:role`, `cdif:simpleUnitOfMeasure`, `cdif:uses_Concept`
   - `cdi:function`, `cdi:platformType`, `cdi:source`, `cdi:hasIntendedDataType`, `cdi:describedUnitOfMeasure`, `cdi:qualifies`
   - **Value-domain links** (added at the DataDescription profile level, not on the base InstanceVariable): `cdi:takesSentinelValuesFrom` (→ `cdif:SentinelValueDomain` only), `cdi:takesSubstantiveValuesFrom` (→ `cdif:SubstantiveValueDomain` only). Each value-domain node carries either an enumerated `cdif:takesValuesFrom` list (a `cdif:EnumerationDomain` referencing a SKOS scheme) or one or more `cdif:recommendedDataType` XSD type tokens.
   - **Per-variable summary statistics**: `cdif:isDescribedBy_StatisticsCollection` → `cdif:StatisticsCollection` (groups one or more `cdi:Statistics` nodes, indexed by InstanceVariables).
