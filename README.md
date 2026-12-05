@@ -4,7 +4,7 @@ Repository for the CDIF Data Description profile — extends the Discovery profi
 
 ## Specification
 
-- **[CDIFDataDescriptionImplementationGuide.md](CDIFDataDescriptionImplementationGuide.md)** — Implementation guide (Markdown source; companion **.docx** regenerated via pandoc with `--reference-doc` to preserve Word styles)
+- **[CDIFDataDescriptionImplementationGuide.md](CDIFDataDescriptionImplementationGuide.md)** — Implementation guide
 - **[CDIFDataDescriptionProfileStructuredSchema.json](CDIFDataDescriptionProfileStructuredSchema.json)** — JSON Schema for validation (synced from `metadataBuildingBlocks/_sources/profiles/cdifProfiles/CDIFDataDescriptionProfile/resolvedSchema.json`)
 - **[CDIFDataDescription-frame.jsonld](CDIFDataDescription-frame.jsonld)** — JSON-LD frame used by `FrameAndValidate.py`
 - **[dataDescriptionRules.shacl](dataDescriptionRules.shacl)** — Merged SHACL validation shapes (synced from `metadataBuildingBlocks` — see [Merged SHACL section](#shacl-validation) below)
