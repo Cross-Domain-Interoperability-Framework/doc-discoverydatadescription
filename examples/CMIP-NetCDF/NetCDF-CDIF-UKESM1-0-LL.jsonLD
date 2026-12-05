@@ -160,7 +160,7 @@
       "cdif:physicalDataType": "https://www.w3.org/TR/xmlschema-2/#decimal",
       "cdif:uses_Concept": [
         {
-          "@id": "esfg:relative_humidityConcept"
+          "@id": "esgf:relative_humidityConcept"
         }
       ],
       "schema:alternateName": [
@@ -169,7 +169,7 @@
       "schema:description": "The relative humidity with respect to liquid water for T> 0 C, and with respect to ice for T<0 C.Monitor intensity",
       "schema:name": "relative_humidity",
       "schema:propertyID": [
-        "esfg:relative_humidityConcept"
+        "esgf:relative_humidityConcept"
       ],
       "schema:unitText": "percent"
     },
