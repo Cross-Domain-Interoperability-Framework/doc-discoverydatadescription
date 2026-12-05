@@ -131,7 +131,7 @@
       "cdi:name": "T",
       "cdif:physicalDataType": "https://www.w3.org/TR/xmlschema-2/#decimal",
       "cdif:simpleUnitOfMeasure": "day",
-      "cdif:uses": [
+      "cdif:uses_Concept": [
         {
           "@id": "esgf:timeConcept"
         }
@@ -158,7 +158,7 @@
       "cdif:displayLabel": "relative humidity",
       "schema:identifier": "http://purl.obolibrary.org/obo/AGRO_00000637",
       "cdif:physicalDataType": "https://www.w3.org/TR/xmlschema-2/#decimal",
-      "cdif:uses": [
+      "cdif:uses_Concept": [
         {
           "@id": "esfg:relative_humidityConcept"
         }
@@ -206,7 +206,7 @@
       "schema:identifier": "",
       "cdi:name": "latitude",
       "cdif:physicalDataType": "https://www.w3.org/TR/xmlschema-2/#decimal",
-      "cdif:uses": [
+      "cdif:uses_Concept": [
         {
           "@id": "esgf:latitudeConcept"
         }
@@ -233,7 +233,7 @@
       "schema:identifier": "",
       "cdi:name": "longitude",
       "cdif:physicalDataType": "https://www.w3.org/TR/xmlschema-2/#decimal",
-      "cdif:uses": [
+      "cdif:uses_Concept": [
         {
           "@id": "esgf:longitudeConcept"
         }

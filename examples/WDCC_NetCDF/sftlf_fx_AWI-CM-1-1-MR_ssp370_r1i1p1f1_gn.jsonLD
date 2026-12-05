@@ -139,7 +139,7 @@
       "schema:identifier": "",
       "cdi:name": "sftlf",
       "cdif:physicalDataType": "https://www.w3.org/TR/xmlschema-2/#decimal",
-      "cdif:uses": [
+      "cdif:uses_Concept": [
         {
           "@id": "land_area_fractionConcept"
         }
@@ -164,7 +164,7 @@
       "schema:identifier": "",
       "cdi:name": "latitude",
       "cdif:physicalDataType": "https://www.w3.org/TR/xmlschema-2/#decimal",
-      "cdif:uses": [
+      "cdif:uses_Concept": [
         {
           "@id": "esgf:latitudeConcept"
         }
@@ -191,7 +191,7 @@
       "schema:identifier": "",
       "cdi:name": "longitude",
       "cdif:physicalDataType": "https://www.w3.org/TR/xmlschema-2/#decimal",
-      "cdif:uses": [
+      "cdif:uses_Concept": [
         {
           "@id": "esgf:longitudeConcept"
         }
