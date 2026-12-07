@@ -70,7 +70,7 @@
     "@type": [
       "schema:PropertyValue"
     ],
-    "schema:propertyID": "https://doi.org/10.17487/RFC3650",
+    "schema:propertyID": {"@id": "https://doi.org/10.17487/RFC3650"},
     "schema:url": "https://hdl.handle.net/21.14100/a3e747b3-4aaf-4726-b21e-1f69860cff4c",
     "schema:value": "hdl:21.14100/a3e747b3-4aaf-4726-b21e-1f69860cff4c"
   },
@@ -144,7 +144,7 @@
       "schema:minValue": 252015,
       "schema:name": "Time, days since 1850-01-01",
       "schema:propertyID": [
-        "esgf:timeConcept"
+        {"@id": "esgf:timeConcept"}
       ],
       "schema:unitText": "day"
     },
@@ -169,7 +169,7 @@
       "schema:description": "The relative humidity with respect to liquid water for T> 0 C, and with respect to ice for T<0 C.Monitor intensity",
       "schema:name": "relative_humidity",
       "schema:propertyID": [
-        "esgf:relative_humidityConcept"
+        {"@id": "esgf:relative_humidityConcept"}
       ],
       "schema:unitText": "percent"
     },
@@ -192,7 +192,7 @@
       "schema:description": "Air pressure as a proxy for vertical position in the atmosphere. Highest value is at Earth Surface. The values for this dimension are an enumeration of 19 standard (CF) pressure values used in CMIP models",
       "schema:name": "plev",
       "schema:propertyID": [
-        "esgf:pressureConcept"
+        {"@id": "esgf:pressureConcept"}
       ],
       "schema:unitText": "Pascals"
     },
@@ -219,7 +219,7 @@
       "schema:minValue": -89.375,
       "schema:name": "latitude",
       "schema:propertyID": [
-        "esgf:latitudeConcept"
+        {"@id": "esgf:latitudeConcept"}
       ],
       "schema:unitText": "degree"
     },
@@ -246,7 +246,7 @@
       "schema:minValue": 0.9375,
       "schema:name": "longitude",
       "schema:propertyID": [
-        "esgf:longitudeConcept"
+        {"@id": "esgf:longitudeConcept"}
       ],
       "schema:unitText": "degree"
     }

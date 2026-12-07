@@ -198,7 +198,7 @@
       ],
       "schema:description": "Identifier for a single constituent analysis result; unique in scope of NWIS.",
       "schema:propertyID": [
-        "http://www.opengis.net/def/nil/OGC/0/missing"
+        {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
       "cdi:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#string"
@@ -219,7 +219,7 @@
       ],
       "schema:description": "Numeric result value for the individual analyte indicated by the value in the Characteristic column.",
       "schema:propertyID": [
-        "http://www.opengis.net/def/nil/OGC/0/missing"
+        {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
       "schema:minValue": 0.01,
       "schema:maxValue": 14.07,
@@ -242,7 +242,7 @@
       ],
       "schema:description": "String indicating units of measure for the reported analysis result.",
       "schema:propertyID": [
-        "http://www.opengis.net/def/nil/OGC/0/missing"
+        {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
       "cdi:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#string"
@@ -263,7 +263,7 @@
       ],
       "schema:description": "Name of the analyte for which the result is reported in the ResultMeasureValue column. This is the descriptor variable that identifies which nutrient species was measured in each row.",
       "schema:propertyID": [
-        "http://www.opengis.net/def/nil/OGC/0/missing"
+        {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
       "cdi:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#string"
@@ -284,7 +284,7 @@
       ],
       "schema:description": "Resolvable URI that identifies the property measured for this analyte.",
       "schema:propertyID": [
-        "http://www.opengis.net/def/nil/OGC/0/missing"
+        {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
       "cdi:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#anyURI"
@@ -305,7 +305,7 @@
       ],
       "schema:description": "String that identifies a sampling and analysis activity, unique in scope of NWIS.",
       "schema:propertyID": [
-        "http://www.opengis.net/def/nil/OGC/0/missing"
+        {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
       "cdi:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#string"
@@ -326,7 +326,7 @@
       ],
       "schema:description": "Date and time that the analyzed sample was collected.",
       "schema:propertyID": [
-        "http://www.opengis.net/def/nil/OGC/0/missing"
+        {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
       "cdi:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#dateTime"
@@ -347,7 +347,7 @@
       ],
       "schema:description": "Name of the project that sponsored the sampling and analysis activity.",
       "schema:propertyID": [
-        "http://www.opengis.net/def/nil/OGC/0/missing"
+        {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
       "cdi:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#string"
@@ -368,7 +368,7 @@
       ],
       "schema:description": "Name of organization responsible for the sampling and analysis event.",
       "schema:propertyID": [
-        "http://www.opengis.net/def/nil/OGC/0/missing"
+        {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
       "cdi:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#string"
@@ -389,7 +389,7 @@
       ],
       "schema:description": "Identifier for the monitoring location; for groundwater this is a well identifier.",
       "schema:propertyID": [
-        "http://www.opengis.net/def/nil/OGC/0/missing"
+        {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
       "cdi:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#string"
@@ -410,7 +410,7 @@
       ],
       "schema:description": "Latitude of sampled feature (monitoring location) in decimal degrees, WGS84.",
       "schema:propertyID": [
-        "http://www.opengis.net/def/nil/OGC/0/missing"
+        {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
       "cdi:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#decimal"
@@ -431,7 +431,7 @@
       ],
       "schema:description": "Longitude of sampled feature (monitoring location) in decimal degrees east, WGS84.",
       "schema:propertyID": [
-        "http://www.opengis.net/def/nil/OGC/0/missing"
+        {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
       "cdi:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#decimal"
@@ -452,7 +452,7 @@
       ],
       "schema:description": "Collection method, a property of the sampling activity.",
       "schema:propertyID": [
-        "http://www.opengis.net/def/nil/OGC/0/missing"
+        {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
       "cdi:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#string"
@@ -473,7 +473,7 @@
       ],
       "schema:description": "Part of the original sample that was analyzed (e.g. Dissolved, Total).",
       "schema:propertyID": [
-        "http://www.opengis.net/def/nil/OGC/0/missing"
+        {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
       "cdi:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#string"
@@ -494,7 +494,7 @@
       ],
       "schema:description": "Flag indicating if the result is direct from measurement (Actual) or estimated based on other factors (Estimated).",
       "schema:propertyID": [
-        "http://www.opengis.net/def/nil/OGC/0/missing"
+        {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
       "cdi:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#string"
@@ -515,7 +515,7 @@
       ],
       "schema:description": "Free text for additional information to qualify the result value.",
       "schema:propertyID": [
-        "http://www.opengis.net/def/nil/OGC/0/missing"
+        {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
       "cdi:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#string"
@@ -536,7 +536,7 @@
       ],
       "schema:description": "Depth in well from which sample was taken, in feet.",
       "schema:propertyID": [
-        "http://www.opengis.net/def/nil/OGC/0/missing"
+        {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
       "cdi:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#decimal"
@@ -558,7 +558,7 @@
       ],
       "schema:description": "Analytical method used to determine concentration of analyte in sample. Prefix is organization defining the method.",
       "schema:propertyID": [
-        "http://www.opengis.net/def/nil/OGC/0/missing"
+        {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
       "cdi:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#string"
@@ -579,7 +579,7 @@
       ],
       "schema:description": "Text label for analytical method used to determine concentration of analyte in sample. One-to-one mapping with ResultAnalyticalMethod.",
       "schema:propertyID": [
-        "http://www.opengis.net/def/nil/OGC/0/missing"
+        {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
       "cdi:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#string"
@@ -600,7 +600,7 @@
       ],
       "schema:description": "Date of last update to this record.",
       "schema:propertyID": [
-        "http://www.opengis.net/def/nil/OGC/0/missing"
+        {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
       "cdi:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#date"
@@ -618,7 +618,7 @@
       "schema:name": "Nitrogen",
       "schema:description": "Nitrogen concentration in water sample.",
       "schema:propertyID": [
-        "http://www.opengis.net/def/nil/OGC/0/missing"
+        {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
       "cdi:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#decimal"
@@ -636,7 +636,7 @@
       "schema:name": "Nitrate",
       "schema:description": "Nitrate concentration in water sample.",
       "schema:propertyID": [
-        "http://www.opengis.net/def/nil/OGC/0/missing"
+        {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
       "cdi:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#decimal"
@@ -654,7 +654,7 @@
       "schema:name": "Ammonia and ammonium as N",
       "schema:description": "Ammonia and ammonium as nitrogen (N) concentration in water sample.",
       "schema:propertyID": [
-        "http://www.opengis.net/def/nil/OGC/0/missing"
+        {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
       "cdi:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#decimal"
@@ -672,7 +672,7 @@
       "schema:name": "Orthophosphate as P",
       "schema:description": "Orthophosphate as phosphorus (P) concentration in water sample.",
       "schema:propertyID": [
-        "http://www.opengis.net/def/nil/OGC/0/missing"
+        {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
       "cdi:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#decimal"
@@ -690,7 +690,7 @@
       "schema:name": "Phosphorus",
       "schema:description": "Phosphorus concentration in water sample.",
       "schema:propertyID": [
-        "http://www.opengis.net/def/nil/OGC/0/missing"
+        {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
       "cdi:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#decimal"

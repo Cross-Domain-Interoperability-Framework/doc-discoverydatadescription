@@ -117,7 +117,7 @@
         "@type": [
           "schema:PropertyValue"
         ],
-        "schema:propertyID": "http://www.opengis.net/def/nil/OGC/0/missing",
+        "schema:propertyID": {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"},
         "schema:url": "http://sweetontology.net/matrElement/Selenium"
       },
       "schema:inDefinedTermSet": "http://sweetontology.net/matrElement"

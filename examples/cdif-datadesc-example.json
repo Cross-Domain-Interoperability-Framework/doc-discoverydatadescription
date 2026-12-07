@@ -25,7 +25,7 @@
     "@type": [
       "schema:PropertyValue"
     ],
-    "schema:propertyID": "https://registry.identifiers.org/registry/doi",
+    "schema:propertyID": {"@id": "https://registry.identifiers.org/registry/doi"},
     "schema:value": "10.5281/zenodo.example.8834521",
     "schema:url": "https://doi.org/10.5281/zenodo.example.8834521"
   },
@@ -34,7 +34,7 @@
       "@type": [
         "schema:PropertyValue"
       ],
-      "schema:propertyID": "https://www.earthchem.org/ecl",
+      "schema:propertyID": {"@id": "https://www.earthchem.org/ecl"},
       "schema:value": "ecl:2024-0847"
     }
   ],
@@ -92,7 +92,7 @@
         "@type": [
           "schema:PropertyValue"
         ],
-        "schema:propertyID": "https://gcmd.earthdata.nasa.gov/kms",
+        "schema:propertyID": {"@id": "https://gcmd.earthdata.nasa.gov/kms"},
         "schema:value": "EARTH SCIENCE > SOLID EARTH > GEOCHEMISTRY",
         "schema:url": "https://gcmd.earthdata.nasa.gov/kms/concept/6e7e53db-e596-4a98-be2f-392690684be6"
       },
@@ -108,7 +108,7 @@
         "@type": [
           "schema:PropertyValue"
         ],
-        "schema:propertyID": "https://www.wikidata.org/wiki/Property:P279",
+        "schema:propertyID": {"@id": "https://www.wikidata.org/wiki/Property:P279"},
         "schema:value": "Q190643",
         "schema:url": "https://www.wikidata.org/wiki/Q190643"
       },
@@ -134,7 +134,7 @@
             "@type": [
               "schema:PropertyValue"
             ],
-            "schema:propertyID": "https://registry.identifiers.org/registry/ror",
+            "schema:propertyID": {"@id": "https://registry.identifiers.org/registry/ror"},
             "schema:value": "00cvxb145",
             "schema:url": "https://ror.org/00cvxb145"
           }
@@ -201,7 +201,7 @@
       "schema:Organization"
     ],
     "schema:additionalType": [
-      "schema:ResearchOrganization"
+      {"@id": "schema:ResearchOrganization"}
     ],
     "schema:name": "University of Arizona",
     "schema:alternateName": "UAz",
@@ -210,7 +210,7 @@
       "@type": [
         "schema:PropertyValue"
       ],
-      "schema:propertyID": "https://registry.identifiers.org/registry/ror",
+      "schema:propertyID": {"@id": "https://registry.identifiers.org/registry/ror"},
       "schema:value": "03m2x1q45",
       "schema:url": "https://ror.org/03m2x1q45"
     }
@@ -239,7 +239,7 @@
         "@type": [
           "schema:PropertyValue"
         ],
-        "schema:propertyID": "https://orcid.org",
+        "schema:propertyID": {"@id": "https://orcid.org"},
         "schema:value": "0000-0001-6113-5417",
         "schema:url": "https://orcid.org/0000-0001-6113-5417"
       }
@@ -254,7 +254,7 @@
         "@type": [
           "schema:PropertyValue"
         ],
-        "schema:propertyID": "https://www.nsf.gov/awardsearch",
+        "schema:propertyID": {"@id": "https://www.nsf.gov/awardsearch"},
         "schema:value": "EAR-2134567"
       },
       "schema:name": "Magma genesis and differentiation in the Cascadia arc",
@@ -403,7 +403,7 @@
           "@type": [
             "schema:PropertyValue"
           ],
-          "schema:propertyID": "https://www.ogc.org/standards",
+          "schema:propertyID": {"@id": "https://www.ogc.org/standards"},
           "schema:value": "ogcapi-features-1",
           "schema:url": "https://www.ogc.org/standard/ogcapi-features/"
         },
@@ -505,8 +505,8 @@
       "schema:name": "SiO2_wt_pct",
       "schema:description": "Silicon dioxide concentration in weight percent, determined by X-ray fluorescence spectrometry on fused glass beads",
       "schema:propertyID": [
-        "https://www.wikidata.org/wiki/Q116269",
-        "https://chem.nlm.nih.gov/chemidplus/sid/0007631869"
+        {"@id": "https://www.wikidata.org/wiki/Q116269"},
+        {"@id": "https://chem.nlm.nih.gov/chemidplus/sid/0007631869"}
       ],
       "schema:measurementTechnique": "X-ray fluorescence spectrometry (XRF)",
       "schema:unitText": "weight percent",
@@ -528,8 +528,8 @@
       "schema:name": "Al2O3_wt_pct",
       "schema:description": "Aluminium oxide concentration in weight percent, determined by X-ray fluorescence spectrometry on fused glass beads",
       "schema:propertyID": [
-        "https://www.wikidata.org/wiki/Q190463",
-        "https://chem.nlm.nih.gov/chemidplus/sid/0001344281"
+        {"@id": "https://www.wikidata.org/wiki/Q190463"},
+        {"@id": "https://chem.nlm.nih.gov/chemidplus/sid/0001344281"}
       ],
       "schema:measurementTechnique": {
         "@type": [
@@ -540,7 +540,7 @@
           "@type": [
             "schema:PropertyValue"
           ],
-          "schema:propertyID": "https://purls.helmholtz-metadaten.de/amt",
+          "schema:propertyID": {"@id": "https://purls.helmholtz-metadaten.de/amt"},
           "schema:value": "XRF",
           "schema:url": "https://purls.helmholtz-metadaten.de/amt/xrf"
         },
@@ -591,7 +591,7 @@
         "@type": [
           "schema:PropertyValue"
         ],
-        "schema:propertyID": "https://orcid.org",
+        "schema:propertyID": {"@id": "https://orcid.org"},
         "schema:value": "0000-0001-9876-5432",
         "schema:url": "https://orcid.org/0000-0001-9876-5432"
       },

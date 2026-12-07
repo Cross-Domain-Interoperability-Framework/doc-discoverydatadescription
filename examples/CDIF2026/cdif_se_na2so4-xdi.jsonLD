@@ -147,7 +147,7 @@
                 }
               ],
               "schema:additionalType": [
-                "xas:Detector"
+                {"@id": "xas:Detector"}
               ]
             },
             "schema:name": "i0     ",
@@ -223,7 +223,7 @@
                 }
               ],
               "schema:additionalType": [
-                "xas:Detector"
+                {"@id": "xas:Detector"}
               ]
             },
             "schema:name": "itrans",
@@ -436,7 +436,7 @@
           }
         ],
         "schema:additionalType": [
-          "xas:Detector"
+          {"@id": "xas:Detector"}
         ]
       },
       "schema:name": "i0     ",
@@ -504,7 +504,7 @@
           }
         ],
         "schema:additionalType": [
-          "xas:Detector"
+          {"@id": "xas:Detector"}
         ]
       },
       "schema:name": "itrans",
@@ -653,7 +653,7 @@
         ],
         "schema:additionalType": [
           "MaterialSample",
-          "https://w3id.org/isample/vocabulary/materialsampleobjecttype/materialsample"
+          {"@id": "https://w3id.org/isample/vocabulary/materialsampleobjecttype/materialsample"}
         ],
         "schema:description": "physical properties of sample: ph, eh, volume, porosity, density, concentration, resistivity, viscosity, crystal structure, opacity from xdi list...",
         "schema:name": "Na2SeO4"

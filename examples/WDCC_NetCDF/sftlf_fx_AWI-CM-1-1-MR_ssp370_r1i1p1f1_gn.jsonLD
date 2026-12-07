@@ -70,7 +70,7 @@
     "@type": [
       "schema:PropertyValue"
     ],
-    "schema:propertyID": "https://doi.org/10.17487/RFC3650",
+    "schema:propertyID": {"@id": "https://doi.org/10.17487/RFC3650"},
     "schema:url": "https://hdl.handle.net/21.14100/23bb22a0-c324-4ed8-aa40-4cf57c3a3e3f",
     "schema:value": "hdl:21.14100/23bb22a0-c324-4ed8-aa40-4cf57c3a3e3f"
   },
@@ -150,7 +150,7 @@
       "schema:description": "Percentage of the grid  cell occupied by land (including lakes)\"",
       "schema:name": "sftlf",
       "schema:propertyID": [
-        "esgf:land_area_fractionConcept"
+        {"@id": "esgf:land_area_fractionConcept"}
       ],
       "schema:unitText": "percent"
     },
@@ -177,7 +177,7 @@
       "schema:minValue": -89.375,
       "schema:name": "latitude",
       "schema:propertyID": [
-        "esgf:latitudeConcept"
+        {"@id": "esgf:latitudeConcept"}
       ],
       "schema:unitText": "degree"
     },
@@ -204,7 +204,7 @@
       "schema:minValue": 0.9375,
       "schema:name": "longitude",
       "schema:propertyID": [
-        "esgf:longitudeConcept"
+        {"@id": "esgf:longitudeConcept"}
       ],
       "schema:unitText": "degree"
     }

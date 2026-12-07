@@ -21,7 +21,7 @@
   "schema:name": "Daily air temperature observations, Flagstaff Arizona, 2024",
   "schema:description": "Daily mean, min, and max air temperature measured at the Flagstaff Pulliam Airport weather station for the 2024 calendar year. Quality-controlled hourly observations are aggregated to daily summaries. This 'Complete' example is intended to exercise every Data Description profile property at least once.",
   "schema:additionalType": [
-    "https://www.wikidata.org/wiki/Q47652734"
+    {"@id": "https://www.wikidata.org/wiki/Q47652734"}
   ],
   "schema:identifier": {
     "@type": [
