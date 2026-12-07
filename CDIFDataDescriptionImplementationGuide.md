@@ -19,7 +19,7 @@ The JSON syntax is defined by the [ECMA JSON specification](https://www.ecma-in
   - [cdi:CategoryStatistics](#cdicategorystatistics)
   - [cdi:Statistics](#cdistatistics)
   - [cdif:EnumerationDomain](#cdifenumerationdomain)
-  - [cdif:Key](#cdifkey)
+  - [cdif:PrimaryKey](#cdifprimarykey)
   - [cdif:SentinelValueDomain](#cdifsentinelvaluedomain)
   - [cdi:StatisticsCollection](#cdistatisticscollection)
   - [cdif:SubstantiveValueDomain](#cdifsubstantivevaluedomain)
@@ -88,7 +88,7 @@ The classes this document specification uses, in alphabetical order. The root `s
 |[cdi:CategoryStatistics](#cdicategorystatistics)|`cdi:CategoryStatistics`|Statistics for one Category of an instance variable.|
 |[cdi:Statistics](#cdistatistics)|`cdi:Statistics`|A bundle of Statistic value objects for an instance variable.|
 |[cdif:EnumerationDomain](#cdifenumerationdomain)|`cdif:EnumerationDomain`|A codelist documented as an enumerated value domain; the value of `cdif:takesValuesFrom`.|
-|[cdif:Key](#cdifkey)|`cdif:Key`|The primary key of the dataset; the value of `cdif:has_PrimaryKey`.|
+|[cdif:PrimaryKey](#cdifprimarykey)|`cdif:PrimaryKey`|The primary key of the dataset; the value of `cdif:has_PrimaryKey`.|
 |[cdif:SentinelValueDomain](#cdifsentinelvaluedomain)|`cdif:SentinelValueDomain`|The sentinel (missing, not-applicable) codes of a variable; the value of `cdi:takesSentinelValuesFrom`.|
 |[cdi:StatisticsCollection](#cdistatisticscollection)|`cdi:StatisticsCollection`|A group of `cdi:Statistics` nodes; the value of `cdif:isDescribedBy_StatisticsCollection`, or an item of `cdif:statistics`.|
 |[cdif:SubstantiveValueDomain](#cdifsubstantivevaluedomain)|`cdif:SubstantiveValueDomain`|The valid, meaningful values of a variable; the value of `cdi:takesSubstantiveValuesFrom`.|
@@ -219,7 +219,7 @@ This profile applies to description of resources that can be described using the
 |`schema:spatialCoverage`|Optional, Repeatable|[Place](#place)|
 |`schema:temporalCoverage`|Optional, Repeatable|string (ISO 8601) or [time:ProperInterval](#timeproper-interval)|
 |`dqv:hasQualityMeasurement`|Optional, Repeatable|[dqv:QualityMeasurement](#dqvqualitymeasurement)|
-|`cdif:has_PrimaryKey`|Optional|[cdif:Key](#cdifkey)|
+|`cdif:has_PrimaryKey`|Optional|[cdif:PrimaryKey](#cdifprimarykey)|
 |`cdif:statistics`|Optional, Repeatable|[cdi:Statistics](#cdistatistics), [cdi:CategoryStatistics](#cdicategorystatistics), or [cdi:StatisticsCollection](#cdistatisticscollection); inline or `@id`-reference|
 
 **Required Properties from cdif Core profile** <a id="required-properties-from-cdif-core-profile"></a>
@@ -458,8 +458,8 @@ This profile applies to description of resources that can be described using the
 ### cdif:has_PrimaryKey
 
 * **Cardinality:** Optional
-* **Content:** [cdif:Key](#cdifkey)
-* **Description:** Primary key of the dataset: a `cdif:Key` whose `cdif:isComposedOf` is an ordered list of `cdi:ComponentPosition` wrappers. Each wrapper carries `cdi:indexes` (an `@id`-reference to the `cdi:InstanceVariable` at that position, drawn from `schema:variableMeasured`) and `cdi:value` (the 1-based integer position in the key, default `1`). Together the wrappers identify each data instance. Matches the canonical DDI-CDI PrimaryKey structure defined in `ddi-cdif-data-structure`.
+* **Content:** [cdif:PrimaryKey](#cdifprimarykey)
+* **Description:** Primary key of the dataset: a `cdif:PrimaryKey` whose `cdif:isComposedOf` is an ordered list of `cdi:ComponentPosition` wrappers. Each wrapper carries `cdi:indexes` (an `@id`-reference to the `cdi:InstanceVariable` at that position, drawn from `schema:variableMeasured`) and `cdi:value` (the 1-based integer position in the key, default `1`). Together the wrappers identify each data instance. Matches the canonical DDI-CDI PrimaryKey structure defined in `ddi-cdif-data-structure`.
 
 ### cdif:statistics
 
@@ -676,7 +676,7 @@ vocabulary documented as an enumerated value domain — typically a SKOS Concept
 * **Content:** SKOS ConceptScheme inline, or [object reference](#object-reference)
 * **Description:** The codelist whose notation values define the allowed values of this enumeration domain.
 
-## cdif:Key
+## cdif:PrimaryKey
 
 [^ Back to TOC](#table-of-contents)
 
@@ -692,7 +692,7 @@ The CDIF profile of DDI-CDI PrimaryKey: an ordered set of `cdi:InstanceVariable`
 
 * **Cardinality:** Required, Repeatable
 * **Content:** string.uri
-* **Description:** MUST include `cdif:Key`.
+* **Description:** MUST include `cdif:PrimaryKey`.
 
 ### @id
 

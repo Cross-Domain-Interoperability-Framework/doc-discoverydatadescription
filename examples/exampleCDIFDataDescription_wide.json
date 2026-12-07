@@ -305,7 +305,7 @@
   ],
   "cdif:has_PrimaryKey": {
     "@type": [
-      "cdif:Key"
+      "cdif:PrimaryKey"
     ],
     "@id": "ex:gom-water-quality-wide-2025/pk",
     "cdif:isComposedOf": [

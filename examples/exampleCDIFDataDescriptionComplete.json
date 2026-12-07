@@ -470,7 +470,7 @@
   "cdif:has_PrimaryKey": {
     "@id": "ex:key/airtemp-flg-2024",
     "@type": [
-      "cdif:Key"
+      "cdif:PrimaryKey"
     ],
     "cdif:isComposedOf": [
       {
