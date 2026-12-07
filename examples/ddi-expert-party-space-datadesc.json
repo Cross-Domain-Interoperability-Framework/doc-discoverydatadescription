@@ -59,7 +59,7 @@
       ],
       "@id": "#v685246",
       "schema:name": "country",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "UnitIdentifier"
     },
     {
@@ -69,7 +69,7 @@
       ],
       "@id": "#v685279",
       "schema:name": "n",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -79,7 +79,7 @@
       ],
       "@id": "#v685312",
       "schema:name": "total",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -89,7 +89,7 @@
       ],
       "@id": "#v685293",
       "schema:name": "pty1a",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -99,7 +99,7 @@
       ],
       "@id": "#v685248",
       "schema:name": "pty2a",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -109,7 +109,7 @@
       ],
       "@id": "#v685290",
       "schema:name": "pty3a",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -119,7 +119,7 @@
       ],
       "@id": "#v685285",
       "schema:name": "pty4a",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -129,7 +129,7 @@
       ],
       "@id": "#v685271",
       "schema:name": "pty5a",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -139,7 +139,7 @@
       ],
       "@id": "#v685301",
       "schema:name": "pty6a",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -149,7 +149,7 @@
       ],
       "@id": "#v685267",
       "schema:name": "pty7a",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -159,7 +159,7 @@
       ],
       "@id": "#v685250",
       "schema:name": "pty8a",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -169,7 +169,7 @@
       ],
       "@id": "#v685311",
       "schema:name": "pty9a",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -179,7 +179,7 @@
       ],
       "@id": "#v685296",
       "schema:name": "pty10a",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -189,7 +189,7 @@
       ],
       "@id": "#v685269",
       "schema:name": "pty11a",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -199,7 +199,7 @@
       ],
       "@id": "#v685255",
       "schema:name": "pty12a",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -209,7 +209,7 @@
       ],
       "@id": "#v685273",
       "schema:name": "pty13a",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -219,7 +219,7 @@
       ],
       "@id": "#v685298",
       "schema:name": "pty14a",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -229,7 +229,7 @@
       ],
       "@id": "#v685266",
       "schema:name": "cat1tot",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -239,7 +239,7 @@
       ],
       "@id": "#v685239",
       "schema:name": "cat2tot",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -249,7 +249,7 @@
       ],
       "@id": "#v685295",
       "schema:name": "cat3tot",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -259,7 +259,7 @@
       ],
       "@id": "#v685237",
       "schema:name": "cat4tot",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -269,7 +269,7 @@
       ],
       "@id": "#v685299",
       "schema:name": "cat5tot",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -279,7 +279,7 @@
       ],
       "@id": "#v685283",
       "schema:name": "cat6tot",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -289,7 +289,7 @@
       ],
       "@id": "#v685236",
       "schema:name": "cat7tot",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -299,7 +299,7 @@
       ],
       "@id": "#v685277",
       "schema:name": "cat8tot",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -309,7 +309,7 @@
       ],
       "@id": "#v685330",
       "schema:name": "cat9tot",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -319,7 +319,7 @@
       ],
       "@id": "#v685309",
       "schema:name": "cat10tot",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -329,7 +329,7 @@
       ],
       "@id": "#v2441775",
       "schema:name": "Survey",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "UnitIdentifier"
     },
     {
@@ -339,7 +339,7 @@
       ],
       "@id": "#v2441765",
       "schema:name": "Left1",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -349,7 +349,7 @@
       ],
       "@id": "#v2441757",
       "schema:name": "right1",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -359,7 +359,7 @@
       ],
       "@id": "#v2441754",
       "schema:name": "party1a",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -369,7 +369,7 @@
       ],
       "@id": "#v2441759",
       "schema:name": "party2a",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -379,7 +379,7 @@
       ],
       "@id": "#v2441756",
       "schema:name": "party3a",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -390,7 +390,7 @@
       "@id": "#v2441749",
       "schema:name": "party4a",
       "schema:description": "party4a",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -400,7 +400,7 @@
       ],
       "@id": "#v2441761",
       "schema:name": "party5a",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -410,7 +410,7 @@
       ],
       "@id": "#v2441746",
       "schema:name": "party6a",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -420,7 +420,7 @@
       ],
       "@id": "#v2441760",
       "schema:name": "party7a",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -430,7 +430,7 @@
       ],
       "@id": "#v2441758",
       "schema:name": "party8a",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -440,7 +440,7 @@
       ],
       "@id": "#v2441762",
       "schema:name": "party9a",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -450,7 +450,7 @@
       ],
       "@id": "#v2441769",
       "schema:name": "party10a",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -460,7 +460,7 @@
       ],
       "@id": "#v2441777",
       "schema:name": "party11a",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -470,7 +470,7 @@
       ],
       "@id": "#v2441748",
       "schema:name": "party12a",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -480,7 +480,7 @@
       ],
       "@id": "#v2441743",
       "schema:name": "party13a",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -490,7 +490,7 @@
       ],
       "@id": "#v2441741",
       "schema:name": "party14a",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -500,7 +500,7 @@
       ],
       "@id": "#v2441753",
       "schema:name": "issue1",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -510,7 +510,7 @@
       ],
       "@id": "#v2441742",
       "schema:name": "issue2",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -520,7 +520,7 @@
       ],
       "@id": "#v2441767",
       "schema:name": "issue3",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -530,7 +530,7 @@
       ],
       "@id": "#v2441744",
       "schema:name": "issue4",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -540,7 +540,7 @@
       ],
       "@id": "#v2441787",
       "schema:name": "issue5",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -550,7 +550,7 @@
       ],
       "@id": "#v2441781",
       "schema:name": "issue6",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -560,7 +560,7 @@
       ],
       "@id": "#v2441784",
       "schema:name": "issue7",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -570,7 +570,7 @@
       ],
       "@id": "#v2441768",
       "schema:name": "issue8",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -580,7 +580,7 @@
       ],
       "@id": "#v2441776",
       "schema:name": "issue9",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -590,7 +590,7 @@
       ],
       "@id": "#v2441747",
       "schema:name": "issue10",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -600,7 +600,7 @@
       ],
       "@id": "#v2441745",
       "schema:name": "issue11",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -610,7 +610,7 @@
       ],
       "@id": "#v2441773",
       "schema:name": "issue12",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -620,7 +620,7 @@
       ],
       "@id": "#v2441780",
       "schema:name": "issue13",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -630,7 +630,7 @@
       ],
       "@id": "#v2441763",
       "schema:name": "issue14",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -640,7 +640,7 @@
       ],
       "@id": "#v2441786",
       "schema:name": "left2",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -650,7 +650,7 @@
       ],
       "@id": "#v2441774",
       "schema:name": "right2",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -660,7 +660,7 @@
       ],
       "@id": "#v2441755",
       "schema:name": "party1b",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -670,7 +670,7 @@
       ],
       "@id": "#v2441764",
       "schema:name": "party2b",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -680,7 +680,7 @@
       ],
       "@id": "#v2441783",
       "schema:name": "party3b",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -691,7 +691,7 @@
       "@id": "#v2441779",
       "schema:name": "party4b",
       "schema:description": "party4b",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -701,7 +701,7 @@
       ],
       "@id": "#v2441751",
       "schema:name": "party5b",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -711,7 +711,7 @@
       ],
       "@id": "#v2441778",
       "schema:name": "party6b",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -721,7 +721,7 @@
       ],
       "@id": "#v2441750",
       "schema:name": "party7b",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -731,7 +731,7 @@
       ],
       "@id": "#v2441782",
       "schema:name": "party8b",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -741,7 +741,7 @@
       ],
       "@id": "#v2441766",
       "schema:name": "party9b",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -751,7 +751,7 @@
       ],
       "@id": "#v2441770",
       "schema:name": "party10b",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -761,7 +761,7 @@
       ],
       "@id": "#v2441771",
       "schema:name": "party11b",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -771,7 +771,7 @@
       ],
       "@id": "#v2441752",
       "schema:name": "party12b",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -781,7 +781,7 @@
       ],
       "@id": "#v2441785",
       "schema:name": "party13b",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     },
     {
@@ -791,7 +791,7 @@
       ],
       "@id": "#v2441772",
       "schema:name": "party14b",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure"
     }
   ],
@@ -801,7 +801,7 @@
         "schema:DataDownload",
         "cdi:TabularTextDataSet"
       ],
-      "cdi:isDelimited": true,
+      "cdif:isDelimited": true,
       "schema:name": "Stata.tab",
       "schema:contentUrl": "https://dataverse.harvard.edu/api/access/datafile/113990",
       "schema:encodingFormat": [
@@ -825,7 +825,7 @@
           "cdif:index": 0,
           "schema:name": "country",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v685246"
           }
         },
@@ -833,7 +833,7 @@
           "cdif:index": 1,
           "schema:name": "n",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v685279"
           }
         },
@@ -841,7 +841,7 @@
           "cdif:index": 2,
           "schema:name": "total",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v685312"
           }
         },
@@ -849,7 +849,7 @@
           "cdif:index": 3,
           "schema:name": "pty1a",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v685293"
           }
         },
@@ -857,7 +857,7 @@
           "cdif:index": 4,
           "schema:name": "pty2a",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v685248"
           }
         },
@@ -865,7 +865,7 @@
           "cdif:index": 5,
           "schema:name": "pty3a",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v685290"
           }
         },
@@ -873,7 +873,7 @@
           "cdif:index": 6,
           "schema:name": "pty4a",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v685285"
           }
         },
@@ -881,7 +881,7 @@
           "cdif:index": 7,
           "schema:name": "pty5a",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v685271"
           }
         },
@@ -889,7 +889,7 @@
           "cdif:index": 8,
           "schema:name": "pty6a",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v685301"
           }
         },
@@ -897,7 +897,7 @@
           "cdif:index": 9,
           "schema:name": "pty7a",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v685267"
           }
         },
@@ -905,7 +905,7 @@
           "cdif:index": 10,
           "schema:name": "pty8a",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v685250"
           }
         },
@@ -913,7 +913,7 @@
           "cdif:index": 11,
           "schema:name": "pty9a",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v685311"
           }
         },
@@ -921,7 +921,7 @@
           "cdif:index": 12,
           "schema:name": "pty10a",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v685296"
           }
         },
@@ -929,7 +929,7 @@
           "cdif:index": 13,
           "schema:name": "pty11a",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v685269"
           }
         },
@@ -937,7 +937,7 @@
           "cdif:index": 14,
           "schema:name": "pty12a",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v685255"
           }
         },
@@ -945,7 +945,7 @@
           "cdif:index": 15,
           "schema:name": "pty13a",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v685273"
           }
         },
@@ -953,7 +953,7 @@
           "cdif:index": 16,
           "schema:name": "pty14a",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v685298"
           }
         },
@@ -961,7 +961,7 @@
           "cdif:index": 17,
           "schema:name": "cat1tot",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v685266"
           }
         },
@@ -969,7 +969,7 @@
           "cdif:index": 18,
           "schema:name": "cat2tot",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v685239"
           }
         },
@@ -977,7 +977,7 @@
           "cdif:index": 19,
           "schema:name": "cat3tot",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v685295"
           }
         },
@@ -985,7 +985,7 @@
           "cdif:index": 20,
           "schema:name": "cat4tot",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v685237"
           }
         },
@@ -993,7 +993,7 @@
           "cdif:index": 21,
           "schema:name": "cat5tot",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v685299"
           }
         },
@@ -1001,7 +1001,7 @@
           "cdif:index": 22,
           "schema:name": "cat6tot",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v685283"
           }
         },
@@ -1009,7 +1009,7 @@
           "cdif:index": 23,
           "schema:name": "cat7tot",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v685236"
           }
         },
@@ -1017,7 +1017,7 @@
           "cdif:index": 24,
           "schema:name": "cat8tot",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v685277"
           }
         },
@@ -1025,7 +1025,7 @@
           "cdif:index": 25,
           "schema:name": "cat9tot",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v685330"
           }
         },
@@ -1033,7 +1033,7 @@
           "cdif:index": 26,
           "schema:name": "cat10tot",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v685309"
           }
         }
@@ -1044,7 +1044,7 @@
         "schema:DataDownload",
         "cdi:TabularTextDataSet"
       ],
-      "cdi:isDelimited": true,
+      "cdif:isDelimited": true,
       "schema:name": "Survey data.tab",
       "schema:contentUrl": "https://dataverse.harvard.edu/api/access/datafile/655002",
       "schema:encodingFormat": [
@@ -1068,7 +1068,7 @@
           "cdif:index": 0,
           "schema:name": "Survey",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441775"
           }
         },
@@ -1076,7 +1076,7 @@
           "cdif:index": 1,
           "schema:name": "Left1",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441765"
           }
         },
@@ -1084,7 +1084,7 @@
           "cdif:index": 2,
           "schema:name": "right1",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441757"
           }
         },
@@ -1092,7 +1092,7 @@
           "cdif:index": 3,
           "schema:name": "party1a",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441754"
           }
         },
@@ -1100,7 +1100,7 @@
           "cdif:index": 4,
           "schema:name": "party2a",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441759"
           }
         },
@@ -1108,7 +1108,7 @@
           "cdif:index": 5,
           "schema:name": "party3a",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441756"
           }
         },
@@ -1116,7 +1116,7 @@
           "cdif:index": 6,
           "schema:name": "party4a",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441749"
           }
         },
@@ -1124,7 +1124,7 @@
           "cdif:index": 7,
           "schema:name": "party5a",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441761"
           }
         },
@@ -1132,7 +1132,7 @@
           "cdif:index": 8,
           "schema:name": "party6a",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441746"
           }
         },
@@ -1140,7 +1140,7 @@
           "cdif:index": 9,
           "schema:name": "party7a",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441760"
           }
         },
@@ -1148,7 +1148,7 @@
           "cdif:index": 10,
           "schema:name": "party8a",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441758"
           }
         },
@@ -1156,7 +1156,7 @@
           "cdif:index": 11,
           "schema:name": "party9a",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441762"
           }
         },
@@ -1164,7 +1164,7 @@
           "cdif:index": 12,
           "schema:name": "party10a",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441769"
           }
         },
@@ -1172,7 +1172,7 @@
           "cdif:index": 13,
           "schema:name": "party11a",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441777"
           }
         },
@@ -1180,7 +1180,7 @@
           "cdif:index": 14,
           "schema:name": "party12a",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441748"
           }
         },
@@ -1188,7 +1188,7 @@
           "cdif:index": 15,
           "schema:name": "party13a",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441743"
           }
         },
@@ -1196,7 +1196,7 @@
           "cdif:index": 16,
           "schema:name": "party14a",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441741"
           }
         },
@@ -1204,7 +1204,7 @@
           "cdif:index": 17,
           "schema:name": "issue1",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441753"
           }
         },
@@ -1212,7 +1212,7 @@
           "cdif:index": 18,
           "schema:name": "issue2",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441742"
           }
         },
@@ -1220,7 +1220,7 @@
           "cdif:index": 19,
           "schema:name": "issue3",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441767"
           }
         },
@@ -1228,7 +1228,7 @@
           "cdif:index": 20,
           "schema:name": "issue4",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441744"
           }
         },
@@ -1236,7 +1236,7 @@
           "cdif:index": 21,
           "schema:name": "issue5",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441787"
           }
         },
@@ -1244,7 +1244,7 @@
           "cdif:index": 22,
           "schema:name": "issue6",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441781"
           }
         },
@@ -1252,7 +1252,7 @@
           "cdif:index": 23,
           "schema:name": "issue7",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441784"
           }
         },
@@ -1260,7 +1260,7 @@
           "cdif:index": 24,
           "schema:name": "issue8",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441768"
           }
         },
@@ -1268,7 +1268,7 @@
           "cdif:index": 25,
           "schema:name": "issue9",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441776"
           }
         },
@@ -1276,7 +1276,7 @@
           "cdif:index": 26,
           "schema:name": "issue10",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441747"
           }
         },
@@ -1284,7 +1284,7 @@
           "cdif:index": 27,
           "schema:name": "issue11",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441745"
           }
         },
@@ -1292,7 +1292,7 @@
           "cdif:index": 28,
           "schema:name": "issue12",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441773"
           }
         },
@@ -1300,7 +1300,7 @@
           "cdif:index": 29,
           "schema:name": "issue13",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441780"
           }
         },
@@ -1308,7 +1308,7 @@
           "cdif:index": 30,
           "schema:name": "issue14",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441763"
           }
         },
@@ -1316,7 +1316,7 @@
           "cdif:index": 31,
           "schema:name": "left2",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441786"
           }
         },
@@ -1324,7 +1324,7 @@
           "cdif:index": 32,
           "schema:name": "right2",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441774"
           }
         },
@@ -1332,7 +1332,7 @@
           "cdif:index": 33,
           "schema:name": "party1b",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441755"
           }
         },
@@ -1340,7 +1340,7 @@
           "cdif:index": 34,
           "schema:name": "party2b",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441764"
           }
         },
@@ -1348,7 +1348,7 @@
           "cdif:index": 35,
           "schema:name": "party3b",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441783"
           }
         },
@@ -1356,7 +1356,7 @@
           "cdif:index": 36,
           "schema:name": "party4b",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441779"
           }
         },
@@ -1364,7 +1364,7 @@
           "cdif:index": 37,
           "schema:name": "party5b",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441751"
           }
         },
@@ -1372,7 +1372,7 @@
           "cdif:index": 38,
           "schema:name": "party6b",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441778"
           }
         },
@@ -1380,7 +1380,7 @@
           "cdif:index": 39,
           "schema:name": "party7b",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441750"
           }
         },
@@ -1388,7 +1388,7 @@
           "cdif:index": 40,
           "schema:name": "party8b",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441782"
           }
         },
@@ -1396,7 +1396,7 @@
           "cdif:index": 41,
           "schema:name": "party9b",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441766"
           }
         },
@@ -1404,7 +1404,7 @@
           "cdif:index": 42,
           "schema:name": "party10b",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441770"
           }
         },
@@ -1412,7 +1412,7 @@
           "cdif:index": 43,
           "schema:name": "party11b",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441771"
           }
         },
@@ -1420,7 +1420,7 @@
           "cdif:index": 44,
           "schema:name": "party12b",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441752"
           }
         },
@@ -1428,7 +1428,7 @@
           "cdif:index": 45,
           "schema:name": "party13b",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441785"
           }
         },
@@ -1436,7 +1436,7 @@
           "cdif:index": 46,
           "schema:name": "party14b",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v2441772"
           }
         }
@@ -1475,6 +1475,6 @@
       "schema:name": "Harvard Dataverse",
       "schema:url": "https://dataverse.harvard.edu/"
     },
-    "schema:description": "Converted from DDI Codebook 2.5 XML exported by Harvard Dataverse (DOI: 10.7910/DVN/EZNWPA) using ddi_to_cdif.py. DDI variable elements mapped to DDI-CDI InstanceVariable with intendedDataType from varFormat, role from intrvl attribute. Tab file column headers fetched from Dataverse to construct cdi:hasPhysicalMapping."
+    "schema:description": "Converted from DDI Codebook 2.5 XML exported by Harvard Dataverse (DOI: 10.7910/DVN/EZNWPA) using ddi_to_cdif.py. DDI variable elements mapped to DDI-CDI InstanceVariable with intendedDataType from varFormat, role from intrvl attribute. Tab file column headers fetched from Dataverse to construct cdif:hasPhysicalMapping."
   }
 }

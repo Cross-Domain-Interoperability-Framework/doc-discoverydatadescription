@@ -49,7 +49,7 @@
         "schema:DataDownload",
         "cdi:TabularTextDataSet"
       ],
-      "cdi:isDelimited": true,
+      "cdif:isDelimited": true,
       "schema:contentUrl": "https://raw.githubusercontent.com/XraySpectroscopy/XASDataLibrary/master/data/Se/Se_Na2SeO4_rt_01.xdi",
       "schema:description": "Distribution = PhysicalDataSet text file conformant with XDI specification",
       "schema:contentSize": "18789",
@@ -72,7 +72,7 @@
           "cdif:index": 0,
           "schema:name": "energy",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "xas:monochromatorEnergyVariable"
           }
         },
@@ -80,7 +80,7 @@
           "cdif:index": 1,
           "schema:name": "itrans",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "xas:transmittedIntensityVariable"
           }
         },
@@ -88,7 +88,7 @@
           "cdif:index": 2,
           "schema:name": "i0",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "xas:incidentIntensityVariable"
           }
         }
@@ -151,8 +151,8 @@
       "schema:unitText": "eV",
       "schema:identifier": "should be URI from nexusFormat organization",
       "cdif:physicalDataType": "https://www.w3.org/TR/xmlschema-2/#decimal",
-      "cdi:simpleUnitOfMeasure": "eV",
-      "cdif:uses_Concept": [
+      "cdif:simpleUnitOfMeasure": "eV",
+      "cdif:usesConcept": [
         "xas:Monochromator_Energy"
       ],
       "cdif:name": "energy",
@@ -180,7 +180,7 @@
       },
       "schema:identifier": "should be URI from nexusFormat organization",
       "cdif:physicalDataType": "https://www.w3.org/TR/xmlschema-2/#decimal",
-      "cdif:uses_Concept": [
+      "cdif:usesConcept": [
         "xas:Incident_Intensity"
       ],
       "cdif:name": "i0",
@@ -208,7 +208,7 @@
       },
       "cdif:physicalDataType": "https://www.w3.org/TR/xmlschema-2/#decimal",
       "schema:identifier": "should be URI from nexusFormat organization",
-      "cdif:uses_Concept": [
+      "cdif:usesConcept": [
         "xas:Transmitted_Intensity"
       ],
       "cdif:name": "itrans",

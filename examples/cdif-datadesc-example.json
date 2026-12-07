@@ -320,7 +320,7 @@
         "spdx:algorithm": "SHA256",
         "spdx:checksumValue": "a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2"
       },
-      "cdi:isDelimited": true,
+      "cdif:isDelimited": true,
       "csvw:delimiter": ",",
       "csvw:header": true,
       "csvw:headerRowCount": 1,
@@ -331,7 +331,7 @@
           "cdif:index": 0,
           "schema:name": "SiO2_wt_pct",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#var-SiO2"
           }
         },
@@ -339,7 +339,7 @@
           "cdif:index": 1,
           "schema:name": "Al2O3_wt_pct",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#var-Al2O3"
           }
         }
@@ -374,8 +374,8 @@
           "cdif:index": 0,
           "schema:name": "SiO2",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdi:locator": "/geochemistry/SiO2",
-          "cdif:formats_InstanceVariable": {
+          "cdif:locator": "/geochemistry/SiO2",
+          "cdif:formatsInstanceVariable": {
             "@id": "#var-SiO2"
           }
         },
@@ -383,8 +383,8 @@
           "cdif:index": 1,
           "schema:name": "Al2O3",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdi:locator": "/geochemistry/Al2O3",
-          "cdif:formats_InstanceVariable": {
+          "cdif:locator": "/geochemistry/Al2O3",
+          "cdif:formatsInstanceVariable": {
             "@id": "#var-Al2O3"
           }
         }
@@ -513,7 +513,7 @@
       "schema:unitCode": "P1",
       "schema:minValue": 45.2,
       "schema:maxValue": 77.8,
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "cdif:physicalDataType": [
         "xsd:decimal"
@@ -551,7 +551,7 @@
       "schema:unitCode": "P1",
       "schema:minValue": 12.1,
       "schema:maxValue": 21.4,
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "cdif:physicalDataType": [
         "xsd:decimal"

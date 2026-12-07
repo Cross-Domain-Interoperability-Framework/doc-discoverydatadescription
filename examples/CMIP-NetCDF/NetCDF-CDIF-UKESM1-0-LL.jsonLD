@@ -125,13 +125,13 @@
         "cdi:InstanceVariable",
         "schema:PropertyValue"
       ],
-      "cdi:defaultValue": 9.969209968386869e+36,
+      "cdif:defaultValue": 9.969209968386869e+36,
       "cdif:displayLabel": "Time, days since 1850-01-01",
       "schema:identifier": "missing",
       "cdi:name": "T",
       "cdif:physicalDataType": "https://www.w3.org/TR/xmlschema-2/#decimal",
       "cdif:simpleUnitOfMeasure": "day",
-      "cdif:uses_Concept": [
+      "cdif:usesConcept": [
         {
           "@id": "esgf:timeConcept"
         }
@@ -154,11 +154,11 @@
         "cdi:InstanceVariable",
         "schema:PropertyValue"
       ],
-      "cdi:defaultValue": 1e+20,
+      "cdif:defaultValue": 1e+20,
       "cdif:displayLabel": "relative humidity",
       "schema:identifier": "http://purl.obolibrary.org/obo/AGRO_00000637",
       "cdif:physicalDataType": "https://www.w3.org/TR/xmlschema-2/#decimal",
-      "cdif:uses_Concept": [
+      "cdif:usesConcept": [
         {
           "@id": "esgf:relative_humidityConcept"
         }
@@ -183,7 +183,7 @@
       "schema:identifier": "",
       "cdi:name": "plev",
       "cdif:physicalDataType": "https://www.w3.org/TR/xmlschema-2/#decimal",
-      "cdi:takesSubstantiveValuesFrom": {
+      "cdif:takesSubstantiveValuesFrom": {
         "@id": "https://github.com/PCMDI/cmip6-cmor-tables"
       },
       "schema:alternateName": [
@@ -206,7 +206,7 @@
       "schema:identifier": "",
       "cdi:name": "latitude",
       "cdif:physicalDataType": "https://www.w3.org/TR/xmlschema-2/#decimal",
-      "cdif:uses_Concept": [
+      "cdif:usesConcept": [
         {
           "@id": "esgf:latitudeConcept"
         }
@@ -233,7 +233,7 @@
       "schema:identifier": "",
       "cdi:name": "longitude",
       "cdif:physicalDataType": "https://www.w3.org/TR/xmlschema-2/#decimal",
-      "cdif:uses_Concept": [
+      "cdif:usesConcept": [
         {
           "@id": "esgf:longitudeConcept"
         }

@@ -77,48 +77,48 @@
       },
       "cdif:hasPhysicalMapping": [
         {
-          "cdi:locator": "/time",
+          "cdif:locator": "/time",
           "cdif:format": "days since 2024-01-01",
           "cdif:physicalDataType": "int32",
-          "cdi:isRequired": true,
-          "cdif:formats_InstanceVariable": {
+          "cdif:isRequired": true,
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var-time"
           }
         },
         {
-          "cdi:locator": "/depth",
+          "cdif:locator": "/depth",
           "cdif:format": "decimal",
           "cdif:physicalDataType": "float32",
-          "cdi:isRequired": true,
-          "cdif:formats_InstanceVariable": {
+          "cdif:isRequired": true,
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var-depth"
           }
         },
         {
-          "cdi:locator": "/lat",
+          "cdif:locator": "/lat",
           "cdif:format": "decimal",
           "cdif:physicalDataType": "float32",
-          "cdi:isRequired": true,
-          "cdif:formats_InstanceVariable": {
+          "cdif:isRequired": true,
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var-lat"
           }
         },
         {
-          "cdi:locator": "/lon",
+          "cdif:locator": "/lon",
           "cdif:format": "decimal",
           "cdif:physicalDataType": "float32",
-          "cdi:isRequired": true,
-          "cdif:formats_InstanceVariable": {
+          "cdif:isRequired": true,
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var-lon"
           }
         },
         {
-          "cdi:locator": "/temperature",
+          "cdif:locator": "/temperature",
           "cdif:format": "decimal",
           "cdif:physicalDataType": "float32",
-          "cdi:nullSequence": "NaN",
-          "cdi:isRequired": true,
-          "cdif:formats_InstanceVariable": {
+          "cdif:nullSequence": "NaN",
+          "cdif:isRequired": true,
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var-temperature"
           }
         }
@@ -135,7 +135,7 @@
       "schema:name": "time",
       "schema:description": "Mid-month timestamp of the monthly mean field.",
       "cdif:physicalDataType": "int32",
-      "cdi:intendedDataType": "xsd:date",
+      "cdif:hasIntendedDataType": "xsd:date",
       "cdif:role": "Dimension",
       "cdif:displayLabel": [
         "Time"
@@ -158,7 +158,7 @@
       "schema:name": "depth",
       "schema:description": "Standard ocean depth level below sea surface.",
       "cdif:physicalDataType": "float32",
-      "cdi:intendedDataType": "xsd:float",
+      "cdif:hasIntendedDataType": "xsd:float",
       "cdif:role": "Dimension",
       "schema:minValue": 0.0,
       "schema:maxValue": 4000.0,
@@ -166,7 +166,7 @@
         "Depth below sea surface"
       ],
       "cdif:simpleUnitOfMeasure": "m",
-      "cdif:uses_Concept": [
+      "cdif:usesConcept": [
         {
           "@id": "http://vocab.nerc.ac.uk/collection/P01/current/DEPHPR01/"
         }
@@ -181,7 +181,7 @@
       "schema:name": "latitude",
       "schema:description": "Cell-centre latitude (WGS84).",
       "cdif:physicalDataType": "float32",
-      "cdi:intendedDataType": "xsd:float",
+      "cdif:hasIntendedDataType": "xsd:float",
       "cdif:role": "Dimension",
       "schema:minValue": 41.0,
       "schema:maxValue": 45.0,
@@ -189,7 +189,7 @@
         "Latitude"
       ],
       "cdif:simpleUnitOfMeasure": "deg",
-      "cdif:uses_Concept": [
+      "cdif:usesConcept": [
         {
           "@id": "http://vocab.nerc.ac.uk/collection/P02/current/SDN_LAT/"
         }
@@ -204,7 +204,7 @@
       "schema:name": "longitude",
       "schema:description": "Cell-centre longitude (WGS84).",
       "cdif:physicalDataType": "float32",
-      "cdi:intendedDataType": "xsd:float",
+      "cdif:hasIntendedDataType": "xsd:float",
       "cdif:role": "Dimension",
       "schema:minValue": -71.0,
       "schema:maxValue": -65.0,
@@ -212,7 +212,7 @@
         "Longitude"
       ],
       "cdif:simpleUnitOfMeasure": "deg",
-      "cdif:uses_Concept": [
+      "cdif:usesConcept": [
         {
           "@id": "http://vocab.nerc.ac.uk/collection/P02/current/SDN_LON/"
         }
@@ -233,7 +233,7 @@
         }
       ],
       "cdif:physicalDataType": "float32",
-      "cdi:intendedDataType": "xsd:float",
+      "cdif:hasIntendedDataType": "xsd:float",
       "cdif:role": "Measure",
       "schema:minValue": -2.0,
       "schema:maxValue": 28.0,
@@ -248,7 +248,7 @@
         "schema:identifier": "http://qudt.org/vocab/unit/DEG_C"
       },
       "cdif:simpleUnitOfMeasure": "Cel",
-      "cdif:uses_Concept": [
+      "cdif:usesConcept": [
         {
           "@id": "http://vocab.nerc.ac.uk/collection/P01/current/TEMPST01/"
         }

@@ -52,7 +52,7 @@
       "@id": "#v31187113",
       "schema:name": "iso3n",
       "schema:description": "Country (ISO3n)",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Dimension",
       "schema:minValue": 36.0,
       "schema:maxValue": 840.0
@@ -65,7 +65,7 @@
       "@id": "#v31187114",
       "schema:name": "ccode",
       "schema:description": "ccode",
-      "cdi:intendedDataType": "xsd:string",
+      "cdif:hasIntendedDataType": "xsd:string",
       "cdif:role": "Attribute",
       "cdif:qualifies": {
         "@id": "#v31187113"
@@ -79,7 +79,7 @@
       "@id": "#v31187118",
       "schema:name": "year",
       "schema:description": "Year",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Dimension",
       "schema:minValue": 2009.0,
       "schema:maxValue": 2019.0
@@ -92,7 +92,7 @@
       "@id": "#v31187111",
       "schema:name": "cash_ipolate",
       "schema:description": "Cash usage (percent)",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 8.0,
       "schema:maxValue": 91.375
@@ -105,7 +105,7 @@
       "@id": "#v31187120",
       "schema:name": "wage_ctrlstr_ipolate",
       "schema:description": "Control wage",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 1785.69384765625,
       "schema:maxValue": 72851.6484375
@@ -118,7 +118,7 @@
       "@id": "#v31187110",
       "schema:name": "wage_cashier_ipolate",
       "schema:description": "Cashier wage (USD)",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 1526.3671875,
       "schema:maxValue": 60255.3203125
@@ -131,7 +131,7 @@
       "@id": "#v31187115",
       "schema:name": "wage_cashier_usd",
       "schema:description": "Cashier annual earnings (USD)",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 1526.3671875,
       "schema:maxValue": 60255.3203125
@@ -144,7 +144,7 @@
       "@id": "#v31187112",
       "schema:name": "gdp_retail_propn",
       "schema:description": "Retail (percent GDP)",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 2.4590163230895996,
       "schema:maxValue": 6.953507423400879
@@ -157,7 +157,7 @@
       "@id": "#v31187119",
       "schema:name": "tax",
       "schema:description": "Corporate income tax rate (percent)",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 15.0,
       "schema:maxValue": 35.0
@@ -170,7 +170,7 @@
       "@id": "#v31187116",
       "schema:name": "gdp_pc",
       "schema:description": "GDP per capita (USD'000)",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 12.431816101074219,
       "schema:maxValue": 102.9134521484375
@@ -183,7 +183,7 @@
       "@id": "#v31187117",
       "schema:name": "popn_mm",
       "schema:description": "Population (mill)",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 1.3145450353622437,
       "schema:maxValue": 328.2395324707031
@@ -196,7 +196,7 @@
       "@id": "#v31187145",
       "schema:name": "id",
       "schema:description": "group(session id_session)",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "UnitIdentifier",
       "schema:minValue": 1.0,
       "schema:maxValue": 125.0
@@ -209,7 +209,7 @@
       "@id": "#v31187140",
       "schema:name": "session",
       "schema:description": "(first) session",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 1.0,
       "schema:maxValue": 6.0
@@ -222,7 +222,7 @@
       "@id": "#v31187125",
       "schema:name": "total_excess",
       "schema:description": "(first) total_excess",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 339.1000061035156
@@ -235,7 +235,7 @@
       "@id": "#v31187142",
       "schema:name": "correct_ans",
       "schema:description": "Correct transactions",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 35.0,
       "schema:maxValue": 200.0
@@ -248,7 +248,7 @@
       "@id": "#v31187135",
       "schema:name": "total_ans",
       "schema:description": "Total transactions",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 39.0,
       "schema:maxValue": 200.0
@@ -261,7 +261,7 @@
       "@id": "#v31187124",
       "schema:name": "rmssd",
       "schema:description": "HRV (RMSSD)",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 3.291621685028076,
       "schema:maxValue": 188.1981201171875
@@ -274,7 +274,7 @@
       "@id": "#v31187137",
       "schema:name": "rmssd_base",
       "schema:description": "Baseline HRV (RMSSD)",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 3.250053644180298,
       "schema:maxValue": 203.47647094726562
@@ -286,7 +286,7 @@
       ],
       "@id": "#v31187139",
       "schema:name": "rmssd_1",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 3.250235080718994,
       "schema:maxValue": 281.38873291015625
@@ -298,7 +298,7 @@
       ],
       "@id": "#v31187121",
       "schema:name": "rmssd_2",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 3.186089038848877,
       "schema:maxValue": 186.80165100097656
@@ -310,7 +310,7 @@
       ],
       "@id": "#v31187133",
       "schema:name": "rmssd_3",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 3.434569835662842,
       "schema:maxValue": 177.6093292236328
@@ -322,7 +322,7 @@
       ],
       "@id": "#v31187128",
       "schema:name": "rmssd_math",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 3.0907034873962402,
       "schema:maxValue": 168.68333435058594
@@ -335,7 +335,7 @@
       "@id": "#v31187130",
       "schema:name": "math",
       "schema:description": "Math score",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 6.0
@@ -348,7 +348,7 @@
       "@id": "#v31187141",
       "schema:name": "confidence",
       "schema:description": "Confidence score",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 1.0,
       "schema:maxValue": 100.0
@@ -361,7 +361,7 @@
       "@id": "#v31187138",
       "schema:name": "risk",
       "schema:description": "Risk aversion",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 10.0
@@ -374,7 +374,7 @@
       "@id": "#v31187132",
       "schema:name": "male",
       "schema:description": "Male",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 1.0
@@ -387,7 +387,7 @@
       "@id": "#v31187134",
       "schema:name": "retail_exp",
       "schema:description": "retail_exp",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 1.0
@@ -400,7 +400,7 @@
       "@id": "#v31187129",
       "schema:name": "retailexpmths",
       "schema:description": "Retail experience (months)",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 60.0
@@ -412,7 +412,7 @@
       ],
       "@id": "#v31187127",
       "schema:name": "extraversion",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 1.5,
       "schema:maxValue": 4.25
@@ -424,7 +424,7 @@
       ],
       "@id": "#v31187143",
       "schema:name": "agreeableness",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 2.3333332538604736,
       "schema:maxValue": 4.777777671813965
@@ -436,7 +436,7 @@
       ],
       "@id": "#v31187123",
       "schema:name": "conscientiousness",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 1.3333333730697632,
       "schema:maxValue": 4.44444465637207
@@ -448,7 +448,7 @@
       ],
       "@id": "#v31187122",
       "schema:name": "neuroticism",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 1.75,
       "schema:maxValue": 4.75
@@ -460,7 +460,7 @@
       ],
       "@id": "#v31187126",
       "schema:name": "openness",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 1.600000023841858,
       "schema:maxValue": 4.800000190734863
@@ -472,7 +472,7 @@
       ],
       "@id": "#v31187131",
       "schema:name": "cash",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 1.0
@@ -484,7 +484,7 @@
       ],
       "@id": "#v31187136",
       "schema:name": "rmssd_delta",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": -0.8191816210746765,
       "schema:maxValue": 0.9411714673042297
@@ -497,7 +497,7 @@
       "@id": "#v31187144",
       "schema:name": "age",
       "schema:description": "Age (years)",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 17.0,
       "schema:maxValue": 24.0
@@ -510,7 +510,7 @@
       "@id": "#v31187182",
       "schema:name": "cashier",
       "schema:description": "group(cashierid)",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "UnitIdentifier",
       "schema:minValue": 1.0,
       "schema:maxValue": 126.0
@@ -523,7 +523,7 @@
       "@id": "#v31187176",
       "schema:name": "relwage",
       "schema:description": "Wage premium",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": -40.0,
       "schema:maxValue": 40.0
@@ -536,7 +536,7 @@
       "@id": "#v31187165",
       "schema:name": "choice",
       "schema:description": "Prefer cash",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 1.0
@@ -549,7 +549,7 @@
       "@id": "#v31187150",
       "schema:name": "risk",
       "schema:description": "Risk (PCA)",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": -1.406009554862976,
       "schema:maxValue": 3.1519484519958496
@@ -562,7 +562,7 @@
       "@id": "#v31187153",
       "schema:name": "passion",
       "schema:description": "Passionate",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 1.0,
       "schema:maxValue": 5.0
@@ -575,7 +575,7 @@
       "@id": "#v31187146",
       "schema:name": "stress",
       "schema:description": "Stressful",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 1.0,
       "schema:maxValue": 5.0
@@ -588,7 +588,7 @@
       "@id": "#v31187170",
       "schema:name": "satisfy",
       "schema:description": "Satisfied",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 1.0,
       "schema:maxValue": 5.0
@@ -601,7 +601,7 @@
       "@id": "#v31187168",
       "schema:name": "attitude",
       "schema:description": "Job satisfaction",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": -7.656647682189941,
       "schema:maxValue": 2.4610908031463623
@@ -614,7 +614,7 @@
       "@id": "#v31187179",
       "schema:name": "foreign",
       "schema:description": "Foreigner",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 1.0
@@ -627,7 +627,7 @@
       "@id": "#v31187156",
       "schema:name": "tenure",
       "schema:description": "Tenure",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 1.0,
       "schema:maxValue": 20.0
@@ -640,7 +640,7 @@
       "@id": "#v31187157",
       "schema:name": "tenure_ln",
       "schema:description": "Tenure (log)",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 2.995732307434082
@@ -653,7 +653,7 @@
       "@id": "#v31187162",
       "schema:name": "age",
       "schema:description": "Age",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 20.0,
       "schema:maxValue": 62.0
@@ -666,7 +666,7 @@
       "@id": "#v31187147",
       "schema:name": "age_ln",
       "schema:description": "Age (log)",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 2.995732307434082,
       "schema:maxValue": 4.127134323120117
@@ -679,7 +679,7 @@
       "@id": "#v31187171",
       "schema:name": "eduyr",
       "schema:description": "Education",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 6.0,
       "schema:maxValue": 15.0
@@ -692,7 +692,7 @@
       "@id": "#v31187163",
       "schema:name": "eduyr_ln",
       "schema:description": "Education (log)",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 1.7917594909667969,
       "schema:maxValue": 2.70805025100708
@@ -705,7 +705,7 @@
       "@id": "#v31187155",
       "schema:name": "bmi",
       "schema:description": "Body mass index",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 15.431503295898438,
       "schema:maxValue": 41.91434097290039
@@ -718,7 +718,7 @@
       "@id": "#v31187181",
       "schema:name": "exper",
       "schema:description": "Cashier exper.",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 1.0,
       "schema:maxValue": 20.0
@@ -731,7 +731,7 @@
       "@id": "#v31187160",
       "schema:name": "exper_ln",
       "schema:description": "Cashier exper. (log)",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 2.995732307434082
@@ -744,7 +744,7 @@
       "@id": "#v31187183",
       "schema:name": "selfpay",
       "schema:description": "Ever scan-only",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 1.0
@@ -757,7 +757,7 @@
       "@id": "#v31187175",
       "schema:name": "edulv",
       "schema:description": "edulv",
-      "cdi:intendedDataType": "xsd:string",
+      "cdif:hasIntendedDataType": "xsd:string",
       "cdif:role": "Measure"
     },
     {
@@ -768,7 +768,7 @@
       "@id": "#v31187159",
       "schema:name": "jobstart",
       "schema:description": "jobstart",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 199904.0,
       "schema:maxValue": 201804.0
@@ -781,7 +781,7 @@
       "@id": "#v31187177",
       "schema:name": "cashierstart",
       "schema:description": "cashierstart",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 199904.0,
       "schema:maxValue": 201803.0
@@ -794,7 +794,7 @@
       "@id": "#v31187149",
       "schema:name": "selfpaystart",
       "schema:description": "selfpaystart",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 201805.0
@@ -807,7 +807,7 @@
       "@id": "#v31187184",
       "schema:name": "mode_pref",
       "schema:description": "Payment mode preference",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 2.0
@@ -820,7 +820,7 @@
       "@id": "#v31187172",
       "schema:name": "risk1",
       "schema:description": "Risk (self report)",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 10.0
@@ -833,7 +833,7 @@
       "@id": "#v31187166",
       "schema:name": "risk2",
       "schema:description": "Risk (wage)",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 5.0
@@ -846,7 +846,7 @@
       "@id": "#v31187161",
       "schema:name": "risk3",
       "schema:description": "Risk (rent)",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 5.0
@@ -859,7 +859,7 @@
       "@id": "#v31187180",
       "schema:name": "wage_premium",
       "schema:description": "wage_premium",
-      "cdi:intendedDataType": "xsd:string",
+      "cdif:hasIntendedDataType": "xsd:string",
       "cdif:role": "Measure"
     },
     {
@@ -870,7 +870,7 @@
       "@id": "#v31187169",
       "schema:name": "reason_card",
       "schema:description": "Reason card",
-      "cdi:intendedDataType": "xsd:string",
+      "cdif:hasIntendedDataType": "xsd:string",
       "cdif:role": "Measure"
     },
     {
@@ -881,7 +881,7 @@
       "@id": "#v31187151",
       "schema:name": "store",
       "schema:description": "store",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 1.0,
       "schema:maxValue": 15.0
@@ -894,7 +894,7 @@
       "@id": "#v31187174",
       "schema:name": "local",
       "schema:description": "Local",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 1.0
@@ -907,7 +907,7 @@
       "@id": "#v31187158",
       "schema:name": "viet",
       "schema:description": "Vietnam",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 1.0
@@ -920,7 +920,7 @@
       "@id": "#v31187148",
       "schema:name": "prc",
       "schema:description": "PRChina",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 1.0
@@ -933,7 +933,7 @@
       "@id": "#v31187167",
       "schema:name": "mal",
       "schema:description": "Malaysia",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 1.0
@@ -946,7 +946,7 @@
       "@id": "#v31187154",
       "schema:name": "inconsistent",
       "schema:description": "Inconsistent",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Attribute",
       "cdif:qualifies": {
         "@id": "#v31187164"
@@ -962,7 +962,7 @@
       "@id": "#v31187164",
       "schema:name": "risk2aversion",
       "schema:description": "Risk aversion (wage)",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 4.0
@@ -975,7 +975,7 @@
       "@id": "#v31187178",
       "schema:name": "risk3aversion",
       "schema:description": "Risk aversion (rent)",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 4.0
@@ -988,7 +988,7 @@
       "@id": "#v31187173",
       "schema:name": "riskaversion",
       "schema:description": "Risk aversion (PCA)",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": -3.1519484519958496,
       "schema:maxValue": 1.406009554862976
@@ -1001,7 +1001,7 @@
       "@id": "#v31187152",
       "schema:name": "risk_miss",
       "schema:description": "Risk missing",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Attribute",
       "cdif:qualifies": {
         "@id": "#v31187150"
@@ -1016,7 +1016,7 @@
         "schema:DataDownload",
         "cdi:TabularTextDataSet"
       ],
-      "cdi:isDelimited": true,
+      "cdif:isDelimited": true,
       "schema:name": "country-public.tab",
       "schema:contentUrl": "https://dataverse.harvard.edu/api/access/datafile/7101636",
       "schema:encodingFormat": [
@@ -1040,7 +1040,7 @@
           "cdif:index": 0,
           "schema:name": "iso3n",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187113"
           }
         },
@@ -1048,7 +1048,7 @@
           "cdif:index": 1,
           "schema:name": "ccode",
           "cdif:physicalDataType": "xsd:string",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187114"
           }
         },
@@ -1056,7 +1056,7 @@
           "cdif:index": 2,
           "schema:name": "year",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187118"
           }
         },
@@ -1064,7 +1064,7 @@
           "cdif:index": 3,
           "schema:name": "cash_ipolate",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187111"
           }
         },
@@ -1072,7 +1072,7 @@
           "cdif:index": 4,
           "schema:name": "wage_ctrlstr_ipolate",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187120"
           }
         },
@@ -1080,7 +1080,7 @@
           "cdif:index": 5,
           "schema:name": "wage_cashier_ipolate",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187110"
           }
         },
@@ -1088,7 +1088,7 @@
           "cdif:index": 6,
           "schema:name": "wage_cashier_usd",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187115"
           }
         },
@@ -1096,7 +1096,7 @@
           "cdif:index": 7,
           "schema:name": "gdp_retail_propn",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187112"
           }
         },
@@ -1104,7 +1104,7 @@
           "cdif:index": 8,
           "schema:name": "tax",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187119"
           }
         },
@@ -1112,7 +1112,7 @@
           "cdif:index": 9,
           "schema:name": "gdp_pc",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187116"
           }
         },
@@ -1120,7 +1120,7 @@
           "cdif:index": 10,
           "schema:name": "popn_mm",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187117"
           }
         }
@@ -1131,7 +1131,7 @@
         "schema:DataDownload",
         "cdi:TabularTextDataSet"
       ],
-      "cdi:isDelimited": true,
+      "cdif:isDelimited": true,
       "schema:name": "lab-public.tab",
       "schema:contentUrl": "https://dataverse.harvard.edu/api/access/datafile/7101635",
       "schema:encodingFormat": [
@@ -1155,7 +1155,7 @@
           "cdif:index": 0,
           "schema:name": "id",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187145"
           }
         },
@@ -1163,7 +1163,7 @@
           "cdif:index": 1,
           "schema:name": "session",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187140"
           }
         },
@@ -1171,7 +1171,7 @@
           "cdif:index": 2,
           "schema:name": "total_excess",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187125"
           }
         },
@@ -1179,7 +1179,7 @@
           "cdif:index": 3,
           "schema:name": "correct_ans",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187142"
           }
         },
@@ -1187,7 +1187,7 @@
           "cdif:index": 4,
           "schema:name": "total_ans",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187135"
           }
         },
@@ -1195,7 +1195,7 @@
           "cdif:index": 5,
           "schema:name": "rmssd",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187124"
           }
         },
@@ -1203,7 +1203,7 @@
           "cdif:index": 6,
           "schema:name": "rmssd_base",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187137"
           }
         },
@@ -1211,7 +1211,7 @@
           "cdif:index": 7,
           "schema:name": "rmssd_1",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187139"
           }
         },
@@ -1219,7 +1219,7 @@
           "cdif:index": 8,
           "schema:name": "rmssd_2",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187121"
           }
         },
@@ -1227,7 +1227,7 @@
           "cdif:index": 9,
           "schema:name": "rmssd_3",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187133"
           }
         },
@@ -1235,7 +1235,7 @@
           "cdif:index": 10,
           "schema:name": "rmssd_math",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187128"
           }
         },
@@ -1243,7 +1243,7 @@
           "cdif:index": 11,
           "schema:name": "math",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187130"
           }
         },
@@ -1251,7 +1251,7 @@
           "cdif:index": 12,
           "schema:name": "confidence",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187141"
           }
         },
@@ -1259,7 +1259,7 @@
           "cdif:index": 13,
           "schema:name": "risk",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187138"
           }
         },
@@ -1267,7 +1267,7 @@
           "cdif:index": 14,
           "schema:name": "male",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187132"
           }
         },
@@ -1275,7 +1275,7 @@
           "cdif:index": 15,
           "schema:name": "retail_exp",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187134"
           }
         },
@@ -1283,7 +1283,7 @@
           "cdif:index": 16,
           "schema:name": "retailexpmths",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187129"
           }
         },
@@ -1291,7 +1291,7 @@
           "cdif:index": 17,
           "schema:name": "extraversion",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187127"
           }
         },
@@ -1299,7 +1299,7 @@
           "cdif:index": 18,
           "schema:name": "agreeableness",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187143"
           }
         },
@@ -1307,7 +1307,7 @@
           "cdif:index": 19,
           "schema:name": "conscientiousness",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187123"
           }
         },
@@ -1315,7 +1315,7 @@
           "cdif:index": 20,
           "schema:name": "neuroticism",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187122"
           }
         },
@@ -1323,7 +1323,7 @@
           "cdif:index": 21,
           "schema:name": "openness",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187126"
           }
         },
@@ -1331,7 +1331,7 @@
           "cdif:index": 22,
           "schema:name": "cash",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187131"
           }
         },
@@ -1339,7 +1339,7 @@
           "cdif:index": 23,
           "schema:name": "rmssd_delta",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187136"
           }
         },
@@ -1347,7 +1347,7 @@
           "cdif:index": 24,
           "schema:name": "age",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187144"
           }
         }
@@ -1358,7 +1358,7 @@
         "schema:DataDownload",
         "cdi:TabularTextDataSet"
       ],
-      "cdi:isDelimited": true,
+      "cdif:isDelimited": true,
       "schema:name": "survey-public.tab",
       "schema:contentUrl": "https://dataverse.harvard.edu/api/access/datafile/7101637",
       "schema:encodingFormat": [
@@ -1382,7 +1382,7 @@
           "cdif:index": 0,
           "schema:name": "cashier",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187182"
           }
         },
@@ -1390,7 +1390,7 @@
           "cdif:index": 1,
           "schema:name": "relwage",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187176"
           }
         },
@@ -1398,7 +1398,7 @@
           "cdif:index": 2,
           "schema:name": "choice",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187165"
           }
         },
@@ -1406,7 +1406,7 @@
           "cdif:index": 3,
           "schema:name": "risk",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187150"
           }
         },
@@ -1414,7 +1414,7 @@
           "cdif:index": 4,
           "schema:name": "passion",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187153"
           }
         },
@@ -1422,7 +1422,7 @@
           "cdif:index": 5,
           "schema:name": "stress",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187146"
           }
         },
@@ -1430,7 +1430,7 @@
           "cdif:index": 6,
           "schema:name": "satisfy",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187170"
           }
         },
@@ -1438,7 +1438,7 @@
           "cdif:index": 7,
           "schema:name": "attitude",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187168"
           }
         },
@@ -1446,7 +1446,7 @@
           "cdif:index": 8,
           "schema:name": "foreign",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187179"
           }
         },
@@ -1454,7 +1454,7 @@
           "cdif:index": 9,
           "schema:name": "tenure",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187156"
           }
         },
@@ -1462,7 +1462,7 @@
           "cdif:index": 10,
           "schema:name": "tenure_ln",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187157"
           }
         },
@@ -1470,7 +1470,7 @@
           "cdif:index": 11,
           "schema:name": "age",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187162"
           }
         },
@@ -1478,7 +1478,7 @@
           "cdif:index": 12,
           "schema:name": "age_ln",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187147"
           }
         },
@@ -1486,7 +1486,7 @@
           "cdif:index": 13,
           "schema:name": "eduyr",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187171"
           }
         },
@@ -1494,7 +1494,7 @@
           "cdif:index": 14,
           "schema:name": "eduyr_ln",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187163"
           }
         },
@@ -1502,7 +1502,7 @@
           "cdif:index": 15,
           "schema:name": "bmi",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187155"
           }
         },
@@ -1510,7 +1510,7 @@
           "cdif:index": 16,
           "schema:name": "exper",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187181"
           }
         },
@@ -1518,7 +1518,7 @@
           "cdif:index": 17,
           "schema:name": "exper_ln",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187160"
           }
         },
@@ -1526,7 +1526,7 @@
           "cdif:index": 18,
           "schema:name": "selfpay",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187183"
           }
         },
@@ -1534,7 +1534,7 @@
           "cdif:index": 19,
           "schema:name": "edulv",
           "cdif:physicalDataType": "xsd:string",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187175"
           }
         },
@@ -1542,7 +1542,7 @@
           "cdif:index": 20,
           "schema:name": "jobstart",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187159"
           }
         },
@@ -1550,7 +1550,7 @@
           "cdif:index": 21,
           "schema:name": "cashierstart",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187177"
           }
         },
@@ -1558,7 +1558,7 @@
           "cdif:index": 22,
           "schema:name": "selfpaystart",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187149"
           }
         },
@@ -1566,7 +1566,7 @@
           "cdif:index": 23,
           "schema:name": "mode_pref",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187184"
           }
         },
@@ -1574,7 +1574,7 @@
           "cdif:index": 24,
           "schema:name": "risk1",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187172"
           }
         },
@@ -1582,7 +1582,7 @@
           "cdif:index": 25,
           "schema:name": "risk2",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187166"
           }
         },
@@ -1590,7 +1590,7 @@
           "cdif:index": 26,
           "schema:name": "risk3",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187161"
           }
         },
@@ -1598,7 +1598,7 @@
           "cdif:index": 27,
           "schema:name": "wage_premium",
           "cdif:physicalDataType": "xsd:string",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187180"
           }
         },
@@ -1606,7 +1606,7 @@
           "cdif:index": 28,
           "schema:name": "reason_card",
           "cdif:physicalDataType": "xsd:string",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187169"
           }
         },
@@ -1614,7 +1614,7 @@
           "cdif:index": 29,
           "schema:name": "store",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187151"
           }
         },
@@ -1622,7 +1622,7 @@
           "cdif:index": 30,
           "schema:name": "local",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187174"
           }
         },
@@ -1630,7 +1630,7 @@
           "cdif:index": 31,
           "schema:name": "viet",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187158"
           }
         },
@@ -1638,7 +1638,7 @@
           "cdif:index": 32,
           "schema:name": "prc",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187148"
           }
         },
@@ -1646,7 +1646,7 @@
           "cdif:index": 33,
           "schema:name": "mal",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187167"
           }
         },
@@ -1654,7 +1654,7 @@
           "cdif:index": 34,
           "schema:name": "inconsistent",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187154"
           }
         },
@@ -1662,7 +1662,7 @@
           "cdif:index": 35,
           "schema:name": "risk2aversion",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187164"
           }
         },
@@ -1670,7 +1670,7 @@
           "cdif:index": 36,
           "schema:name": "risk3aversion",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187178"
           }
         },
@@ -1678,7 +1678,7 @@
           "cdif:index": 37,
           "schema:name": "riskaversion",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187173"
           }
         },
@@ -1686,7 +1686,7 @@
           "cdif:index": 38,
           "schema:name": "risk_miss",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v31187152"
           }
         }
@@ -1725,6 +1725,6 @@
       "schema:name": "Harvard Dataverse",
       "schema:url": "https://dataverse.harvard.edu/"
     },
-    "schema:description": "Converted from DDI Codebook 2.5 XML exported by Harvard Dataverse (DOI: 10.7910/DVN/CAKWNE) using ddi_to_cdif.py. DDI variable elements mapped to DDI-CDI InstanceVariable with intendedDataType from varFormat, role from intrvl attribute. Tab file column headers fetched from Dataverse to construct cdi:hasPhysicalMapping."
+    "schema:description": "Converted from DDI Codebook 2.5 XML exported by Harvard Dataverse (DOI: 10.7910/DVN/CAKWNE) using ddi_to_cdif.py. DDI variable elements mapped to DDI-CDI InstanceVariable with intendedDataType from varFormat, role from intrvl attribute. Tab file column headers fetched from Dataverse to construct cdif:hasPhysicalMapping."
   }
 }

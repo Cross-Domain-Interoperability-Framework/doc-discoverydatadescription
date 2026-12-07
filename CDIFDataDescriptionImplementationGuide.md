@@ -84,14 +84,14 @@ The classes this document specification uses, in alphabetical order. The root `s
 |-|-|-|
 |[Action](#action)|`schema:Action` or a subtype|An operation offered by a Web API; an item of its `potentialAction`.|
 |[Base Class DataSet](#base-class-dataset)|`schema:Dataset`|The described resource; the document root.|
-|[cdi:Category](#cdicategory)|`cdi:Category`|The category a CategoryStatistics is for; the value of `cdi:for`.|
+|[cdi:Category](#cdicategory)|`cdi:Category`|The category a CategoryStatistics is for; the value of `cdif:for`.|
 |[cdi:CategoryStatistics](#cdicategorystatistics)|`cdi:CategoryStatistics`|Statistics for one Category of an instance variable.|
 |[cdi:Statistics](#cdistatistics)|`cdi:Statistics`|A bundle of Statistic value objects for an instance variable.|
 |[cdif:EnumerationDomain](#cdifenumerationdomain)|`cdif:EnumerationDomain`|A codelist documented as an enumerated value domain; the value of `cdif:takesValuesFrom`.|
-|[cdif:PrimaryKey](#cdifprimarykey)|`cdif:PrimaryKey`|The primary key of the dataset; the value of `cdif:has_PrimaryKey`.|
-|[cdif:SentinelValueDomain](#cdifsentinelvaluedomain)|`cdif:SentinelValueDomain`|The sentinel (missing, not-applicable) codes of a variable; the value of `cdi:takesSentinelValuesFrom`.|
-|[cdi:StatisticsCollection](#cdistatisticscollection)|`cdi:StatisticsCollection`|A group of `cdi:Statistics` nodes; the value of `cdif:isDescribedBy_StatisticsCollection`, or an item of `cdif:statistics`.|
-|[cdif:SubstantiveValueDomain](#cdifsubstantivevaluedomain)|`cdif:SubstantiveValueDomain`|The valid, meaningful values of a variable; the value of `cdi:takesSubstantiveValuesFrom`.|
+|[cdif:PrimaryKey](#cdifprimarykey)|`cdif:PrimaryKey`|The primary key of the dataset; the value of `cdif:hasPrimaryKey`.|
+|[cdif:SentinelValueDomain](#cdifsentinelvaluedomain)|`cdif:SentinelValueDomain`|The sentinel (missing, not-applicable) codes of a variable; the value of `cdif:takesSentinelValuesFrom`.|
+|[cdi:StatisticsCollection](#cdistatisticscollection)|`cdi:StatisticsCollection`|A group of `cdi:Statistics` nodes; the value of `cdif:isDescribedByStatisticsCollection`, or an item of `cdif:statistics`.|
+|[cdif:SubstantiveValueDomain](#cdifsubstantivevaluedomain)|`cdif:SubstantiveValueDomain`|The valid, meaningful values of a variable; the value of `cdif:takesSubstantiveValuesFrom`.|
 |[cdi:InstanceVariable](#cdiinstancevariable)|`cdi:InstanceVariable` (with `schema:PropertyValue` or `schema:PropertyValueSpecification`)|A variable the dataset measures; the item type of `schema:variableMeasured`.|
 |[CdifPhysicalMapping](#cdifphysicalmapping)|`cdif:PhysicalMapping`, `cdif:TextMapping` or `cdif:LocatorMapping`|How one variable is realised in a distribution; an item of `cdif:hasPhysicalMapping`.|
 |[ContactPoint](#contactpoint)|`schema:ContactPoint`|How to contact a person; the value of a Person's `contactPoint`.|
@@ -163,10 +163,10 @@ An operation offered by a Web API; an item of its `potentialAction`.
 * **Content:** an action result object (the `actionResult` building block) -- typed `schema:DataDownload` but, unlike a file distribution, with **no** `schema:contentUrl` or `schema:contentSize` (the response is generated per request). It carries `schema:name`, `schema:description`, `schema:encodingFormat`, `dcterms:conformsTo`. It may optionally additionally be typed `cdi:PhysicalDataSet` (or a subclass `cdi:TabularTextDataSet` / `cdi:StructuredDataSet`).
 * **Description:** specifies the serialisation scheme (encoding format, information model) for the expected representation of the API response. The result describes the *bytes* the service produces; the WebAPI distribution itself describes the *service*. At the Data Description level, when the result is additionally typed `cdi:PhysicalDataSet`, it may carry the physical-realisation properties.
 
-- `cdi:characterSet` — character encoding of the response
-- `cdif:hasPhysicalMapping` — see [CdifPhysicalMapping](#cdifphysicalmapping). The `cdif:formats_InstanceVariable` references inside each mapping point at `@id`s in the parent Dataset's `schema:variableMeasured` (the API response is another physical realisation of those same InstanceVariables; do not redeclare the variables on the result).
+- `cdif:characterSet` — character encoding of the response
+- `cdif:hasPhysicalMapping` — see [CdifPhysicalMapping](#cdifphysicalmapping). The `cdif:formatsInstanceVariable` references inside each mapping point at `@id`s in the parent Dataset's `schema:variableMeasured` (the API response is another physical realisation of those same InstanceVariables; do not redeclare the variables on the result).
 
-At the Data Structure level, the result also carries `cdi:isStructuredBy` (an inline `cdi:DataStructure` or `@id`-reference to one declared elsewhere). The Data Structure referenced from a WebAPI's `schema:result` MAY differ from the one referenced by sibling DataDownload distributions — e.g., the API may serve a long-format variant of a wide-format file download. `cdi:PhysicalDataSet` typing belongs on the result, NOT on the WebAPI distribution itself.
+At the Data Structure level, the result also carries `cdif:isStructuredBy` (an inline `cdi:DataStructure` or `@id`-reference to one declared elsewhere). The Data Structure referenced from a WebAPI's `schema:result` MAY differ from the one referenced by sibling DataDownload distributions — e.g., the API may serve a long-format variant of a wide-format file download. `cdi:PhysicalDataSet` typing belongs on the result, NOT on the WebAPI distribution itself.
 
 ### schema:object
 
@@ -219,7 +219,7 @@ This profile applies to description of resources that can be described using the
 |`schema:spatialCoverage`|Optional, Repeatable|[Place](#place)|
 |`schema:temporalCoverage`|Optional, Repeatable|string (ISO 8601) or [time:ProperInterval](#timeproper-interval)|
 |`dqv:hasQualityMeasurement`|Optional, Repeatable|[dqv:QualityMeasurement](#dqvqualitymeasurement)|
-|`cdif:has_PrimaryKey`|Optional|[cdif:PrimaryKey](#cdifprimarykey)|
+|`cdif:hasPrimaryKey`|Optional|[cdif:PrimaryKey](#cdifprimarykey)|
 |`cdif:statistics`|Optional, Repeatable|[cdi:Statistics](#cdistatistics), [cdi:CategoryStatistics](#cdicategorystatistics), or [cdi:StatisticsCollection](#cdistatisticscollection); inline or `@id`-reference|
 
 **Required Properties from cdif Core profile** <a id="required-properties-from-cdif-core-profile"></a>
@@ -280,7 +280,7 @@ This profile applies to description of resources that can be described using the
 
 * **Cardinality:** Required if no url, Repeatable
 * **Content:** [DataDownload](#data-download) or [WebAPI](#web-api)
-* **Description:** specifies how to download the data in a specific format or access via a web API. This property describes where to get the data and in what format by using the schema:DataDownload type. If user must access data through a landing page, provide link to landing page in the \'url\' property for the dataset, not a distribution contentUrl. At the Data Description level, a DataDownload distribution gains cdi:characterSet and cdif:hasPhysicalMapping (per-field physical mappings); file size is recorded with the Core schema:contentSize property. A WebAPI distribution gains these on its potentialAction's schema:result rather than on the distribution itself.
+* **Description:** specifies how to download the data in a specific format or access via a web API. This property describes where to get the data and in what format by using the schema:DataDownload type. If user must access data through a landing page, provide link to landing page in the \'url\' property for the dataset, not a distribution contentUrl. At the Data Description level, a DataDownload distribution gains cdif:characterSet and cdif:hasPhysicalMapping (per-field physical mappings); file size is recorded with the Core schema:contentSize property. A WebAPI distribution gains these on its potentialAction's schema:result rather than on the distribution itself.
 
 ### schema:subjectOf
 
@@ -427,13 +427,13 @@ This profile applies to description of resources that can be described using the
 
 > **InstanceVariable across CDIF profiles.** The `schema:variableMeasured` item carries a different feature set depending on which CDIF profile a Dataset conforms to:
 >
-> | Profile | `@type` on the item | Carries value-domain properties (`cdi:takesSentinelValuesFrom`, `cdi:takesSubstantiveValuesFrom`)? | Notes |
+> | Profile | `@type` on the item | Carries value-domain properties (`cdif:takesSentinelValuesFrom`, `cdif:takesSubstantiveValuesFrom`)? | Notes |
 > |---|---|---|---|
 > | **Discovery** | `schema:PropertyValue` only | No | Lightweight: name, description, unit/code, propertyID, min/max. No CDIF additions. |
 > | **Data Description** | `schema:PropertyValue` + `cdi:InstanceVariable` | **Yes** | The InstanceVariable carries the value-domain links and all of the variable-level properties below. |
-> | **Data Structure** | `schema:PropertyValue` + `cdi:InstanceVariable` | **No** (disallowed at this level) | Value domains live on the `cdi:RepresentedVariable` inside the data structure's `cdi:DataStructureComponent`; the InstanceVariable links to it via `cdif:isDefinedBy_RepresentedVariable`. Whenever an InstanceVariable sets `cdif:isDefinedBy_RepresentedVariable`, whatever the linked RepresentedVariable carries, the SHACL rules forbid (`sh:maxCount 0`) `cdi:takesSubstantiveValuesFrom`, `cdi:takesSentinelValuesFrom`, `cdif:hasIntendedDataType`, `cdif:describedUnitOfMeasure`, `cdif:unitOfMeasureKind`, `cdi:measures`, `cdif:externalDefinition`, `cdif:uses_Concept` and `cdif:definition` on the InstanceVariable (`cdifd:InstanceVariableRepresentedVariableExclusivityShape` in `dataDescriptionRules.shacl`). `cdif:role`, `cdif:qualifies` and `cdif:simpleUnitOfMeasure` are not restricted. |
+> | **Data Structure** | `schema:PropertyValue` + `cdi:InstanceVariable` | **No** (disallowed at this level) | Value domains live on the `cdi:RepresentedVariable` inside the data structure's `cdi:DataStructureComponent`; the InstanceVariable links to it via `cdif:isDefinedByRepresentedVariable`. Whenever an InstanceVariable sets `cdif:isDefinedByRepresentedVariable`, whatever the linked RepresentedVariable carries, the SHACL rules forbid (`sh:maxCount 0`) `cdif:takesSubstantiveValuesFrom`, `cdif:takesSentinelValuesFrom`, `cdif:hasIntendedDataType`, `cdif:describedUnitOfMeasure`, `cdif:unitOfMeasureKind`, `cdif:measures`, `cdif:externalDefinition`, `cdif:usesConcept` and `cdif:definition` on the InstanceVariable (`cdifd:InstanceVariableRepresentedVariableExclusivityShape` in `dataDescriptionRules.shacl`). `cdif:role`, `cdif:qualifies` and `cdif:simpleUnitOfMeasure` are not restricted. |
 >
-> In practice this means: a Discovery-only consumer reads only the schema.org/PropertyValue shape; a Data Description consumer additionally interprets the `cdi:InstanceVariable` properties below; a Data Structure consumer interprets the InstanceVariable as a pointer (via `cdif:isDefinedBy_RepresentedVariable`) into a richer DDI-CDI structural description that lives alongside it.
+> In practice this means: a Discovery-only consumer reads only the schema.org/PropertyValue shape; a Data Description consumer additionally interprets the `cdi:InstanceVariable` properties below; a Data Structure consumer interprets the InstanceVariable as a pointer (via `cdif:isDefinedByRepresentedVariable`) into a richer DDI-CDI structural description that lives alongside it.
 
 ### schema:spatialCoverage
 
@@ -455,11 +455,11 @@ This profile applies to description of resources that can be described using the
 
 **Properties added in Data Description Profile** <a id="properties-added-in-data-description-profile"></a>
 
-### cdif:has_PrimaryKey
+### cdif:hasPrimaryKey
 
 * **Cardinality:** Optional
 * **Content:** [cdif:PrimaryKey](#cdifprimarykey)
-* **Description:** Primary key of the dataset: a `cdif:PrimaryKey` whose `cdif:isComposedOf` is an ordered list of `cdi:ComponentPosition` wrappers. Each wrapper carries `cdi:indexes` (an `@id`-reference to the `cdi:InstanceVariable` at that position, drawn from `schema:variableMeasured`) and `cdi:value` (the 1-based integer position in the key, default `1`). Together the wrappers identify each data instance. Matches the canonical DDI-CDI PrimaryKey structure defined in `ddi-cdif-data-structure`.
+* **Description:** Primary key of the dataset: a `cdif:PrimaryKey` whose `cdif:isComposedOf` is an ordered list of `cdi:ComponentPosition` wrappers. Each wrapper carries `cdif:indexes` (an `@id`-reference to the `cdi:InstanceVariable` at that position, drawn from `schema:variableMeasured`) and `cdif:value` (the 1-based integer position in the key, default `1`). Together the wrappers identify each data instance. Matches the canonical DDI-CDI PrimaryKey structure defined in `ddi-cdif-data-structure`.
 
 ### cdif:statistics
 
@@ -471,7 +471,7 @@ This profile applies to description of resources that can be described using the
 
 [^ Back to TOC](#table-of-contents)
 
-A minimal Category shape used as the target of a CategoryStatistics' `cdi:for`. CDIF simplifies the DDI-CDI InternationalString / LabelForDisplay / ObjectName valued properties to plain strings in the `cdif:` namespace.
+A minimal Category shape used as the target of a CategoryStatistics' `cdif:for`. CDIF simplifies the DDI-CDI InternationalString / LabelForDisplay / ObjectName valued properties to plain strings in the `cdif:` namespace.
 
 |property|cardinality|content|
 |-|-|-|
@@ -527,11 +527,11 @@ Statistics for a specific Category of an instance variable within a dataset.
 |property|cardinality|content|
 |-|-|-|
 |`@type`|**Required**, Repeatable|string.uri|
-|`cdi:for`|**Required**|inline [cdi:Category](#cdicategory) (cdif:name, cdif:descriptiveText, cdif:definition, cdif:displayLabel) or [object reference](#object-reference)|
-|`cdi:statistic`|**Required**, Repeatable|Array (at least one item) of inline Statistic value objects|
+|`cdif:for`|**Required**|inline [cdi:Category](#cdicategory) (cdif:name, cdif:descriptiveText, cdif:definition, cdif:displayLabel) or [object reference](#object-reference)|
+|`cdif:statistic`|**Required**, Repeatable|Array (at least one item) of inline Statistic value objects|
 |`@id`|Optional|string.uri|
 |`cdif:typeOfStatistic`|Optional|[cdifConceptOrTermOrString](#cdifconceptortermorstring): string, [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept|
-|`cdi:hasWeight`|Optional|[object reference](#object-reference) (`@id` only)|
+|`cdif:hasWeight`|Optional|[object reference](#object-reference) (`@id` only)|
 
 ### @id
 
@@ -545,13 +545,13 @@ Statistics for a specific Category of an instance variable within a dataset.
 * **Content:** string.uri
 * **Description:** MUST include `cdi:CategoryStatistics`.
 
-### cdi:for
+### cdif:for
 
 * **Cardinality:** Required
 * **Content:** inline [cdi:Category](#cdicategory) (cdif:name, cdif:descriptiveText, cdif:definition, cdif:displayLabel) or [object reference](#object-reference)
 * **Description:** The Category this CategoryStatistics is for (inline Category node or an `@id`-reference).
 
-### cdi:statistic
+### cdif:statistic
 
 * **Cardinality:** Required, Repeatable
 * **Content:** Array (at least one item) of inline Statistic value objects
@@ -563,7 +563,7 @@ Statistics for a specific Category of an instance variable within a dataset.
 * **Content:** [cdifConceptOrTermOrString](#cdifconceptortermorstring): string, [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept
 * **Description:** Controlled-vocabulary entry naming the kind of statistic.
 
-### cdi:hasWeight
+### cdif:hasWeight
 
 * **Cardinality:** Optional
 * **Content:** [object reference](#object-reference) (`@id` only)
@@ -578,12 +578,12 @@ A  named bundle of one or more Statistic value objects for an instance variable,
 |property|cardinality|content|
 |-|-|-|
 |`@type`|**Required**, Repeatable|string.uri|
-|`cdi:statistic`|**Required**, Repeatable|Array of Statistic value objects|
+|`cdif:statistic`|**Required**, Repeatable|Array of Statistic value objects|
 |`@id`|Optional|string.uri|
 |`cdif:typeOfStatistic`|Optional|[cdifConceptOrTermOrString](#cdifconceptortermorstring): string, [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept|
-|`cdi:hasWeight`|Optional|[object reference](#object-reference) (`@id` only)|
+|`cdif:hasWeight`|Optional|[object reference](#object-reference) (`@id` only)|
 |`cdif:appliesTo`|Optional, Repeatable|Array (at least one item) of [object reference](#object-reference)s (`@id` only)|
-|`cdif:has_CategoryStatistics`|Optional, Repeatable|Array of inline [cdi:CategoryStatistics](#cdicategorystatistics)|
+|`cdif:hasCategoryStatistics`|Optional, Repeatable|Array of inline [cdi:CategoryStatistics](#cdicategorystatistics)|
 
 ### @id
 
@@ -597,7 +597,7 @@ A  named bundle of one or more Statistic value objects for an instance variable,
 * **Content:** string.uri
 * **Description:** MUST include `cdi:Statistics`.
 
-### cdi:statistic
+### cdif:statistic
 
 * **Cardinality:** Required, Repeatable
 * **Content:** Array of Statistic value objects
@@ -609,7 +609,7 @@ A  named bundle of one or more Statistic value objects for an instance variable,
 * **Content:** [cdifConceptOrTermOrString](#cdifconceptortermorstring): string, [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept
 * **Description:** Controlled-vocabulary entry naming the kind of statistic -- e.g. mean, median, count, sum, stdDev.
 
-### cdi:hasWeight
+### cdif:hasWeight
 
 * **Cardinality:** Optional
 * **Content:** [object reference](#object-reference) (`@id` only)
@@ -621,11 +621,11 @@ A  named bundle of one or more Statistic value objects for an instance variable,
 * **Content:** Array (at least one item) of [object reference](#object-reference)s (`@id` only)
 * **Description:** CDIF addition (not in canonical DDI-CDI): the InstanceVariable(s) this Statistics bundle summarises -- the per-bundle "what these numbers describe" link. Each item references an InstanceVariable declared in `schema:variableMeasured`; inline variables are not permitted.
 
-### cdif:has_CategoryStatistics
+### cdif:hasCategoryStatistics
 
 * **Cardinality:** Optional, Repeatable
 * **Content:** Array of inline [cdi:CategoryStatistics](#cdicategorystatistics)
-* **Description:** CategoryStatistics entries breaking this Statistics bundle down by Category. Each CategoryStatistics carries its own inline Statistic value objects in `cdi:statistic`; a Statistic value object has no identity, so it cannot be given as an object reference. `cdif:` namespaced and target-suffixed because the DDI-CDI `cdi:has` association is polymorphic.
+* **Description:** CategoryStatistics entries breaking this Statistics bundle down by Category. Each CategoryStatistics carries its own inline Statistic value objects in `cdif:statistic`; a Statistic value object has no identity, so it cannot be given as an object reference. `cdif:` namespaced and target-suffixed because the DDI-CDI `cdi:has` association is polymorphic.
 
 ## cdif:EnumerationDomain
 
@@ -680,7 +680,7 @@ vocabulary documented as an enumerated value domain — typically a SKOS Concept
 
 [^ Back to TOC](#table-of-contents)
 
-The CDIF profile of DDI-CDI PrimaryKey: an ordered set of `cdi:InstanceVariable` references that uniquely identify a data instance. Used as the value of [cdif:has_PrimaryKey](#cdifhas_primarykey) on the root Dataset. Each variable's position in the key is recorded with an explicit `cdi:ComponentPosition` wrapper carrying `cdi:indexes` (the variable) and `cdi:value` (the integer position), matching the canonical DDI-CDI PrimaryKey structure defined in `ddi-cdif-data-structure`.
+The CDIF profile of DDI-CDI PrimaryKey: an ordered set of `cdi:InstanceVariable` references that uniquely identify a data instance. Used as the value of [cdif:hasPrimaryKey](#cdifhasprimarykey) on the root Dataset. Each variable's position in the key is recorded with an explicit `cdi:ComponentPosition` wrapper carrying `cdif:indexes` (the variable) and `cdif:value` (the integer position), matching the canonical DDI-CDI PrimaryKey structure defined in `ddi-cdif-data-structure`.
 
 |property|cardinality|content|
 |-|-|-|
@@ -704,13 +704,13 @@ The CDIF profile of DDI-CDI PrimaryKey: an ordered set of `cdi:InstanceVariable`
 
 * **Cardinality:** Required, Repeatable
 * **Content:** Array of `cdi:ComponentPosition` wrappers
-* **Description:** Ordered list of `cdi:ComponentPosition` wrappers, one per key component. Each wrapper holds a `cdi:value` (the 1-based integer position, default `1`) for its position, and `cdi:indexes` (an `@id`-reference to the variable used at that position in the key -- an inline variable definition is **not** permitted)
+* **Description:** Ordered list of `cdi:ComponentPosition` wrappers, one per key component. Each wrapper holds a `cdif:value` (the 1-based integer position, default `1`) for its position, and `cdif:indexes` (an `@id`-reference to the variable used at that position in the key -- an inline variable definition is **not** permitted)
 
 ## cdif:SentinelValueDomain
 
 [^ Back to TOC](#table-of-contents)
 
-The set of sentinel (missing / not-applicable / refusal / etc.) codes for an InstanceVariable, distinct from the substantive values the variable takes. Used as the value of `cdi:takesSentinelValuesFrom`. Same shape as `cdif:SubstantiveValueDomain` but typed `cdif:SentinelValueDomain` and intended for the non-substantive value codes (so survey "Don't know" / "Refused" codes, sensor `-9999`-style fill values, etc. are represented separately from valid measurements).
+The set of sentinel (missing / not-applicable / refusal / etc.) codes for an InstanceVariable, distinct from the substantive values the variable takes. Used as the value of `cdif:takesSentinelValuesFrom`. Same shape as `cdif:SubstantiveValueDomain` but typed `cdif:SentinelValueDomain` and intended for the non-substantive value codes (so survey "Don't know" / "Refused" codes, sensor `-9999`-style fill values, etc. are represented separately from valid measurements).
 
 |property|cardinality|content|
 |-|-|-|
@@ -752,14 +752,14 @@ The set of sentinel (missing / not-applicable / refusal / etc.) codes for an Ins
 
 [^ Back to TOC](#table-of-contents)
 
-Groups one or more `cdi:Statistics` nodes. A typical use is a dataset-level collection holding row-count / mean / stddev Statistics for each measured variable. Referenced from a cdi:InstanceVariable via `cdif:isDescribedBy_StatisticsCollection`, or from the root Dataset via `cdif:statistics`.
+Groups one or more `cdi:Statistics` nodes. A typical use is a dataset-level collection holding row-count / mean / stddev Statistics for each measured variable. Referenced from a cdi:InstanceVariable via `cdif:isDescribedByStatisticsCollection`, or from the root Dataset via `cdif:statistics`.
 
 |property|cardinality|content|
 |-|-|-|
 |`@type`|**Required**, Repeatable|string.uri|
-|`cdif:has_Statistics`|**Required**, Repeatable|[cdi:Statistics](#cdistatistics) or [object reference](#object-reference)|
+|`cdif:hasStatistics`|**Required**, Repeatable|[cdi:Statistics](#cdistatistics) or [object reference](#object-reference)|
 |`@id`|Optional|string.uri|
-|`cdi:hasWeight`|Optional|[object reference](#object-reference) (`@id` only)|
+|`cdif:hasWeight`|Optional|[object reference](#object-reference) (`@id` only)|
 |`cdif:indexedBy`|Optional, Repeatable|Array (at least one item) of [object reference](#object-reference)s (`@id` only)|
 
 ### @id
@@ -774,13 +774,13 @@ Groups one or more `cdi:Statistics` nodes. A typical use is a dataset-level coll
 * **Content:** string.uri
 * **Description:** MUST include `cdi:StatisticsCollection`.
 
-### cdif:has_Statistics
+### cdif:hasStatistics
 
 * **Cardinality:** Required, Repeatable
 * **Content:** [cdi:Statistics](#cdistatistics) or [object reference](#object-reference)
 * **Description:** Array (at least one item) of [cdi:Statistics](#cdistatistics) bundles carried by this collection, each inline or an object reference (`@id`). `cdif:` namespaced and target-suffixed because the DDI-CDI `cdi:has` association is polymorphic.
 
-### cdi:hasWeight
+### cdif:hasWeight
 
 * **Cardinality:** Optional
 * **Content:** [object reference](#object-reference) (`@id` only)
@@ -796,7 +796,7 @@ Groups one or more `cdi:Statistics` nodes. A typical use is a dataset-level coll
 
 [^ Back to TOC](#table-of-contents)
 
-The set of valid, meaningful values an InstanceVariable can take — distinct from sentinel (missing/not-applicable) codes, which live on a sibling `cdif:SentinelValueDomain`. Used as the value of `cdi:takesSubstantiveValuesFrom`. A single SubstantiveValueDomain node provides EITHER `cdif:takesValuesFrom` (an enumerated list of allowed values) OR `cdif:recommendedDataType` (one or more XSD data type tokens), or both.
+The set of valid, meaningful values an InstanceVariable can take — distinct from sentinel (missing/not-applicable) codes, which live on a sibling `cdif:SentinelValueDomain`. Used as the value of `cdif:takesSubstantiveValuesFrom`. A single SubstantiveValueDomain node provides EITHER `cdif:takesValuesFrom` (an enumerated list of allowed values) OR `cdif:recommendedDataType` (one or more XSD data type tokens), or both.
 
 |property|cardinality|content|
 |-|-|-|
@@ -852,21 +852,21 @@ A `schema:variableMeasured` item at the Data Description level is a CDIF profile
 |`cdif:physicalDataType`|Optional|[cdifConceptOrTermOrString](#cdifconceptortermorstring): string, [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept|
 |`cdif:role`|Optional|string (controlled-vocabulary entry)|
 |`cdif:simpleUnitOfMeasure`|Optional|string, [DefinedTerm](#defined-term), or [skos:Concept](#cdifconceptorterm)|
-|`cdif:uses_Concept`|Optional, Repeatable|Array of [cdifConceptOrTermOrString](#cdifconceptortermorstring): string, [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept|
-|`cdif:isDescribedBy_StatisticsCollection`|Optional|[cdi:StatisticsCollection](#cdistatisticscollection) or [object reference](#object-reference)|
+|`cdif:usesConcept`|Optional, Repeatable|Array of [cdifConceptOrTermOrString](#cdifconceptortermorstring): string, [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept|
+|`cdif:isDescribedByStatisticsCollection`|Optional|[cdi:StatisticsCollection](#cdistatisticscollection) or [object reference](#object-reference)|
 |`cdif:function`|Optional, Repeatable|Array of [cdifConceptOrTermOrString](#cdifconceptortermorstring): string, [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept|
 |`cdif:platformType`|Optional|[cdifConceptOrTermOrString](#cdifconceptortermorstring): string, [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept|
 |`cdif:source`|Optional|[object reference](#object-reference) or string|
 |`cdif:hasIntendedDataType`|Optional|[xsdDataType](#xsddatatype), [DefinedTerm](#defined-term), or [skos:Concept](#cdifconceptorterm)|
 |`cdif:describedUnitOfMeasure`|Optional|[cdifConceptOrTerm](#cdifconceptorterm): [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept (no plain string; for a plain-string unit use `cdif:simpleUnitOfMeasure`)|
-|`cdi:takesSentinelValuesFrom`|Optional, Repeatable|[cdif:SentinelValueDomain](#cdifsentinelvaluedomain) inline, or [object reference](#object-reference) (`@id` only)|
-|`cdi:takesSubstantiveValuesFrom`|Optional|[cdif:SubstantiveValueDomain](#cdifsubstantivevaluedomain) inline, or [object reference](#object-reference) (`@id` only)|
+|`cdif:takesSentinelValuesFrom`|Optional, Repeatable|[cdif:SentinelValueDomain](#cdifsentinelvaluedomain) inline, or [object reference](#object-reference) (`@id` only)|
+|`cdif:takesSubstantiveValuesFrom`|Optional|[cdif:SubstantiveValueDomain](#cdifsubstantivevaluedomain) inline, or [object reference](#object-reference) (`@id` only)|
 
 ### @id
 
 * **Cardinality:** Required
 * **Content:** string.uri
-* **Description:** URI identifier for the variable; the target of `cdif:formats_InstanceVariable` references in physical mappings and of `cdi:indexes` references in keys.
+* **Description:** URI identifier for the variable; the target of `cdif:formatsInstanceVariable` references in physical mappings and of `cdif:indexes` references in keys.
 
 ### @type
 
@@ -896,15 +896,15 @@ A `schema:variableMeasured` item at the Data Description level is a CDIF profile
 
 * **Cardinality:** Optional
 * **Content:** string, [DefinedTerm](#defined-term), or [skos:Concept](#cdifconceptorterm)
-* **Description:** Simple text-based unit of measure for the values of this variable. For a controlled-vocabulary unit entry, use `cdi:describedUnitOfMeasure` instead.
+* **Description:** Simple text-based unit of measure for the values of this variable. For a controlled-vocabulary unit entry, use `cdif:describedUnitOfMeasure` instead.
 
-### cdif:uses_Concept
+### cdif:usesConcept
 
 * **Cardinality:** Optional, Repeatable
 * **Content:** Array of [cdifConceptOrTermOrString](#cdifconceptortermorstring): string, [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept
-* **Description:** The concept(s) this variable measures or represents. Narrower than `schema:propertyID`, which names the property a PropertyValue states. Not a link to a RepresentedVariable: to link the variable to a RepresentedVariable, use `cdif:isDefinedBy_RepresentedVariable`. Named `cdif:uses` until 2026-12-01.
+* **Description:** The concept(s) this variable measures or represents. Narrower than `schema:propertyID`, which names the property a PropertyValue states. Not a link to a RepresentedVariable: to link the variable to a RepresentedVariable, use `cdif:isDefinedByRepresentedVariable`. Named `cdif:uses` until 2026-12-01.
 
-### cdif:isDescribedBy_StatisticsCollection
+### cdif:isDescribedByStatisticsCollection
 
 * **Cardinality:** Optional
 * **Content:** [cdi:StatisticsCollection](#cdistatisticscollection) or [object reference](#object-reference)
@@ -940,13 +940,13 @@ A `schema:variableMeasured` item at the Data Description level is a CDIF profile
 * **Content:** [cdifConceptOrTerm](#cdifconceptorterm): [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept (no plain string; for a plain-string unit use `cdif:simpleUnitOfMeasure`)
 * **Description:** The unit in which the data values are measured (kg, pound, euro), expressed as a value from a controlled system of entries (i.e., QDT). Supports the provision of an identifier for the entry in the authoritative source (a URI, etc.), and the specific vocabulary.
 
-### cdi:takesSentinelValuesFrom
+### cdif:takesSentinelValuesFrom
 
 * **Cardinality:** Optional, Repeatable
 * **Content:** [cdif:SentinelValueDomain](#cdifsentinelvaluedomain) inline, or [object reference](#object-reference) (`@id` only)
 * **Description:** Sentinel (missing / not-applicable) value domain(s) for this variable. Added at the Data Description profile level; not present at the Discovery level; disallowed at the Data Structure level where the property lives on the RepresentedVariable.
 
-### cdi:takesSubstantiveValuesFrom
+### cdif:takesSubstantiveValuesFrom
 
 * **Cardinality:** Optional
 * **Content:** [cdif:SubstantiveValueDomain](#cdifsubstantivevaluedomain) inline, or [object reference](#object-reference) (`@id` only)
@@ -962,22 +962,22 @@ A `schema:variableMeasured` item at the Data Description level is a CDIF profile
 
 [^ Back to TOC](#table-of-contents)
 
-Defines the physical realisation of one field in a tabular or structured dataset distribution — the column index (for tabular), the locator (for structured/hierarchical formats like NetCDF/HDF5), the physical type, format pattern, length, null sequence, defaults, etc., and a `cdif:formats_InstanceVariable` reference linking the column or path back to the `cdi:InstanceVariable` it realises in the parent dataset's `schema:variableMeasured`. Each item in a distribution's `cdif:hasPhysicalMapping` array is one CdifPhysicalMapping node. When a WebAPI distribution's `schema:potentialAction/schema:result` carries `cdif:hasPhysicalMapping`, the same shape applies to the response columns and the same `@id`s are referenced (a WebAPI response is another physical realisation of the same conceptual variables; do not redeclare the InstanceVariables themselves on the result).
+Defines the physical realisation of one field in a tabular or structured dataset distribution — the column index (for tabular), the locator (for structured/hierarchical formats like NetCDF/HDF5), the physical type, format pattern, length, null sequence, defaults, etc., and a `cdif:formatsInstanceVariable` reference linking the column or path back to the `cdi:InstanceVariable` it realises in the parent dataset's `schema:variableMeasured`. Each item in a distribution's `cdif:hasPhysicalMapping` array is one CdifPhysicalMapping node. When a WebAPI distribution's `schema:potentialAction/schema:result` carries `cdif:hasPhysicalMapping`, the same shape applies to the response columns and the same `@id`s are referenced (a WebAPI response is another physical realisation of the same conceptual variables; do not redeclare the InstanceVariables themselves on the result).
 
 |property|cardinality|content|
 |-|-|-|
 |`cdif:index`|Required if `@type` is `cdif:TextMapping` for a `cdi:TabularTextDataSet`|integer (≥ 0)|
-|`cdi:locator`|Required if `@type` is `cdif:LocatorMapping` for a `cdi:StructuredDataSet`|string|
+|`cdif:locator`|Required if `@type` is `cdif:LocatorMapping` for a `cdi:StructuredDataSet`|string|
 |`cdif:format`|Optional|string|
 |`cdif:physicalDataType`|Optional|[cdifConceptOrTermOrString](#cdifconceptortermorstring): string, [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept|
-|`cdif:formats_InstanceVariable`|Optional (SHACL warns if absent)|[object reference](#object-reference) (`@id` to a `schema:variableMeasured` item on the parent Dataset)|
-|`cdi:length`|Optional|integer|
-|`cdi:nullSequence`|Optional|string|
-|`cdi:defaultValue`|Optional|string|
-|`cdi:scale`|Optional|integer|
-|`cdi:decimalPositions`|Optional|integer|
-|`cdi:minimumLength`, `cdi:maximumLength`|Optional|integer|
-|`cdi:isRequired`|Optional, default `false`|boolean|
+|`cdif:formatsInstanceVariable`|Optional (SHACL warns if absent)|[object reference](#object-reference) (`@id` to a `schema:variableMeasured` item on the parent Dataset)|
+|`cdif:length`|Optional|integer|
+|`cdif:nullSequence`|Optional|string|
+|`cdif:defaultValue`|Optional|string|
+|`cdif:scale`|Optional|integer|
+|`cdif:decimalPositions`|Optional|integer|
+|`cdif:minimumLength`, `cdif:maximumLength`|Optional|integer|
+|`cdif:isRequired`|Optional, default `false`|boolean|
 
 ### cdif:index
 
@@ -985,7 +985,7 @@ Defines the physical realisation of one field in a tabular or structured dataset
 * **Content:** integer (≥ 0)
 * **Description:** Non-negative integer that orders the fields in the data structure (column number, 0-based). Required for `cdi:TabularTextDataSet`; for `cdi:StructuredDataSet` use `cdif:locator` instead.
 
-### cdi:locator
+### cdif:locator
 
 * **Cardinality:** Required if `@type` is `cdif:LocatorMapping` for a `cdi:StructuredDataSet`
 * **Content:** string
@@ -1001,51 +1001,51 @@ Defines the physical realisation of one field in a tabular or structured dataset
 
 * **Cardinality:** Optional
 * **Content:** [cdifConceptOrTermOrString](#cdifconceptortermorstring): string, [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept
-* **Description:** Name of the physical data type for the field as it appears in the file (e.g., `float64`, `int32`, `string`, `dateTime`). Distinct from `cdi:hasIntendedDataType` on the InstanceVariable, which is the conceptual data type.
+* **Description:** Name of the physical data type for the field as it appears in the file (e.g., `float64`, `int32`, `string`, `dateTime`). Distinct from `cdif:hasIntendedDataType` on the InstanceVariable, which is the conceptual data type.
 
-### cdif:formats_InstanceVariable
+### cdif:formatsInstanceVariable
 
 * **Cardinality:** Optional (SHACL warns if absent)
 * **Content:** [object reference](#object-reference) (`@id` to a `schema:variableMeasured` item on the parent Dataset)
 * **Description:** Links this column / path back to the `cdi:InstanceVariable` it physically realises. The `@id` MUST match the `@id` of an item in the parent dataset's `schema:variableMeasured`. SHACL warns if missing (the link is what makes the mapping useful).
 
-### cdi:length
+### cdif:length
 
 * **Cardinality:** Optional
 * **Content:** integer
 * **Description:** Column width for fixed-width tabular text.
 
-### cdi:nullSequence
+### cdif:nullSequence
 
 * **Cardinality:** Optional
 * **Content:** string
 * **Description:** Literal token that represents a null/missing value for this field (e.g., `NA`, `-9999`, empty string). Becomes the null annotation for the described column.
 
-### cdi:defaultValue
+### cdif:defaultValue
 
 * **Cardinality:** Optional
 * **Content:** string
 * **Description:** Default value substituted when the field is empty.
 
-### cdi:scale
+### cdif:scale
 
 * **Cardinality:** Optional
 * **Content:** integer
 * **Description:** Scale factor to apply to stored values to recover the conceptual value.
 
-### cdi:decimalPositions
+### cdif:decimalPositions
 
 * **Cardinality:** Optional
 * **Content:** integer
 * **Description:** Number of decimal positions (digits after the decimal separator) used to encode the value.
 
-### cdi:minimumLength, cdi:maximumLength
+### cdif:minimumLength, cdif:maximumLength
 
 * **Cardinality:** Optional
 * **Content:** integer
 * **Description:** Bounds on the textual length of values for this field.
 
-### cdi:isRequired
+### cdif:isRequired
 
 * **Cardinality:** Optional, default `false`
 * **Content:** boolean
@@ -1120,7 +1120,7 @@ file-based access to a resource via URL; the DataDownload object provides a link
 |`spdx:checksum`|Optional|[spdx:Checksum](#spdxchecksum-1)|
 |`dcterms:conformsTo`|Optional, Repeatable|[object reference](#object-reference)|
 |`schema:provider`|Optional, Repeatable|[object reference](#object-reference), [Person](#person), or [Organization](#organization)|
-|`cdi:characterSet`|Optional|string|
+|`cdif:characterSet`|Optional|string|
 
 ### @id
 
@@ -1176,7 +1176,7 @@ file-based access to a resource via URL; the DataDownload object provides a link
 * **Content:** [object reference](#object-reference), [Person](#person), or [Organization](#organization)
 * **Description:** The agent responsible for access to the described resource. Use contact for this agent to report access problems.
 
-### cdi:characterSet
+### cdif:characterSet
 
 * **Cardinality:** Optional
 * **Content:** string
@@ -1188,7 +1188,7 @@ A schema:DataDownload distribution should additionally be typed cdi:PhysicalData
 
 ### cdi:TabularTextDataSet
 
-- A distribution whose @type also contains cdi:TabularTextDataSet is a delimited or fixed-width text file (CSV, TSV, fixed-width). It **requires** cdif:hasPhysicalMapping (per-field mappings are cdif:TextMapping), and exactly one of cdi:isDelimited / cdi:isFixedWidth must be present with the value true (if the other is present it must be false; the cdi:isDelimited default of true does not count, so a delimited file states `cdi:isDelimited: true`). Optional layout properties: cdi:arrayBase (integer, default 1), cdi:commentPrefix (string), cdi:delimiter (string), cdi:escapeCharacter (string), cdi:hasHeader (boolean, default true), cdi:headerIsCaseSensitive (boolean, default false), cdi:headerRowCount (integer, default 1), cdi:isDelimited (boolean), cdi:isFixedWidth (boolean), cdi:lineTerminator (array of string), cdi:nullSequence (string), cdi:quoteCharacter (string, default `"`), cdi:skipBlankRows (boolean, default false), cdi:skipDataColumns (integer, default 0), cdi:skipInitialSpace (boolean), cdi:skipRows (integer, default 0), cdi:tableDirection {Auto, Ltr, Rtl}, cdi:textDirection {Auto, Inherit, Ltr, Rtl}, cdi:treatConsecutiveDelimitersAsOne (boolean, default false), cdi:trim {Both, End, Neither, Start}.
+- A distribution whose @type also contains cdi:TabularTextDataSet is a delimited or fixed-width text file (CSV, TSV, fixed-width). It **requires** cdif:hasPhysicalMapping (per-field mappings are cdif:TextMapping), and exactly one of cdif:isDelimited / cdif:isFixedWidth must be present with the value true (if the other is present it must be false; the cdif:isDelimited default of true does not count, so a delimited file states `cdif:isDelimited: true`). Optional layout properties: cdif:arrayBase (integer, default 1), cdif:commentPrefix (string), cdif:delimiter (string), cdif:escapeCharacter (string), cdif:hasHeader (boolean, default true), cdif:headerIsCaseSensitive (boolean, default false), cdif:headerRowCount (integer, default 1), cdif:isDelimited (boolean), cdif:isFixedWidth (boolean), cdif:lineTerminator (array of string), cdif:nullSequence (string), cdif:quoteCharacter (string, default `"`), cdif:skipBlankRows (boolean, default false), cdif:skipDataColumns (integer, default 0), cdif:skipInitialSpace (boolean), cdif:skipRows (integer, default 0), cdif:tableDirection {Auto, Ltr, Rtl}, cdif:textDirection {Auto, Inherit, Ltr, Rtl}, cdif:treatConsecutiveDelimitersAsOne (boolean, default false), cdif:trim {Both, End, Neither, Start}.
 
 ### cdi:StructuredDataSet
 
@@ -2294,13 +2294,13 @@ A SKOS Concept in JSON-LD form: a unit of thought within a concept scheme. Used 
 
 [^ Back to TOC](#table-of-contents)
 
-A data type that can be a plain string or a [cdifConceptOrTerm](#cdifconceptorterm) ([object reference](#object-reference), [DefinedTerm](#defined-term) or skos:Concept). The plain string is for legacy or single-word labels not yet bound to a vocabulary. Used by `cdif:uses_Concept`, `cdif:function`, `cdif:platformType`, `cdif:physicalDataType` and `cdif:typeOfStatistic`.
+A data type that can be a plain string or a [cdifConceptOrTerm](#cdifconceptorterm) ([object reference](#object-reference), [DefinedTerm](#defined-term) or skos:Concept). The plain string is for legacy or single-word labels not yet bound to a vocabulary. Used by `cdif:usesConcept`, `cdif:function`, `cdif:platformType`, `cdif:physicalDataType` and `cdif:typeOfStatistic`.
 
 ## xsdDataType
 
 [^ Back to TOC](#table-of-contents)
 
-An enumeration of XML Schema datatype identifiers (xsd:* namespaced), used as a string value for [cdi:hasIntendedDataType](#cdiinstancevariable) on an InstanceVariable when the intended data type is a standard XSD primitive. Values:
+An enumeration of XML Schema datatype identifiers (xsd:* namespaced), used as a string value for [cdif:hasIntendedDataType](#cdiinstancevariable) on an InstanceVariable when the intended data type is a standard XSD primitive. Values:
 
 `xsd:anyURI`, `xsd:base64Binary`, `xsd:boolean`, `xsd:byte`, `xsd:date`, `xsd:dateTime`, `xsd:decimal`, `xsd:double`, `xsd:float`, `xsd:gDay`, `xsd:gMonth`, `xsd:gMonthDay`, `xsd:gYear`, `xsd:gYearMonth`, `xsd:hexBinary`, `xsd:int`, `xsd:integer`, `xsd:language`, `xsd:long`, `xsd:Name`, `xsd:NCName`, `xsd:NMTOKEN`, `xsd:negativeInteger`, `xsd:nonNegativeInteger`, `xsd:nonPositiveInteger`, `xsd:normalizedString`, `xsd:positiveInteger`, `xsd:short`, `xsd:string`, `xsd:time`, `xsd:token`, `xsd:unsignedByte`, `xsd:unsignedInt`, `xsd:unsignedLong`, `xsd:unsignedShort`.
 

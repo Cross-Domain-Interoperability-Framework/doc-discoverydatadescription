@@ -54,7 +54,7 @@
       "@id": "#v33797335",
       "schema:name": "Country",
       "schema:description": "Country",
-      "cdi:intendedDataType": "xsd:string",
+      "cdif:hasIntendedDataType": "xsd:string",
       "cdif:role": "Dimension"
     },
     {
@@ -65,7 +65,7 @@
       "@id": "#v33797332",
       "schema:name": "Year",
       "schema:description": "Year",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Dimension",
       "schema:minValue": 2003.0,
       "schema:maxValue": 2023.0
@@ -78,7 +78,7 @@
       "@id": "#v33797336",
       "schema:name": "Temperature (°C)",
       "schema:description": "Temperature (°C)",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 15.02841633,
       "schema:maxValue": 29.82225973
@@ -91,7 +91,7 @@
       "@id": "#v33797334",
       "schema:name": "Precipitation (mm)",
       "schema:description": "Precipitation (mm)",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 512.3340491,
       "schema:maxValue": 2998.466074
@@ -104,7 +104,7 @@
       "@id": "#v33797330",
       "schema:name": "Zoonotic Cases",
       "schema:description": "Zoonotic Cases",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 74.0,
       "schema:maxValue": 128.0
@@ -117,7 +117,7 @@
       "@id": "#v33797333",
       "schema:name": "Population Density (per km^2)",
       "schema:description": "Population Density (per km^2)",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 51.28098631,
       "schema:maxValue": 498.1982563
@@ -130,7 +130,7 @@
       "@id": "#v33797331",
       "schema:name": "Urbanization Rate (%)",
       "schema:description": "Urbanization Rate (%)",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 30.28221257,
       "schema:maxValue": 89.90642288
@@ -142,7 +142,7 @@
         "schema:DataDownload",
         "cdi:TabularTextDataSet"
       ],
-      "cdi:isDelimited": true,
+      "cdif:isDelimited": true,
       "schema:name": "0727 zion data.tab",
       "schema:contentUrl": "https://dataverse.harvard.edu/api/access/datafile/10407725",
       "schema:encodingFormat": [
@@ -166,7 +166,7 @@
           "cdif:index": 0,
           "schema:name": "Country",
           "cdif:physicalDataType": "xsd:string",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v33797335"
           }
         },
@@ -174,7 +174,7 @@
           "cdif:index": 1,
           "schema:name": "Year",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v33797332"
           }
         },
@@ -182,7 +182,7 @@
           "cdif:index": 2,
           "schema:name": "Temperature (°C)",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v33797336"
           }
         },
@@ -190,7 +190,7 @@
           "cdif:index": 3,
           "schema:name": "Precipitation (mm)",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v33797334"
           }
         },
@@ -198,7 +198,7 @@
           "cdif:index": 4,
           "schema:name": "Zoonotic Cases",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v33797330"
           }
         },
@@ -206,7 +206,7 @@
           "cdif:index": 5,
           "schema:name": "Population Density (per km^2)",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v33797333"
           }
         },
@@ -214,7 +214,7 @@
           "cdif:index": 6,
           "schema:name": "Urbanization Rate (%)",
           "cdif:physicalDataType": "xsd:decimal",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "#v33797331"
           }
         }
@@ -253,6 +253,6 @@
       "schema:name": "Harvard Dataverse",
       "schema:url": "https://dataverse.harvard.edu/"
     },
-    "schema:description": "Converted from DDI Codebook 2.5 XML exported by Harvard Dataverse (DOI: 10.7910/DVN/KEHRVK) using ddi_to_cdif.py. DDI variable elements mapped to DDI-CDI InstanceVariable with intendedDataType from varFormat, role from intrvl attribute. Tab file column headers fetched from Dataverse to construct cdi:hasPhysicalMapping."
+    "schema:description": "Converted from DDI Codebook 2.5 XML exported by Harvard Dataverse (DOI: 10.7910/DVN/KEHRVK) using ddi_to_cdif.py. DDI variable elements mapped to DDI-CDI InstanceVariable with intendedDataType from varFormat, role from intrvl attribute. Tab file column headers fetched from Dataverse to construct cdif:hasPhysicalMapping."
   }
 }

@@ -509,16 +509,16 @@
         "spdx:algorithm": "SHA256",
         "spdx:checksumValue": "a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2"
       },
-      "cdi:characterSet": "UTF-8",
+      "cdif:characterSet": "UTF-8",
       "schema:contentSize": "4.6 MB",
-      "cdi:isDelimited": true,
-      "cdi:delimiter": ",",
-      "cdi:hasHeader": true,
-      "cdi:headerRowCount": 1,
-      "cdi:commentPrefix": "#",
-      "cdi:skipRows": 0,
-      "cdi:skipBlankRows": true,
-      "cdi:quoteCharacter": "\"",
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasHeader": true,
+      "cdif:headerRowCount": 1,
+      "cdif:commentPrefix": "#",
+      "cdif:skipRows": 0,
+      "cdif:skipBlankRows": true,
+      "cdif:quoteCharacter": "\"",
       "schema:additionalProperty": [
         {
           "@type": [
@@ -546,9 +546,9 @@
           "cdif:index": 0,
           "cdif:format": "decimal",
           "cdif:physicalDataType": "float64",
-          "cdi:nullSequence": "NA",
-          "cdi:isRequired": true,
-          "cdif:formats_InstanceVariable": {
+          "cdif:nullSequence": "NA",
+          "cdif:isRequired": true,
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:KJTFKurNFu"
           }
         },
@@ -556,11 +556,11 @@
           "cdif:index": 1,
           "cdif:format": "decimal",
           "cdif:physicalDataType": "float64",
-          "cdi:nullSequence": "-9999",
-          "cdi:defaultValue": "0.0",
-          "cdi:decimalPositions": 4,
-          "cdi:isRequired": false,
-          "cdif:formats_InstanceVariable": {
+          "cdif:nullSequence": "-9999",
+          "cdif:defaultValue": "0.0",
+          "cdif:decimalPositions": 4,
+          "cdif:isRequired": false,
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:OjHgIDO"
           }
         }
@@ -593,21 +593,21 @@
         {
           "cdif:format": "decimal",
           "cdif:physicalDataType": "float32",
-          "cdi:locator": "/measurements/wavelength",
-          "cdi:nullSequence": "NaN",
-          "cdi:isRequired": true,
-          "cdif:formats_InstanceVariable": {
+          "cdif:locator": "/measurements/wavelength",
+          "cdif:nullSequence": "NaN",
+          "cdif:isRequired": true,
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:KJTFKurNFu"
           }
         },
         {
           "cdif:format": "decimal",
           "cdif:physicalDataType": "float32",
-          "cdi:locator": "/measurements/intensity",
-          "cdi:scale": 1000,
-          "cdi:decimalPositions": 6,
-          "cdi:isRequired": true,
-          "cdif:formats_InstanceVariable": {
+          "cdif:locator": "/measurements/intensity",
+          "cdif:scale": 1000,
+          "cdif:decimalPositions": 6,
+          "cdif:isRequired": true,
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:OjHgIDO"
           }
         }
@@ -680,19 +680,19 @@
             "schema:encodingFormat": [
               "text/csv"
             ],
-            "cdi:characterSet": "UTF-8",
+            "cdif:characterSet": "UTF-8",
             "schema:contentSize": "0.8 MB",
-            "cdi:isDelimited": true,
-            "cdi:delimiter": ",",
-            "cdi:hasHeader": true,
-            "cdi:headerRowCount": 1,
+            "cdif:isDelimited": true,
+            "cdif:delimiter": ",",
+            "cdif:hasHeader": true,
+            "cdif:headerRowCount": 1,
             "cdif:hasPhysicalMapping": [
               {
                 "cdif:index": 0,
                 "cdif:format": "decimal",
                 "cdif:physicalDataType": "float64",
-                "cdi:isRequired": true,
-                "cdif:formats_InstanceVariable": {
+                "cdif:isRequired": true,
+                "cdif:formatsInstanceVariable": {
                   "@id": "ex:KJTFKurNFu"
                 }
               },
@@ -700,8 +700,8 @@
                 "cdif:index": 1,
                 "cdif:format": "decimal",
                 "cdif:physicalDataType": "float64",
-                "cdi:isRequired": false,
-                "cdif:formats_InstanceVariable": {
+                "cdif:isRequired": false,
+                "cdif:formatsInstanceVariable": {
                   "@id": "ex:OjHgIDO"
                 }
               }
@@ -774,7 +774,7 @@
       "schema:url": "http://example.com/resource?foo=bar#furlong",
       "schema:identifier": "ex:KJTFKurNFu",
       "cdif:physicalDataType": "float64",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "cdif:name": [
         "RbMivCtraTmzms"
@@ -790,8 +790,8 @@
         "schema:identifier": "http://qudt.org/vocab/unit/DEG_C",
         "schema:inDefinedTermSet": "http://qudt.org/vocab/unit/"
       },
-      "cdi:simpleUnitOfMeasure": "Cel",
-      "cdif:uses_Concept": [
+      "cdif:simpleUnitOfMeasure": "Cel",
+      "cdif:usesConcept": [
         {
           "@id": "http://vocab.nerc.ac.uk/collection/P01/current/TEMPST01/"
         }
@@ -838,7 +838,7 @@
       "schema:url": "http://example.com/resource?foo=bar#stone",
       "schema:identifier": "ex:OjHgIDO",
       "cdif:physicalDataType": "float32",
-      "cdi:intendedDataType": "xsd:float",
+      "cdif:hasIntendedDataType": "xsd:float",
       "cdif:role": "Dimension",
       "cdif:name": [
         "jzgZCegiTFYBSmsSh"
@@ -846,7 +846,7 @@
       "cdif:displayLabel": [
         "Measurement Depth"
       ],
-      "cdi:simpleUnitOfMeasure": "m",
+      "cdif:simpleUnitOfMeasure": "m",
       "cdif:qualifies": {
         "@id": "ex:KJTFKurNFu"
       }

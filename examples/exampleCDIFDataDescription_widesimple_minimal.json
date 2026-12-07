@@ -28,41 +28,41 @@
       "schema:encodingFormat": [
         "text/csv"
       ],
-      "cdi:isDelimited": true,
+      "cdif:isDelimited": true,
       "cdif:hasPhysicalMapping": [
         {
           "cdif:index": 0,
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var-station"
           }
         },
         {
           "cdif:index": 1,
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var-sample-date"
           }
         },
         {
           "cdif:index": 2,
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var-ph"
           }
         },
         {
           "cdif:index": 3,
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var-temperature"
           }
         },
         {
           "cdif:index": 4,
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var-salinity"
           }
         },
         {
           "cdif:index": 5,
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var-oxygen"
           }
         }

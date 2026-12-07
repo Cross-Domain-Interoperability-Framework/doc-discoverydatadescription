@@ -72,7 +72,7 @@
       "schema:encodingFormat": [
         "text/csv"
       ],
-      "cdi:characterSet": "UTF-8",
+      "cdif:characterSet": "UTF-8",
       "schema:contentSize": "712 KB",
       "spdx:checksum": {
         "@type": [
@@ -81,12 +81,12 @@
         "spdx:algorithm": "SHA256",
         "spdx:checksumValue": "8b1a7c3e5d9f0a2b4c6d8e0f1a3b5c7d9e1f2a4b6c8d0e2f4a6b8c0d2e4f6a8b"
       },
-      "cdi:isDelimited": true,
-      "cdi:delimiter": ",",
-      "cdi:hasHeader": true,
-      "cdi:headerRowCount": 1,
-      "cdi:quoteCharacter": "\"",
-      "cdi:skipBlankRows": true,
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasHeader": true,
+      "cdif:headerRowCount": 1,
+      "cdif:quoteCharacter": "\"",
+      "cdif:skipBlankRows": true,
       "schema:additionalProperty": [
         {
           "@type": [
@@ -114,8 +114,8 @@
           "cdif:index": 0,
           "cdif:format": "string",
           "cdif:physicalDataType": "string",
-          "cdi:isRequired": true,
-          "cdif:formats_InstanceVariable": {
+          "cdif:isRequired": true,
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var-station"
           }
         },
@@ -123,8 +123,8 @@
           "cdif:index": 1,
           "cdif:format": "YYYY-MM-DD",
           "cdif:physicalDataType": "date",
-          "cdi:isRequired": true,
-          "cdif:formats_InstanceVariable": {
+          "cdif:isRequired": true,
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var-sample-date"
           }
         },
@@ -132,8 +132,8 @@
           "cdif:index": 2,
           "cdif:format": "string",
           "cdif:physicalDataType": "string",
-          "cdi:isRequired": true,
-          "cdif:formats_InstanceVariable": {
+          "cdif:isRequired": true,
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var-parameter"
           }
         },
@@ -141,9 +141,9 @@
           "cdif:index": 3,
           "cdif:format": "decimal",
           "cdif:physicalDataType": "float64",
-          "cdi:nullSequence": "NA",
-          "cdi:isRequired": true,
-          "cdif:formats_InstanceVariable": {
+          "cdif:nullSequence": "NA",
+          "cdif:isRequired": true,
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var-value"
           }
         },
@@ -151,7 +151,7 @@
           "cdif:index": 4,
           "cdif:format": "string",
           "cdif:physicalDataType": "string",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var-unit"
           }
         }
@@ -168,7 +168,7 @@
       "schema:name": "station_id",
       "schema:description": "Monitoring station identifier; unit of observation.",
       "cdif:physicalDataType": "string",
-      "cdi:intendedDataType": "xsd:string",
+      "cdif:hasIntendedDataType": "xsd:string",
       "cdif:role": "UnitIdentifier",
       "cdif:displayLabel": [
         "Monitoring station"
@@ -183,7 +183,7 @@
       "schema:name": "sample_date",
       "schema:description": "Date the water sample was collected.",
       "cdif:physicalDataType": "date",
-      "cdi:intendedDataType": "xsd:date",
+      "cdif:hasIntendedDataType": "xsd:date",
       "cdif:role": "Dimension",
       "cdif:displayLabel": [
         "Sampling date"
@@ -198,7 +198,7 @@
       "schema:name": "parameter",
       "schema:description": "Descriptor column. Each value names the measured property whose numeric reading is recorded in the value column. Permitted codes are ph, temperature, salinity, dissolved_oxygen.",
       "cdif:physicalDataType": "string",
-      "cdi:intendedDataType": "xsd:string",
+      "cdif:hasIntendedDataType": "xsd:string",
       "cdif:role": "Descriptor",
       "cdif:displayLabel": [
         "Parameter"
@@ -213,7 +213,7 @@
       "schema:name": "value",
       "schema:description": "Reference column. Holds the numeric value of whichever parameter is named in the descriptor column for that row.",
       "cdif:physicalDataType": "float64",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "ReferenceVariable",
       "cdif:displayLabel": [
         "Measured value"
@@ -228,7 +228,7 @@
       "schema:name": "unit",
       "schema:description": "Reporting unit symbol for the row's value (e.g., Cel, 1, mg/L).",
       "cdif:physicalDataType": "string",
-      "cdi:intendedDataType": "xsd:string",
+      "cdif:hasIntendedDataType": "xsd:string",
       "cdif:role": "Attribute",
       "cdif:displayLabel": [
         "Unit of measure"
@@ -247,7 +247,7 @@
       "schema:description": "pH parameter. Rows whose descriptor column equals 'ph' record values for this variable.",
       "schema:measurementTechnique": "Glass electrode, two-point calibration",
       "cdif:physicalDataType": "float64",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 14.0,
@@ -255,7 +255,7 @@
         "pH"
       ],
       "cdif:simpleUnitOfMeasure": "1",
-      "cdif:uses_Concept": [
+      "cdif:usesConcept": [
         {
           "@id": "http://vocab.nerc.ac.uk/collection/P01/current/PHXXZZXX/"
         }
@@ -271,7 +271,7 @@
       "schema:description": "Temperature parameter. Rows whose descriptor column equals 'temperature' record values for this variable.",
       "schema:measurementTechnique": "CTD profiler",
       "cdif:physicalDataType": "float64",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": -2.0,
       "schema:maxValue": 30.0,
@@ -297,7 +297,7 @@
       "schema:description": "Practical salinity parameter. Rows whose descriptor column equals 'salinity' record values for this variable.",
       "schema:measurementTechnique": "CTD profiler",
       "cdif:physicalDataType": "float64",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 42.0,
@@ -305,7 +305,7 @@
         "Practical salinity"
       ],
       "cdif:simpleUnitOfMeasure": "1",
-      "cdif:uses_Concept": [
+      "cdif:usesConcept": [
         {
           "@id": "http://vocab.nerc.ac.uk/collection/P01/current/PSALST01/"
         }
@@ -321,7 +321,7 @@
       "schema:description": "Dissolved oxygen parameter. Rows whose descriptor column equals 'dissolved_oxygen' record values for this variable.",
       "schema:measurementTechnique": "Optode sensor",
       "cdif:physicalDataType": "float64",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 15.0,

@@ -1,5 +1,6 @@
 {
   "@context": {
+    "cdif": "https://w3id.org/cdif/",
     "schema": "http://schema.org/",
     "dcterms": "http://purl.org/dc/terms/",
     "dcat": "http://www.w3.org/ns/dcat#",
@@ -54,7 +55,7 @@
       "schema:encodingFormat": [
         "text/csv"
       ],
-      "cdi:hasPhysicalMapping": [
+      "cdif:hasPhysicalMapping": [
         {
           "cdi:formats_InstanceVariable": {
             "@id": "ex:var-ResultIdentifier"
@@ -176,13 +177,13 @@
           "cdi:index": 19
         }
       ],
-      "cdi:arrayBase": 0,
+      "cdif:arrayBase": 0,
       "csvw:delimiter": ",",
       "csvw:header": true,
       "csvw:headerRowCount": 1,
       "csvw:skipInitialSpace": true,
-      "cdi:isDelimited": true,
-      "cdi:isFixedWidth": false
+      "cdif:isDelimited": true,
+      "cdif:isFixedWidth": false
     }
   ],
   "schema:variableMeasured": [
@@ -200,7 +201,7 @@
       "schema:propertyID": [
         {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
-      "cdi:physicalDataType": [
+      "cdif:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#string"
       ],
       "cdi:name": "ResultIdentifier",
@@ -223,7 +224,7 @@
       ],
       "schema:minValue": 0.01,
       "schema:maxValue": 14.07,
-      "cdi:physicalDataType": [
+      "cdif:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#decimal"
       ],
       "cdi:name": "ResultMeasureValue",
@@ -244,7 +245,7 @@
       "schema:propertyID": [
         {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
-      "cdi:physicalDataType": [
+      "cdif:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#string"
       ],
       "cdi:name": "UOM",
@@ -265,7 +266,7 @@
       "schema:propertyID": [
         {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
-      "cdi:physicalDataType": [
+      "cdif:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#string"
       ],
       "cdi:name": "Characteristic",
@@ -286,7 +287,7 @@
       "schema:propertyID": [
         {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
-      "cdi:physicalDataType": [
+      "cdif:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#anyURI"
       ],
       "cdi:name": "CharacteristicURI",
@@ -307,7 +308,7 @@
       "schema:propertyID": [
         {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
-      "cdi:physicalDataType": [
+      "cdif:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#string"
       ],
       "cdi:name": "ActivityIdentifier",
@@ -328,7 +329,7 @@
       "schema:propertyID": [
         {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
-      "cdi:physicalDataType": [
+      "cdif:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#dateTime"
       ],
       "cdi:name": "ActivityDateTime",
@@ -349,7 +350,7 @@
       "schema:propertyID": [
         {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
-      "cdi:physicalDataType": [
+      "cdif:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#string"
       ],
       "cdi:name": "ProjectName",
@@ -370,7 +371,7 @@
       "schema:propertyID": [
         {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
-      "cdi:physicalDataType": [
+      "cdif:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#string"
       ],
       "cdi:name": "ActivityConductingOrganizationText",
@@ -391,7 +392,7 @@
       "schema:propertyID": [
         {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
-      "cdi:physicalDataType": [
+      "cdif:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#string"
       ],
       "cdi:name": "MonitoringLocationIdentifier",
@@ -412,7 +413,7 @@
       "schema:propertyID": [
         {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
-      "cdi:physicalDataType": [
+      "cdif:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#decimal"
       ],
       "cdi:name": "Latitude",
@@ -433,7 +434,7 @@
       "schema:propertyID": [
         {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
-      "cdi:physicalDataType": [
+      "cdif:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#decimal"
       ],
       "cdi:name": "Longitude",
@@ -454,7 +455,7 @@
       "schema:propertyID": [
         {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
-      "cdi:physicalDataType": [
+      "cdif:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#string"
       ],
       "cdi:name": "SampleCollectionMethod",
@@ -475,7 +476,7 @@
       "schema:propertyID": [
         {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
-      "cdi:physicalDataType": [
+      "cdif:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#string"
       ],
       "cdi:name": "ResultSampleFractionText",
@@ -496,7 +497,7 @@
       "schema:propertyID": [
         {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
-      "cdi:physicalDataType": [
+      "cdif:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#string"
       ],
       "cdi:name": "ResultValueTypeName",
@@ -517,7 +518,7 @@
       "schema:propertyID": [
         {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
-      "cdi:physicalDataType": [
+      "cdif:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#string"
       ],
       "cdi:name": "ResultCommentText",
@@ -538,10 +539,10 @@
       "schema:propertyID": [
         {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
-      "cdi:physicalDataType": [
+      "cdif:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#decimal"
       ],
-      "cdi:simpleUnitOfMeasure": "feet",
+      "cdif:simpleUnitOfMeasure": "feet",
       "cdi:name": "DepthMeasure",
       "cdi:displayLabel": "Depth measure",
       "cdi:role": "AttributeComponent"
@@ -560,7 +561,7 @@
       "schema:propertyID": [
         {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
-      "cdi:physicalDataType": [
+      "cdif:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#string"
       ],
       "cdi:name": "ResultAnalyticalMethod",
@@ -581,7 +582,7 @@
       "schema:propertyID": [
         {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
-      "cdi:physicalDataType": [
+      "cdif:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#string"
       ],
       "cdi:name": "MethodName",
@@ -602,7 +603,7 @@
       "schema:propertyID": [
         {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
-      "cdi:physicalDataType": [
+      "cdif:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#date"
       ],
       "cdi:name": "LastUpdated",
@@ -620,7 +621,7 @@
       "schema:propertyID": [
         {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
-      "cdi:physicalDataType": [
+      "cdif:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#decimal"
       ],
       "cdi:name": "Nitrogen",
@@ -638,7 +639,7 @@
       "schema:propertyID": [
         {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
-      "cdi:physicalDataType": [
+      "cdif:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#decimal"
       ],
       "cdi:name": "Nitrate",
@@ -656,7 +657,7 @@
       "schema:propertyID": [
         {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
-      "cdi:physicalDataType": [
+      "cdif:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#decimal"
       ],
       "cdi:name": "Ammonia and ammonium as N",
@@ -674,7 +675,7 @@
       "schema:propertyID": [
         {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
-      "cdi:physicalDataType": [
+      "cdif:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#decimal"
       ],
       "cdi:name": "Orthophosphate as P",
@@ -692,7 +693,7 @@
       "schema:propertyID": [
         {"@id": "http://www.opengis.net/def/nil/OGC/0/missing"}
       ],
-      "cdi:physicalDataType": [
+      "cdif:physicalDataType": [
         "https://www.w3.org/TR/xmlschema-2/#decimal"
       ],
       "cdi:name": "Phosphorus",

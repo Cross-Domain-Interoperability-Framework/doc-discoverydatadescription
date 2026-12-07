@@ -320,10 +320,10 @@
       "schema:encodingFormat": [
         "text/csv"
       ],
-      "cdi:isDelimited": true,
-      "cdi:delimiter": ",",
-      "cdi:hasHeader": true,
-      "cdi:headerRowCount": 1,
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasHeader": true,
+      "cdif:headerRowCount": 1,
       "spdx:checksum": {
         "@type": [
           "spdx:Checksum"
@@ -341,10 +341,10 @@
           "cdif:index": 0,
           "cdif:format": "YYYY-MM-DD",
           "cdif:physicalDataType": "date",
-          "cdi:length": 10,
-          "cdi:isRequired": true,
+          "cdif:length": 10,
+          "cdif:isRequired": true,
           "cdif:displayLabel": "Observation date",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var/observationDate"
           }
         },
@@ -352,19 +352,19 @@
           "cdif:index": 1,
           "cdif:format": "decimal",
           "cdif:physicalDataType": "float64",
-          "cdi:numberPattern": "#,##0.0",
-          "cdi:defaultDecimalSeparator": ".",
-          "cdi:defaultDigitGroupSeparator": ",",
-          "cdi:length": 7,
-          "cdi:minimumLength": 1,
-          "cdi:maximumLength": 7,
-          "cdi:scale": 1,
-          "cdi:decimalPositions": 1,
-          "cdi:defaultValue": "",
-          "cdi:nullSequence": "NA",
-          "cdi:isRequired": true,
+          "cdif:numberPattern": "#,##0.0",
+          "cdif:defaultDecimalSeparator": ".",
+          "cdif:defaultDigitGroupSeparator": ",",
+          "cdif:length": 7,
+          "cdif:minimumLength": 1,
+          "cdif:maximumLength": 7,
+          "cdif:scale": 1,
+          "cdif:decimalPositions": 1,
+          "cdif:defaultValue": "",
+          "cdif:nullSequence": "NA",
+          "cdif:isRequired": true,
           "cdif:displayLabel": "Daily mean temperature (degC)",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var/dailyMeanTemperature"
           }
         },
@@ -372,8 +372,8 @@
           "cdif:index": 2,
           "cdif:format": "decimal",
           "cdif:physicalDataType": "float64",
-          "cdi:nullSequence": "NA",
-          "cdif:formats_InstanceVariable": {
+          "cdif:nullSequence": "NA",
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var/dailyMinTemperature"
           }
         },
@@ -381,8 +381,8 @@
           "cdif:index": 3,
           "cdif:format": "decimal",
           "cdif:physicalDataType": "float64",
-          "cdi:nullSequence": "NA",
-          "cdif:formats_InstanceVariable": {
+          "cdif:nullSequence": "NA",
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var/dailyMaxTemperature"
           }
         },
@@ -390,8 +390,8 @@
           "cdif:index": 4,
           "cdif:format": "string",
           "cdif:physicalDataType": "string",
-          "cdi:nullSequence": "",
-          "cdif:formats_InstanceVariable": {
+          "cdif:nullSequence": "",
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var/qcFlag"
           }
         }
@@ -413,30 +413,30 @@
       ],
       "cdif:hasPhysicalMapping": [
         {
-          "cdi:locator": "/time",
+          "cdif:locator": "/time",
           "cdif:physicalDataType": "int64",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var/observationDate"
           }
         },
         {
-          "cdi:locator": "/measurements/tavg",
+          "cdif:locator": "/measurements/tavg",
           "cdif:physicalDataType": "float64",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var/dailyMeanTemperature"
           }
         },
         {
-          "cdi:locator": "/measurements/tmin",
+          "cdif:locator": "/measurements/tmin",
           "cdif:physicalDataType": "float64",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var/dailyMinTemperature"
           }
         },
         {
-          "cdi:locator": "/measurements/tmax",
+          "cdif:locator": "/measurements/tmax",
           "cdif:physicalDataType": "float64",
-          "cdif:formats_InstanceVariable": {
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var/dailyMaxTemperature"
           }
         }
@@ -467,7 +467,7 @@
       "schema:description": "Source archive for the hourly inputs to this dataset."
     }
   ],
-  "cdif:has_PrimaryKey": {
+  "cdif:hasPrimaryKey": {
     "@id": "ex:key/airtemp-flg-2024",
     "@type": [
       "cdif:PrimaryKey"
@@ -478,10 +478,10 @@
         "@type": [
           "cdi:ComponentPosition"
         ],
-        "cdi:indexes": {
+        "cdif:indexes": {
           "@id": "ex:var/observationDate"
         },
-        "cdi:value": 1
+        "cdif:value": 1
       }
     ]
   },
@@ -499,12 +499,12 @@
         "schema:termCode": "count",
         "schema:inDefinedTermSet": "https://ddialliance.org/vocab/statistic-types"
       },
-      "cdi:statistic": [
+      "cdif:statistic": [
         {
-          "cdi:computationBase": "Total",
-          "cdi:content": 366,
-          "cdi:isWeighted": false,
-          "cdi:typeOfNumericValue": "decimal"
+          "cdif:computationBase": "Total",
+          "cdif:content": 366,
+          "cdif:isWeighted": false,
+          "cdif:typeOfNumericValue": "decimal"
         }
       ]
     }
@@ -533,7 +533,7 @@
       "cdif:function": [
         "temporalDesignation"
       ],
-      "cdif:uses_Concept": [
+      "cdif:usesConcept": [
         {
           "@type": [
             "schema:DefinedTerm"
@@ -580,7 +580,7 @@
       },
       "cdif:platformType": "R statistical environment, v4.3",
       "cdif:source": "Aggregated from NOAA ISD hourly air temperature.",
-      "cdif:uses_Concept": [
+      "cdif:usesConcept": [
         {
           "@type": [
             "schema:DefinedTerm"
@@ -590,15 +590,15 @@
           "schema:termCode": "Temperature"
         }
       ],
-      "cdif:isDescribedBy_StatisticsCollection": {
+      "cdif:isDescribedByStatisticsCollection": {
         "@id": "ex:statcoll/tavg",
         "@type": [
           "cdi:StatisticsCollection"
         ],
-        "cdi:hasWeight": {
+        "cdif:hasWeight": {
           "@id": "ex:var/dailyMeanTemperature"
         },
-        "cdif:has_Statistics": [
+        "cdif:hasStatistics": [
           {
             "@id": "ex:stats/tavg-count",
             "@type": [
@@ -612,21 +612,21 @@
               "schema:termCode": "count",
               "schema:inDefinedTermSet": "https://ddialliance.org/vocab/statistic-types"
             },
-            "cdi:statistic": [
+            "cdif:statistic": [
               {
-                "cdi:computationBase": "ValidOnly",
-                "cdi:content": 366,
-                "cdi:isWeighted": false,
-                "cdi:typeOfNumericValue": "decimal"
+                "cdif:computationBase": "ValidOnly",
+                "cdif:content": 366,
+                "cdif:isWeighted": false,
+                "cdif:typeOfNumericValue": "decimal"
               }
             ],
-            "cdif:has_CategoryStatistics": [
+            "cdif:hasCategoryStatistics": [
               {
                 "@id": "ex:catstat/tavg-byMonth-jan",
                 "@type": [
                   "cdi:CategoryStatistics"
                 ],
-                "cdi:for": {
+                "cdif:for": {
                   "@type": [
                     "cdi:Category"
                   ],
@@ -646,12 +646,12 @@
                   "schema:name": "Mean",
                   "schema:termCode": "mean"
                 },
-                "cdi:statistic": [
+                "cdif:statistic": [
                   {
-                    "cdi:computationBase": "ValidOnly",
-                    "cdi:content": -3.2,
-                    "cdi:isWeighted": false,
-                    "cdi:typeOfNumericValue": "decimal"
+                    "cdif:computationBase": "ValidOnly",
+                    "cdif:content": -3.2,
+                    "cdif:isWeighted": false,
+                    "cdif:typeOfNumericValue": "decimal"
                   }
                 ]
               }
@@ -669,18 +669,18 @@
               "schema:name": "Standard deviation",
               "schema:termCode": "stdDev"
             },
-            "cdi:statistic": [
+            "cdif:statistic": [
               {
-                "cdi:computationBase": "ValidOnly",
-                "cdi:content": 9.84,
-                "cdi:isWeighted": false,
-                "cdi:typeOfNumericValue": "decimal"
+                "cdif:computationBase": "ValidOnly",
+                "cdif:content": 9.84,
+                "cdif:isWeighted": false,
+                "cdif:typeOfNumericValue": "decimal"
               }
             ]
           }
         ]
       },
-      "cdi:takesSubstantiveValuesFrom": {
+      "cdif:takesSubstantiveValuesFrom": {
         "@id": "ex:vd/temperature-substantive",
         "@type": [
           "cdif:SubstantiveValueDomain"
@@ -689,13 +689,13 @@
         "cdif:recommendedDataType": [
           "xsd:decimal"
         ],
-        "cdi:isDescribedBy": {
+        "cdif:isDescribedBy": {
           "@id": "ex:vacd/temperature",
           "@type": [
             "cdi:ValueAndConceptDescription"
           ],
-          "cdi:classificationLevel": "Interval",
-          "cdi:description": "Real-valued air temperature in degrees Celsius within plausible surface bounds.",
+          "cdif:classificationLevel": "Interval",
+          "cdif:description": "Real-valued air temperature in degrees Celsius within plausible surface bounds.",
           "schema:identifier": {
             "@type": [
               "schema:PropertyValue"
@@ -709,11 +709,11 @@
           "cdif:formatPattern": "#,##0.0",
           "cdif:logicalExpression": "all reals x such that -90 <= x <= 60",
           "cdif:regularExpression": "^-?\\d{1,2}(\\.\\d)?$",
-          "cdi:minimumValueInclusive": "-90.0",
-          "cdi:maximumValueInclusive": "60.0"
+          "cdif:minimumValueInclusive": "-90.0",
+          "cdif:maximumValueInclusive": "60.0"
         }
       },
-      "cdi:takesSentinelValuesFrom": [
+      "cdif:takesSentinelValuesFrom": [
         {
           "@id": "ex:vd/temperature-sentinel",
           "@type": [
@@ -744,13 +744,13 @@
               "@id": "https://example.org/codelists/missingCodes/scheme"
             }
           },
-          "cdi:isDescribedBy": {
+          "cdif:isDescribedBy": {
             "@id": "ex:vacd/temperature-sentinel",
             "@type": [
               "cdi:ValueAndConceptDescription"
             ],
-            "cdi:classificationLevel": "Nominal",
-            "cdi:description": "Sentinel codes used in the source file for missing or suspect values."
+            "cdif:classificationLevel": "Nominal",
+            "cdif:description": "Sentinel codes used in the source file for missing or suspect values."
           }
         }
       ]
@@ -825,7 +825,7 @@
         "@id": "ex:var/dailyMeanTemperature"
       },
       "cdif:platformType": "R statistical environment, v4.3",
-      "cdi:takesSubstantiveValuesFrom": {
+      "cdif:takesSubstantiveValuesFrom": {
         "@id": "ex:vd/qcFlag-substantive",
         "@type": [
           "cdif:SubstantiveValueDomain"

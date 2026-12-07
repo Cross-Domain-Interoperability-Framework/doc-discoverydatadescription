@@ -58,7 +58,7 @@
       "schema:encodingFormat": [
         "text/csv"
       ],
-      "cdi:characterSet": "UTF-8",
+      "cdif:characterSet": "UTF-8",
       "schema:contentSize": "312 KB",
       "spdx:checksum": {
         "@type": [
@@ -67,12 +67,12 @@
         "spdx:algorithm": "SHA256",
         "spdx:checksumValue": "2c8e4f1a6d7b9c0e3f5a1b2c4d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4e"
       },
-      "cdi:isDelimited": true,
-      "cdi:delimiter": ",",
-      "cdi:hasHeader": true,
-      "cdi:headerRowCount": 1,
-      "cdi:quoteCharacter": "\"",
-      "cdi:skipBlankRows": true,
+      "cdif:isDelimited": true,
+      "cdif:delimiter": ",",
+      "cdif:hasHeader": true,
+      "cdif:headerRowCount": 1,
+      "cdif:quoteCharacter": "\"",
+      "cdif:skipBlankRows": true,
       "schema:additionalProperty": [
         {
           "@type": [
@@ -100,8 +100,8 @@
           "cdif:index": 0,
           "cdif:format": "string",
           "cdif:physicalDataType": "string",
-          "cdi:isRequired": true,
-          "cdif:formats_InstanceVariable": {
+          "cdif:isRequired": true,
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var-station"
           }
         },
@@ -109,8 +109,8 @@
           "cdif:index": 1,
           "cdif:format": "YYYY-MM-DD",
           "cdif:physicalDataType": "date",
-          "cdi:isRequired": true,
-          "cdif:formats_InstanceVariable": {
+          "cdif:isRequired": true,
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var-sample-date"
           }
         },
@@ -118,9 +118,9 @@
           "cdif:index": 2,
           "cdif:format": "decimal",
           "cdif:physicalDataType": "float64",
-          "cdi:decimalPositions": 2,
-          "cdi:nullSequence": "NA",
-          "cdif:formats_InstanceVariable": {
+          "cdif:decimalPositions": 2,
+          "cdif:nullSequence": "NA",
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var-ph"
           }
         },
@@ -128,9 +128,9 @@
           "cdif:index": 3,
           "cdif:format": "decimal",
           "cdif:physicalDataType": "float64",
-          "cdi:decimalPositions": 2,
-          "cdi:nullSequence": "NA",
-          "cdif:formats_InstanceVariable": {
+          "cdif:decimalPositions": 2,
+          "cdif:nullSequence": "NA",
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var-temperature"
           }
         },
@@ -138,9 +138,9 @@
           "cdif:index": 4,
           "cdif:format": "decimal",
           "cdif:physicalDataType": "float64",
-          "cdi:decimalPositions": 3,
-          "cdi:nullSequence": "NA",
-          "cdif:formats_InstanceVariable": {
+          "cdif:decimalPositions": 3,
+          "cdif:nullSequence": "NA",
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var-salinity"
           }
         },
@@ -148,9 +148,9 @@
           "cdif:index": 5,
           "cdif:format": "decimal",
           "cdif:physicalDataType": "float64",
-          "cdi:decimalPositions": 2,
-          "cdi:nullSequence": "NA",
-          "cdif:formats_InstanceVariable": {
+          "cdif:decimalPositions": 2,
+          "cdif:nullSequence": "NA",
+          "cdif:formatsInstanceVariable": {
             "@id": "ex:var-oxygen"
           }
         }
@@ -167,7 +167,7 @@
       "schema:name": "station_id",
       "schema:description": "Monitoring station identifier; primary key component.",
       "cdif:physicalDataType": "string",
-      "cdi:intendedDataType": "xsd:string",
+      "cdif:hasIntendedDataType": "xsd:string",
       "cdif:role": "UnitIdentifier",
       "cdif:displayLabel": [
         "Monitoring station"
@@ -182,7 +182,7 @@
       "schema:name": "sample_date",
       "schema:description": "Date the water sample was collected; primary key component.",
       "cdif:physicalDataType": "date",
-      "cdi:intendedDataType": "xsd:date",
+      "cdif:hasIntendedDataType": "xsd:date",
       "cdif:role": "Dimension",
       "cdif:displayLabel": [
         "Sampling date"
@@ -203,7 +203,7 @@
         }
       ],
       "cdif:physicalDataType": "float64",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 14.0,
@@ -211,7 +211,7 @@
         "pH"
       ],
       "cdif:simpleUnitOfMeasure": "1",
-      "cdif:uses_Concept": [
+      "cdif:usesConcept": [
         {
           "@id": "http://vocab.nerc.ac.uk/collection/P01/current/PHXXZZXX/"
         }
@@ -227,7 +227,7 @@
       "schema:description": "Sea-water temperature at sample depth.",
       "schema:measurementTechnique": "CTD profiler",
       "cdif:physicalDataType": "float64",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": -2.0,
       "schema:maxValue": 30.0,
@@ -253,7 +253,7 @@
       "schema:description": "Practical salinity (PSU).",
       "schema:measurementTechnique": "CTD profiler",
       "cdif:physicalDataType": "float64",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 42.0,
@@ -261,7 +261,7 @@
         "Practical salinity"
       ],
       "cdif:simpleUnitOfMeasure": "1",
-      "cdif:uses_Concept": [
+      "cdif:usesConcept": [
         {
           "@id": "http://vocab.nerc.ac.uk/collection/P01/current/PSALST01/"
         }
@@ -277,7 +277,7 @@
       "schema:description": "Dissolved oxygen concentration in water.",
       "schema:measurementTechnique": "Optode sensor",
       "cdif:physicalDataType": "float64",
-      "cdi:intendedDataType": "xsd:decimal",
+      "cdif:hasIntendedDataType": "xsd:decimal",
       "cdif:role": "Measure",
       "schema:minValue": 0.0,
       "schema:maxValue": 15.0,
@@ -294,7 +294,7 @@
       "cdif:simpleUnitOfMeasure": "mg/L"
     }
   ],
-  "cdif:has_PrimaryKey": {
+  "cdif:hasPrimaryKey": {
     "@type": [
       "cdif:PrimaryKey"
     ],
@@ -304,19 +304,19 @@
         "@type": [
           "cdi:ComponentPosition"
         ],
-        "cdi:indexes": {
+        "cdif:indexes": {
           "@id": "ex:var-station"
         },
-        "cdi:value": 1
+        "cdif:value": 1
       },
       {
         "@type": [
           "cdi:ComponentPosition"
         ],
-        "cdi:indexes": {
+        "cdif:indexes": {
           "@id": "ex:var-sample-date"
         },
-        "cdi:value": 2
+        "cdif:value": 2
       }
     ]
   },
