@@ -55,7 +55,7 @@
         "schema:LinkRole"
       ],
       "schema:linkRelationship": "companion publication",
-      "target": {
+      "schema:target": {
         "@type": [
           "schema:EntryPoint"
         ],
@@ -69,7 +69,7 @@
         "schema:LinkRole"
       ],
       "schema:linkRelationship": "related dataset",
-      "target": {
+      "schema:target": {
         "@type": [
           "schema:EntryPoint"
         ],
