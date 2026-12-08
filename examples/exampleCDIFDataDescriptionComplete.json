@@ -628,16 +628,10 @@
                 ],
                 "cdif:for": {
                   "@type": [
-                    "cdi:Category"
+                    "schema:DefinedTerm"
                   ],
-                  "cdif:name": [
-                    "January"
-                  ],
-                  "cdif:definition": "Observations in calendar month January.",
-                  "cdif:displayLabel": [
-                    "Jan"
-                  ],
-                  "cdif:descriptiveText": "Month 01 of the observation year."
+                  "schema:name": "January",
+                  "schema:description": "Observations in calendar month January."
                 },
                 "cdif:typeOfStatistic": {
                   "@type": [
