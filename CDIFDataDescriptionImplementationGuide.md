@@ -15,7 +15,6 @@ The JSON syntax is defined by the [ECMA JSON specification](https://www.ecma-in
 - [Classes](#classes)
   - [Action](#action)
   - [Base Class DataSet](#base-class-dataset)
-  - [cdi:Category](#cdicategory)
   - [cdi:CategoryStatistics](#cdicategorystatistics)
   - [cdi:Statistics](#cdistatistics)
   - [cdif:EnumerationDomain](#cdifenumerationdomain)
@@ -84,7 +83,6 @@ The classes this document specification uses, in alphabetical order. The root `s
 |-|-|-|
 |[Action](#action)|`schema:Action` or a subtype|An operation offered by a Web API; an item of its `potentialAction`.|
 |[Base Class DataSet](#base-class-dataset)|`schema:Dataset`|The described resource; the document root.|
-|[cdi:Category](#cdicategory)|`cdi:Category`|The category a CategoryStatistics is for; the value of `cdif:for`.|
 |[cdi:CategoryStatistics](#cdicategorystatistics)|`cdi:CategoryStatistics`|Statistics for one Category of an instance variable.|
 |[cdi:Statistics](#cdistatistics)|`cdi:Statistics`|A bundle of Statistic value objects for an instance variable.|
 |[cdif:EnumerationDomain](#cdifenumerationdomain)|`cdif:EnumerationDomain`|A codelist documented as an enumerated value domain; the value of `cdif:takesValuesFrom`.|
@@ -423,7 +421,7 @@ This profile applies to description of resources that can be described using the
 
 * **Cardinality:** Required, Repeatable
 * **Content:** [PropertyValue-(variableMeasured)](#propertyvalue-variablemeasured) or [PropertyValueSpecification](#propertyvaluespecification), extended as [cdi:InstanceVariable](#cdiinstancevariable)
-* **Description:** schema:variableMeasured is required but may be an empty array; a record whose schema:variableMeasured is non-empty must declare data_description/2.0 conformance (see [conformsTo](#dctermsconformsto-1)). Each variableMeasured item is a CDIF profile of the DDI-CDI InstanceVariable or RepresentedVariable classes. The item is typed `cdi:InstanceVariable` and `schema:PropertyValue` (or `schema:PropertyValueSpecification`), MUST carry `@id` and `schema:name`, and extends the basic Discovery `variableMeasured` shape with properties describing the variable's data type, role, source, value domain, weighting, and summary statistics. See [PropertyValue-(variableMeasured)](#propertyvalue-variablemeasured) for the schema.org base properties and [cdi:InstanceVariable](#cdiinstancevariable) for the CDIF extensions.
+* **Description:** schema:variableMeasured is required. A record that declares data_description/2.0 conformance lists at least one variable, and a record whose schema:variableMeasured is non-empty must declare it (see [conformsTo](#dctermsconformsto-1)). Each variableMeasured item is a CDIF profile of the DDI-CDI InstanceVariable or RepresentedVariable classes. The item is typed `cdi:InstanceVariable` and `schema:PropertyValue` (or `schema:PropertyValueSpecification`), MUST carry `@id` and `schema:name`, and extends the basic Discovery `variableMeasured` shape with properties describing the variable's data type, role, source, value domain, weighting, and summary statistics. See [PropertyValue-(variableMeasured)](#propertyvalue-variablemeasured) for the schema.org base properties and [cdi:InstanceVariable](#cdiinstancevariable) for the CDIF extensions.
 
 > **InstanceVariable across CDIF profiles.** The `schema:variableMeasured` item carries a different feature set depending on which CDIF profile a Dataset conforms to:
 >
@@ -467,57 +465,6 @@ This profile applies to description of resources that can be described using the
 * **Content:** [cdi:Statistics](#cdistatistics), [cdi:CategoryStatistics](#cdicategorystatistics), or [cdi:StatisticsCollection](#cdistatisticscollection); inline or `@id`-reference
 * **Description:** Summary statistics describing the dataset's values. Each entry is a `cdi:Statistics` bundle (one or more Statistic value objects, optionally weighted by an InstanceVariable, optionally broken down by Category), a `cdi:CategoryStatistics` (per-category statistics), or a `cdi:StatisticsCollection` (groups multiple Statistics nodes and records which InstanceVariables they index). Either inline a node here, or use an `@id`-reference to one declared elsewhere in the document.
 
-## cdi:Category
-
-[^ Back to TOC](#table-of-contents)
-
-A minimal Category shape used as the target of a CategoryStatistics' `cdif:for`. CDIF simplifies the DDI-CDI InternationalString / LabelForDisplay / ObjectName valued properties to plain strings in the `cdif:` namespace.
-
-|property|cardinality|content|
-|-|-|-|
-|`@id`|Optional|string|
-|`@type`|Optional, Repeatable|string|
-|`cdif:name`|Optional, Repeatable|string or array of string|
-|`cdif:descriptiveText`|Optional|string|
-|`cdif:definition`|Optional|string|
-|`cdif:displayLabel`|Optional, Repeatable|array of string|
-
-### @id
-
-* **Cardinality:** Optional
-* **Content:** string
-* **Description:** Identifier for this Category.
-
-### @type
-
-* **Cardinality:** Optional, Repeatable
-* **Content:** string
-* **Description:** MUST contain `cdi:Category`.
-
-### cdif:name
-
-* **Cardinality:** Optional, Repeatable
-* **Content:** string or array of string
-* **Description:** Human-understandable name(s) of the category.
-
-### cdif:descriptiveText
-
-* **Cardinality:** Optional
-* **Content:** string
-* **Description:** Short natural-language account of the category.
-
-### cdif:definition
-
-* **Cardinality:** Optional
-* **Content:** string
-* **Description:** Natural-language definition of the category.
-
-### cdif:displayLabel
-
-* **Cardinality:** Optional, Repeatable
-* **Content:** array of string
-* **Description:** Human-readable display label(s).
-
 ## cdi:CategoryStatistics
 
 [^ Back to TOC](#table-of-contents)
@@ -527,7 +474,7 @@ Statistics for a specific Category of an instance variable within a dataset.
 |property|cardinality|content|
 |-|-|-|
 |`@type`|**Required**, Repeatable|string.uri|
-|`cdif:for`|**Required**|inline [cdi:Category](#cdicategory) (cdif:name, cdif:descriptiveText, cdif:definition, cdif:displayLabel) or [object reference](#object-reference)|
+|`cdif:for`|**Required**|string, schema:DefinedTerm, skos:Concept or object reference ([cdifConceptOrTermOrString](#cdifconceptortermorstring))|
 |`cdif:statistic`|**Required**, Repeatable|Array (at least one item) of inline Statistic value objects|
 |`@id`|Optional|string.uri|
 |`cdif:typeOfStatistic`|Optional|[cdifConceptOrTermOrString](#cdifconceptortermorstring): string, [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept|
@@ -548,8 +495,8 @@ Statistics for a specific Category of an instance variable within a dataset.
 ### cdif:for
 
 * **Cardinality:** Required
-* **Content:** inline [cdi:Category](#cdicategory) (cdif:name, cdif:descriptiveText, cdif:definition, cdif:displayLabel) or [object reference](#object-reference)
-* **Description:** The Category this CategoryStatistics is for (inline Category node or an `@id`-reference).
+* **Content:** string, schema:DefinedTerm, skos:Concept or object reference ([cdifConceptOrTermOrString](#cdifconceptortermorstring))
+* **Description:** The category this CategoryStatistics is for: a string, a defined term, a `skos:Concept`, or an `@id` reference to one.
 
 ### cdif:statistic
 
@@ -1282,7 +1229,7 @@ This is the class used to provide information about the metadata record itself.
 
 * **Cardinality:** Required, Repeatable
 * **Content:** object reference
-* **Description:** Identifiers for conformance classes/profiles that the metadata record follows. A CDIF data description record is validated against this composite (cdifCore + cdifDiscovery + cdifDataDescription), so it must include \"https://w3id.org/cdif/core/2.0\" and \"https://w3id.org/cdif/discovery/2.0\". schema:variableMeasured is required but may be an empty array; a record whose schema:variableMeasured is non-empty must also include \"https://w3id.org/cdif/data_description/2.0\", and each variable must be typed cdi:InstanceVariable.
+* **Description:** Identifiers for conformance classes/profiles that the metadata record follows. A CDIF data description record is validated against this composite (cdifCore + cdifDiscovery + cdifDataDescription), so it must include \"https://w3id.org/cdif/core/2.0\" and \"https://w3id.org/cdif/discovery/2.0\". schema:variableMeasured is required. It may be empty only in a record that does not declare data description conformance, since a record that declares it lists at least one variable; a record whose schema:variableMeasured is non-empty must also include \"https://w3id.org/cdif/data_description/2.0\", and each variable must be typed cdi:InstanceVariable.
 
 ### schema:description
 
@@ -1361,7 +1308,7 @@ A quality measurement reported for the resource; an item of `dqv:hasQualityMeasu
 |-|-|-|
 |`@type`|**Required**, Repeatable|string.uri; the list must include 'dqv:QualityMeasurement'|
 |`dqv:isMeasurementOf`|**Required**|string, [object reference](#object-reference), or [DefinedTerm](#defined-term)|
-|`dqv:value`|**Required**|string or number|
+|`dqv:value`|**Required**|string, number or [DefinedTerm](#defined-term)|
 
 ### @type
 
@@ -1377,8 +1324,8 @@ A quality measurement reported for the resource; an item of `dqv:hasQualityMeasu
 ### dqv:value
 
 * **Cardinality:** Required
-* **Content:** string or number
-* **Description:** specifies the value of the measure specified
+* **Content:** string, number or [DefinedTerm](#defined-term)
+* **Description:** specifies the value of the measure specified Use a `schema:DefinedTerm` for a result taken from a vocabulary.
 
 ## EntryPoint
 
@@ -1566,7 +1513,7 @@ This is the type used for links that have an associated semantic conveyed by the
 |-|-|-|
 |`@type`|**Required**, Repeatable|string.uri; the list must include 'LinkRole'|
 |`schema:linkRelationship`|**Required**|string or [DefinedTerm](#defined-term)|
-|`schema:target`|Optional|[EntryPoint](#entrypoint)|
+|`schema:target`|**Required**|[EntryPoint](#entrypoint), with `schema:url`|
 
 ### @type
 
@@ -1581,9 +1528,9 @@ This is the type used for links that have an associated semantic conveyed by the
 
 ### schema:target
 
-* **Cardinality:** Optional
-* **Content:** [EntryPoint](#entrypoint)
-* **Description:** URL for link target, along with a label and encoding format for the target resource.
+* **Cardinality:** Required
+* **Content:** [EntryPoint](#entrypoint), with `schema:url`
+* **Description:** URL for link target, along with a label and encoding format for the target resource. The target is typed `schema:EntryPoint` and must give its `schema:url`.
 
 ## MonetaryGrant
 
@@ -1818,7 +1765,7 @@ CHOICE. At least one of the following four is required
 
 * **Cardinality:** Required if no name, identifier, or geo
 * **Content:** [sf:SimpleFeature](#sfsimplefeature)
-* **Description:** A single WKT geometry (not an array). Optional geographic extent using [wkt geometry](https://en.wikipedia.org/wiki/Well-known_text_representation_of_geometry), see [Ocean InfoHub](https://book.oceaninfohub.org/thematics/spatial/README.html#simple-geosparql-wkt). Other geometry schemes might be specified in a specific domain profile, e.g. for atmospheric, subsurface data, or local coordinate systems. NOTE that the location specified here should be the same as the schema.org point or contained within the specified bounding box.
+* **Description:** A single geometry object (not an array). Optional geographic extent using [wkt geometry](https://en.wikipedia.org/wiki/Well-known_text_representation_of_geometry), see [Ocean InfoHub](https://book.oceaninfohub.org/thematics/spatial/README.html#simple-geosparql-wkt). Other geometry schemes might be specified in a specific domain profile, e.g. for atmospheric, subsurface data, or local coordinate systems. NOTE that the location specified here should be the same as the schema.org point or contained within the specified bounding box.
 
 ### schema:alternateName
 
@@ -2004,20 +1951,20 @@ The value of a [Place](#place)'s `geosparql:hasGeometry`: a single object (not a
 
 |property|cardinality|content|
 |-|-|-|
-|`geosparql:asWKT`|**Required**|typed string -- a single object {\"@type\": \"geosparql:wktLiteral\", \"@value\": string}|
-|`@type`|Optional, Repeatable|string:uri|
+|`geosparql:asWKT`|**Required**, Repeatable|array of one or more typed strings, each {\"@type\": \"geosparql:wktLiteral\", \"@value\": string}|
+|`@type`|**Required**|array holding exactly one `sf:` geometry type|
 
 ### @type
 
-* **Cardinality:** Optional, Repeatable
-* **Content:** string:uri
-* **Description:** should be one of sf:Point, sf:LineString, sf:Polygon, sf:MultiPoint, sf:MultiLineString, sf:MultiPolygon or sf:GeometryCollection (sf: is http://www.opengis.net/ont/sf#). SHACL reports a Warning when the type is missing or is anything else. See https://opengeospatial.github.io/ogc-geosparql/geosparql11/sf_geometries.ttl
+* **Cardinality:** Required
+* **Content:** array holding one string
+* **Description:** an array holding exactly one of sf:Point, sf:LineString, sf:Polygon, sf:MultiPoint, sf:MultiLineString, sf:MultiPolygon or sf:GeometryCollection (sf: is http://www.opengis.net/ont/sf#). The JSON Schema rejects a geometry without it or with any other type; SHACL reports a Warning. See https://opengeospatial.github.io/ogc-geosparql/geosparql11/sf_geometries.ttl
 
 ### geosparql:asWKT
 
-* **Cardinality:** Required
-* **Content:** typed string -- a single object {\"@type\": \"geosparql:wktLiteral\", \"@value\": string}
-* **Description:** geosparql specifies that a well known text (WKT) geometry object has an \@value that is a WKT string (e.g. \'POINT(-76 -18)\'), and an \@type \"geosparql:wktLiteral\". Give \@type as a single string; the array form is deprecated (invalid JSON-LD). The coordinate reference system is CRS84 (longitude then latitude) unless the string starts with another CRS IRI in angle brackets, e.g. `<http://www.opengis.net/def/crs/EPSG/0/4326> POINT(-18 -76)`.
+* **Cardinality:** Required, Repeatable
+* **Content:** array of one or more typed strings, each {\"@type\": \"geosparql:wktLiteral\", \"@value\": string}
+* **Description:** geosparql specifies that a well known text (WKT) geometry object has an \@value that is a WKT string (e.g. \'POINT(-76 -18)\'), and an \@type \"geosparql:wktLiteral\". Give \@type as a single string; the array form is deprecated (invalid JSON-LD). The coordinate reference system is CRS84 (longitude then latitude) unless the string starts with another CRS IRI in angle brackets, e.g. `<http://www.opengis.net/def/crs/EPSG/0/4326> POINT(-18 -76)`. The value is an array, even for one string; repeat it to give the same geometry in more than one coordinate reference system.
 
 ## spdx:Checksum
 
@@ -2029,7 +1976,7 @@ A checksum of a downloadable file; the value of `spdx:checksum`.
 |-|-|-|
 |`@type`|**Required**, Repeatable|string.uri; the list must include 'spdx:Checksum'|
 |`spdx:algorithm`|**Required**|string|
-|`spdx:checksumValue`|**Required**|string|
+|`spdx:checksumValue`|**Required**|string of hexadecimal digits|
 
 ### @type
 
@@ -2045,8 +1992,8 @@ A checksum of a downloadable file; the value of `spdx:checksum`.
 ### spdx: checksumValue
 
 * **Cardinality:** Required
-* **Content:** string
-* **Description:** the checksum string.
+* **Content:** string of hexadecimal digits
+* **Description:** the checksum, written as hexadecimal digits (`0-9`, `a-f`, `A-F`).
 
 ## time:Instant
 
@@ -2090,8 +2037,8 @@ Intervals can be bounded by named ordinal eras (e.g. Jurassic, Tang dynasty, Pal
 |property|cardinality|content|
 |-|-|-|
 |`@type`|**Required**, Repeatable|string:uri; the list must include 'time:ProperInterval'|
-|`time:intervalStartedBy`|Choice-at least one of time:intervalFinishedBy, time:intervalStartedBy is required|string (URI or CURIE of a named era, e.g. isc:LowerDevonian)|
-|`time:intervalFinishedBy`|Choice-at least one of time:intervalFinishedBy, time:intervalStartedBy is required|string (URI or CURIE of a named era, e.g. isc:LowerDevonian)|
+|`time:intervalStartedBy`|Choice-at least one of time:intervalFinishedBy, time:intervalStartedBy is required|[object reference](#object-reference) to a named era, e.g. `{"@id": "isc:LowerDevonian"}`|
+|`time:intervalFinishedBy`|Choice-at least one of time:intervalFinishedBy, time:intervalStartedBy is required|[object reference](#object-reference) to a named era, e.g. `{"@id": "isc:LowerDevonian"}`|
 |`time:hasBeginning`|Choice-at least one of time:hasBeginning, time:hasEnd is required|[time:Instant](#timeinstant)|
 |`time:hasEnd`|Choice-at least one of time:hasBeginning, time:hasEnd is required|[time:Instant](#timeinstant)|
 |`schema:description`|Optional|string|
@@ -2112,13 +2059,13 @@ Choice:
 ### time:intervalStartedBy
 
 * **Cardinality:** Choice-at least one of time:intervalFinishedBy, time:intervalStartedBy is required
-* **Content:** string (URI or CURIE of a named era, e.g. isc:LowerDevonian)
+* **Content:** [object reference](#object-reference) to a named era, e.g. `{"@id": "isc:LowerDevonian"}`
 * **Description:** identifier for a named time ordinal era that is older bound of time interval, e.g. \'isc:LowerDevonian\'
 
 ### time:intervalFinishedBy
 
 * **Cardinality:** Choice-at least one of time:intervalFinishedBy, time:intervalStartedBy is required
-* **Content:** string (URI or CURIE of a named era, e.g. isc:LowerDevonian)
+* **Content:** [object reference](#object-reference) to a named era, e.g. `{"@id": "isc:LowerDevonian"}`
 * **Description:** identifier for a named time ordinal era that is younger bound of time interval, e.g. \'isc:LowerDevonian\'
 
 OR:
@@ -2174,7 +2121,7 @@ Provides information to request data through a web accessible service endpoint. 
 |-|-|-|
 |`@type`|**Required**, Repeatable|string.uri|
 |`schema:serviceType`|**Required**|string or [DefinedTerm](#defined-term)|
-|`schema:termsOfService`|**Required**|string or [LabeledLink](#labeled-link)|
+|`schema:termsOfService`|**Required**, Repeatable|array of string, [object reference](#object-reference) or [LabeledLink](#labeled-link), at least one|
 |`schema:potentialAction`|**Required**, Repeatable|[Action](#action)|
 |`schema:documentation`|Optional|string or [LabeledLink](#labeled-link)|
 
@@ -2192,8 +2139,8 @@ Provides information to request data through a web accessible service endpoint. 
 
 ### schema:termsOfService
 
-* **Cardinality:** Required
-* **Content:** string or [LabeledLink](#labeled-link)
+* **Cardinality:** Required, Repeatable
+* **Content:** array of string, [object reference](#object-reference) or [LabeledLink](#labeled-link), at least one
 * **Description:** Description of access privileges required to use the API, e.g. registration, licensing, payments. Note that access constraints applying to all distributions of the resource should be specified in the access constraints for the resource description as a whole.
 
 ### schema:documentation
