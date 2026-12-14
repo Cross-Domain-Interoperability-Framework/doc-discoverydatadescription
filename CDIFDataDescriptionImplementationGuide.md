@@ -665,7 +665,7 @@ The set of sentinel (missing / not-applicable / refusal / etc.) codes for an Ins
 |`cdif:takesValuesFrom`|Choice-at least one of cdif:recommendedDataType, cdif:takesValuesFrom is required|[cdif:EnumerationDomain](#cdifenumerationdomain) inline, or [object reference](#object-reference)|
 |`cdif:recommendedDataType`|Choice-at least one of cdif:recommendedDataType, cdif:takesValuesFrom is required; Repeatable|[xsdDataType](#xsddatatype)|
 |`@id`|Optional|string.uri|
-|`cdif:displayLabel`|Optional, Repeatable|array of string|
+|`cdif:displayLabel`|Optional, Repeatable|array of: string or language-tagged value (`@value` with `@language`)|
 
 ### @type
 
@@ -686,7 +686,7 @@ The set of sentinel (missing / not-applicable / refusal / etc.) codes for an Ins
 ### cdif:displayLabel
 
 * **Cardinality:** Optional, Repeatable
-* **Content:** array of string
+* **Content:** array of: string or language-tagged value (`@value` with `@language`)
 * **Description:** A human-readable display label for the object for use in user interfaces.
 
 ### cdif:recommendedDataType
@@ -751,7 +751,7 @@ The set of valid, meaningful values an InstanceVariable can take — distinct fr
 |`cdif:takesValuesFrom`|Choice-at least one of cdif:recommendedDataType, cdif:takesValuesFrom is required|[cdif:EnumerationDomain](#cdifenumerationdomain) inline, or [object reference](#object-reference)|
 |`cdif:recommendedDataType`|Choice-at least one of cdif:recommendedDataType, cdif:takesValuesFrom is required; Repeatable|[xsdDataType](#xsddatatype)|
 |`@id`|Optional|string.uri|
-|`cdif:displayLabel`|Optional, Repeatable|array of string|
+|`cdif:displayLabel`|Optional, Repeatable|array of: string or language-tagged value (`@value` with `@language`)|
 
 ### @type
 
@@ -773,7 +773,7 @@ The set of valid, meaningful values an InstanceVariable can take — distinct fr
 ### cdif:displayLabel
 
 * **Cardinality:** Optional, Repeatable
-* **Content:** array of string
+* **Content:** array of: string or language-tagged value (`@value` with `@language`)
 * **Description:** A human-readable display label for the object for use in user interfaces.
 
 ### cdif:recommendedDataType
@@ -805,7 +805,7 @@ A `schema:variableMeasured` item at the Data Description level is a CDIF profile
 |`cdif:platformType`|Optional|[cdifConceptOrTermOrString](#cdifconceptortermorstring): string, [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept|
 |`cdif:source`|Optional|[object reference](#object-reference) or string|
 |`cdif:hasIntendedDataType`|Optional|[xsdDataType](#xsddatatype), [DefinedTerm](#defined-term), or [skos:Concept](#cdifconceptorterm)|
-|`cdif:describedUnitOfMeasure`|Optional|[cdifConceptOrTerm](#cdifconceptorterm): [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept (no plain string; for a plain-string unit use `cdif:simpleUnitOfMeasure`)|
+|`cdif:describedUnitOfMeasure`|Optional|string, [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept|
 |`cdif:takesSentinelValuesFrom`|Optional, Repeatable|[cdif:SentinelValueDomain](#cdifsentinelvaluedomain) inline, or [object reference](#object-reference) (`@id` only)|
 |`cdif:takesSubstantiveValuesFrom`|Optional|[cdif:SubstantiveValueDomain](#cdifsubstantivevaluedomain) inline, or [object reference](#object-reference) (`@id` only)|
 
@@ -884,7 +884,7 @@ A `schema:variableMeasured` item at the Data Description level is a CDIF profile
 ### cdif:describedUnitOfMeasure
 
 * **Cardinality:** Optional
-* **Content:** [cdifConceptOrTerm](#cdifconceptorterm): [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept (no plain string; for a plain-string unit use `cdif:simpleUnitOfMeasure`)
+* **Content:** string, [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept
 * **Description:** The unit in which the data values are measured (kg, pound, euro), expressed as a value from a controlled system of entries (i.e., QDT). Supports the provision of an identifier for the entry in the authoritative source (a URI, etc.), and the specific vocabulary.
 
 ### cdif:takesSentinelValuesFrom
@@ -1307,8 +1307,8 @@ A quality measurement reported for the resource; an item of `dqv:hasQualityMeasu
 |property|cardinality|content|
 |-|-|-|
 |`@type`|**Required**, Repeatable|string.uri; the list must include 'dqv:QualityMeasurement'|
-|`dqv:isMeasurementOf`|**Required**|string, [object reference](#object-reference), or [DefinedTerm](#defined-term)|
-|`dqv:value`|**Required**|string, number or [DefinedTerm](#defined-term)|
+|`dqv:isMeasurementOf`|**Required**, Repeatable|array of: string, [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept|
+|`dqv:value`|**Required**|string, [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept|
 
 ### @type
 
@@ -1317,14 +1317,14 @@ A quality measurement reported for the resource; an item of `dqv:hasQualityMeasu
 
 ### dqv:isMeasurementOf
 
-* **Cardinality:** Required
-* **Content:** string, [object reference](#object-reference), or [DefinedTerm](#defined-term)
+* **Cardinality:** Required, Repeatable
+* **Content:** array of: string, [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept
 * **Description:** specifies the quality measure type whose value is specified in this QualityMeasurement
 
 ### dqv:value
 
 * **Cardinality:** Required
-* **Content:** string, number or [DefinedTerm](#defined-term)
+* **Content:** string, [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept
 * **Description:** specifies the value of the measure specified Use a `schema:DefinedTerm` for a result taken from a vocabulary.
 
 ## EntryPoint
@@ -1340,7 +1340,7 @@ Use to document the URL that is the target for invoking an action, or that is th
 |`schema:httpMethod`|Optional, Repeatable|string, one of GET, PUT, POST, PATCH, DELETE, COPY, HEAD, OPTIONS, PROPFIND|
 |`schema:contentType`|Optional, Repeatable|string, MIME Type|
 |`schema:description`|Optional|string|
-|`schema:encodingFormat`|Optional|string**,** MIME TYPE**|
+|`schema:encodingFormat`|Optional, Repeatable|array of string (MIME type)|
 |`schema:name`|Optional|string|
 |`schema:url`|Optional (recommended)|string.url|
 
@@ -1379,7 +1379,7 @@ Properties for the target of a [LinkRole](#linkrole):
 
 ### schema:encodingFormat
 
-* **Cardinality:** Optional
+* **Cardinality:** Optional, Repeatable
 * **Content:** string**,** MIME TYPE**
 * **Description:** MIME type / media type identifier for the representation of a linked object.
 
@@ -1590,7 +1590,7 @@ An organisation acting as an agent.
 |`schema:identifier`|Required if no name|string.uri or [PropertyValue-(identifier)](#propertyvalue-identifier)|
 |`@id`|Optional|string.uri|
 |`schema:additionalType`|Optional, Repeatable|string, [object reference](#object-reference), [DefinedTerm](#defined-term) or skos:Concept (an inline concept needs an `@id`); URI-shaped values must be `{"@id": "..."}` (see [URI-shape values](#uri-shape-values-in-propertyid-and-additionaltype))|
-|`schema:alternateName`|Optional|string|
+|`schema:alternateName`|Optional, Repeatable|array of string|
 |`schema:description`|Optional|string|
 |`schema:sameAs`|Optional, Repeatable|string, [object reference](#object-reference)|
 
@@ -1626,8 +1626,8 @@ An organisation acting as an agent.
 
 ### schema:alternateName
 
-* **Cardinality:** Optional
-* **Content:** string
+* **Cardinality:** Optional, Repeatable
+* **Content:** array of string
 * **Description:** other labels by which the organisation might be known
 
 ### schema:description
@@ -1655,7 +1655,7 @@ Object representing a person.
 |`schema:identifier`|Required if no name|string.uri or [PropertyValue-(identifier)](#propertyvalue-identifier)|
 |`@id`|Optional|string.uri|
 |`schema:description`|Optional|string|
-|`schema:alternateName`|Optional|string|
+|`schema:alternateName`|Optional, Repeatable|array of string|
 |`schema:affiliation`|Optional|[Organization](#organization)|
 |`schema:contactPoint`|Optional|[ContactPoint](#contactpoint)|
 |`schema:sameAs`|Optional, Repeatable|string, [object reference](#object-reference)|
@@ -1692,8 +1692,8 @@ Object representing a person.
 
 ### schema:alternateName
 
-* **Cardinality:** Optional
-* **Content:** string
+* **Cardinality:** Optional, Repeatable
+* **Content:** array of string
 * **Description:** Other names by which the person is known.
 
 ### schema:affiliation
@@ -1728,7 +1728,7 @@ A named or geolocated place; the value of `spatialCoverage`. At least one of nam
 |`geosparql:hasGeometry`|Required if no name, identifier, or geo|[sf:SimpleFeature](#sfsimplefeature)|
 |`@type`|Optional, Repeatable|string:uri; the list must include "schema:Place"|
 |`schema:additionalType`|Optional, Repeatable|string or [DefinedTerm](#defined-term)|
-|`schema:alternateName`|Optional, Repeatable|string, [DefinedTerm](#defined-term)|
+|`schema:alternateName`|Optional, Repeatable|array of string|
 
 ### @type
 
@@ -1770,7 +1770,7 @@ CHOICE. At least one of the following four is required
 ### schema:alternateName
 
 * **Cardinality:** Optional, Repeatable
-* **Content:** string, [DefinedTerm](#defined-term)
+* **Content:** array of string
 * **Description:** multiple place names or [DefinedTerm](#defined-term)s that have a place name and URI for the location
 
 ## PropertyValue-(identifier)
@@ -1821,11 +1821,11 @@ The schema.org base properties of a `variableMeasured` item.
 |`schema:name`|**Required**|string|
 |`@id`|Optional|string.uri|
 |`schema:description`|Optional|string|
-|`schema:alternateName`|Optional, Repeatable|string|
+|`schema:alternateName`|Optional, Repeatable|array of string|
 |`schema:measurementTechnique`|Optional|string, [object reference](#object-reference), or [DefinedTerm](#defined-term)|
 |`schema:propertyID`|Optional, Repeatable|string, [object reference](#object-reference), or [DefinedTerm](#defined-term)|
 |`schema:unitText`|Optional|string|
-|`schema:unitCode`|Optional|string, [object reference](#object-reference), or [DefinedTerm](#defined-term)|
+|`schema:unitCode`|Optional|string or [DefinedTerm](#defined-term)|
 |`schema:minValue`|Optional|number|
 |`schema:maxValue`|Optional|number|
 |`schema:url`|Optional|string or [LabeledLink](#labeled-link)|
@@ -1855,7 +1855,7 @@ The schema.org base properties of a `variableMeasured` item.
 ### schema:alternateName
 
 * **Cardinality:** Optional, Repeatable
-* **Content:** string
+* **Content:** array of string
 * **Description:** human intelligible name for variable that conveys semantics
 
 ### schema:measurementTechnique
@@ -1879,7 +1879,7 @@ The schema.org base properties of a `variableMeasured` item.
 ### schema:unitCode
 
 * **Cardinality:** Optional
-* **Content:** string, [object reference](#object-reference), or [DefinedTerm](#defined-term)
+* **Content:** string or [DefinedTerm](#defined-term)
 * **Description:** URI or code identifying the unit of measure
 
 ### schema:minValue
@@ -1975,7 +1975,7 @@ A checksum of a downloadable file; the value of `spdx:checksum`.
 |property|cardinality|content|
 |-|-|-|
 |`@type`|**Required**, Repeatable|string.uri; the list must include 'spdx:Checksum'|
-|`spdx:algorithm`|**Required**|string|
+|`spdx:algorithm`|**Required**|string, [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept|
 |`spdx:checksumValue`|**Required**|string of hexadecimal digits|
 
 ### @type
@@ -1986,7 +1986,7 @@ A checksum of a downloadable file; the value of `spdx:checksum`.
 ### spdx:algorithm
 
 * **Cardinality:** Required
-* **Content:** string
+* **Content:** string, [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept
 * **Description:** Name or identifier for the algorithm used to calculate the checksum.
 
 ### spdx: checksumValue
@@ -2120,7 +2120,7 @@ Provides information to request data through a web accessible service endpoint. 
 |property|cardinality|content|
 |-|-|-|
 |`@type`|**Required**, Repeatable|string.uri|
-|`schema:serviceType`|**Required**|string or [DefinedTerm](#defined-term)|
+|`schema:serviceType`|**Required**, Repeatable|array of: string, [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept|
 |`schema:termsOfService`|**Required**, Repeatable|array of string, [object reference](#object-reference) or [LabeledLink](#labeled-link), at least one|
 |`schema:potentialAction`|**Required**, Repeatable|[Action](#action)|
 |`schema:documentation`|Optional|string or [LabeledLink](#labeled-link)|
@@ -2133,8 +2133,8 @@ Provides information to request data through a web accessible service endpoint. 
 
 ### schema:serviceType
 
-* **Cardinality:** Required
-* **Content:** string or [DefinedTerm](#defined-term)
+* **Cardinality:** Required, Repeatable
+* **Content:** array of: string, [object reference](#object-reference), [DefinedTerm](#defined-term), or skos:Concept
 * **Description:** Specify the kind of service. Ideally this should be a resolvable identifier. Currently there is no widely adopted registry for serviceType identifiers. Services might be defined at different levels of granularity, and classifications might focus on function, data formats, thematic content, security, or other aspects of the service definition. For interoperability, there must be an external arrangement between data providers and consumers on the strings that will be used to specify service types.
 
 ### schema:termsOfService

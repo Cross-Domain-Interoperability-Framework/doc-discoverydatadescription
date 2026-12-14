@@ -59,7 +59,7 @@
         "@type": [
           "schema:EntryPoint"
         ],
-        "schema:encodingFormat": "text/html",
+        "schema:encodingFormat": ["text/html"],
         "schema:name": "Johnson et al. (2024) Petrogenesis of Cascadia arc magmas",
         "schema:url": "https://doi.org/10.1029/2024JB028456"
       }
@@ -73,7 +73,7 @@
         "@type": [
           "schema:EntryPoint"
         ],
-        "schema:encodingFormat": "application/json",
+        "schema:encodingFormat": ["application/json"],
         "schema:name": "GEOROC Cascadia volcanic rock compilation",
         "schema:url": "https://georoc.eu/georoc/new-start.asp?loc=Cascadia"
       }
@@ -204,7 +204,7 @@
       {"@id": "schema:ResearchOrganization"}
     ],
     "schema:name": "University of Arizona",
-    "schema:alternateName": "UAz",
+    "schema:alternateName": ["UAz"],
     "schema:description": "University in Tucson, Arizona",
     "schema:identifier": {
       "@type": [
@@ -394,7 +394,7 @@
       "@type": [
         "schema:WebAPI"
       ],
-      "schema:serviceType": {
+      "schema:serviceType": [{
         "@type": [
           "schema:DefinedTerm"
         ],
@@ -409,7 +409,7 @@
         },
         "schema:inDefinedTermSet": "https://www.ogc.org/standards",
         "schema:termCode": "ogcapi-features"
-      },
+      }],
       "schema:termsOfService": "Open access, no authentication required",
       "schema:documentation": {
         "@type": [

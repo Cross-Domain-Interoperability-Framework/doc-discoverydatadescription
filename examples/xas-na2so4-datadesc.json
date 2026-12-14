@@ -155,8 +155,7 @@
       "cdif:usesConcept": [
         "xas:Monochromator_Energy"
       ],
-      "cdif:name": "energy",
-      "cdif:displayLabel": "monochromator energy"
+      "cdif:displayLabel": ["monochromator energy"]
     },
     {
       "@id": "xas:incidentIntensityVariable",
@@ -183,8 +182,7 @@
       "cdif:usesConcept": [
         "xas:Incident_Intensity"
       ],
-      "cdif:name": "i0",
-      "cdif:displayLabel": "monitor intensity"
+      "cdif:displayLabel": ["monitor intensity"]
     },
     {
       "@id": "xas:transmittedIntensityVariable",
@@ -211,8 +209,7 @@
       "cdif:usesConcept": [
         "xas:Transmitted_Intensity"
       ],
-      "cdif:name": "itrans",
-      "cdif:displayLabel": "transmission intensity"
+      "cdif:displayLabel": ["transmission intensity"]
     }
   ],
   "schema:subjectOf": {

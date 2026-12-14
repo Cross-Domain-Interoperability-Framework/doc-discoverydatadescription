@@ -108,7 +108,7 @@
         ],
         "schema:name": "Station metadata sheet (USW00003103)",
         "schema:url": "https://www.ncei.noaa.gov/access/homr/file/USW00003103.station.html",
-        "schema:encodingFormat": "text/html"
+        "schema:encodingFormat": ["text/html"]
       }
     }
   ],
@@ -298,9 +298,9 @@
         "dqv:QualityMeasurement"
       ],
       "@id": "ex:qm/completeness-2024",
-      "dqv:isMeasurementOf": {
+      "dqv:isMeasurementOf": [{
         "@id": "ex:metric/temporalCompleteness"
-      },
+      }],
       "dqv:value": "0.998",
       "schema:description": "Fraction of expected daily observations present in 2024."
     }
@@ -343,7 +343,7 @@
           "cdif:physicalDataType": "date",
           "cdif:length": 10,
           "cdif:isRequired": true,
-          "cdif:displayLabel": "Observation date",
+          "cdif:displayLabel": ["Observation date"],
           "cdif:formatsInstanceVariable": {
             "@id": "ex:var/observationDate"
           }
@@ -363,7 +363,7 @@
           "cdif:defaultValue": "",
           "cdif:nullSequence": "NA",
           "cdif:isRequired": true,
-          "cdif:displayLabel": "Daily mean temperature (degC)",
+          "cdif:displayLabel": ["Daily mean temperature (degC)"],
           "cdif:formatsInstanceVariable": {
             "@id": "ex:var/dailyMeanTemperature"
           }
