@@ -619,35 +619,33 @@
                 "cdif:isWeighted": false,
                 "cdif:typeOfNumericValue": "decimal"
               }
+            ]
+          },
+          {
+            "@id": "ex:catstat/tavg-byMonth-jan",
+            "@type": [
+              "cdi:CategoryStatistics"
             ],
-            "cdif:hasCategoryStatistics": [
+            "cdif:for": {
+              "@type": [
+                "schema:DefinedTerm"
+              ],
+              "schema:name": "January",
+              "schema:description": "Observations in calendar month January."
+            },
+            "cdif:typeOfStatistic": {
+              "@type": [
+                "schema:DefinedTerm"
+              ],
+              "schema:name": "Mean",
+              "schema:termCode": "mean"
+            },
+            "cdif:statistic": [
               {
-                "@id": "ex:catstat/tavg-byMonth-jan",
-                "@type": [
-                  "cdi:CategoryStatistics"
-                ],
-                "cdif:for": {
-                  "@type": [
-                    "schema:DefinedTerm"
-                  ],
-                  "schema:name": "January",
-                  "schema:description": "Observations in calendar month January."
-                },
-                "cdif:typeOfStatistic": {
-                  "@type": [
-                    "schema:DefinedTerm"
-                  ],
-                  "schema:name": "Mean",
-                  "schema:termCode": "mean"
-                },
-                "cdif:statistic": [
-                  {
-                    "cdif:computationBase": "ValidOnly",
-                    "cdif:content": -3.2,
-                    "cdif:isWeighted": false,
-                    "cdif:typeOfNumericValue": "decimal"
-                  }
-                ]
+                "cdif:computationBase": "ValidOnly",
+                "cdif:content": -3.2,
+                "cdif:isWeighted": false,
+                "cdif:typeOfNumericValue": "decimal"
               }
             ]
           },
