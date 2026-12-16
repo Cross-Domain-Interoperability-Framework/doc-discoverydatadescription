@@ -163,6 +163,9 @@
       },
       "cdif:hasPhysicalMapping": [
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 0,
           "schema:name": "Country",
           "cdif:physicalDataType": "xsd:string",
@@ -171,6 +174,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 1,
           "schema:name": "Year",
           "cdif:physicalDataType": "xsd:decimal",
@@ -179,6 +185,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 2,
           "schema:name": "Temperature (°C)",
           "cdif:physicalDataType": "xsd:decimal",
@@ -187,6 +196,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 3,
           "schema:name": "Precipitation (mm)",
           "cdif:physicalDataType": "xsd:decimal",
@@ -195,6 +207,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 4,
           "schema:name": "Zoonotic Cases",
           "cdif:physicalDataType": "xsd:decimal",
@@ -203,6 +218,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 5,
           "schema:name": "Population Density (per km^2)",
           "cdif:physicalDataType": "xsd:decimal",
@@ -211,6 +229,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 6,
           "schema:name": "Urbanization Rate (%)",
           "cdif:physicalDataType": "xsd:decimal",

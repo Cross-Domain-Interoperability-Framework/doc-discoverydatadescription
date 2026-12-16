@@ -1037,6 +1037,9 @@
       },
       "cdif:hasPhysicalMapping": [
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 0,
           "schema:name": "iso3n",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1045,6 +1048,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 1,
           "schema:name": "ccode",
           "cdif:physicalDataType": "xsd:string",
@@ -1053,6 +1059,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 2,
           "schema:name": "year",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1061,6 +1070,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 3,
           "schema:name": "cash_ipolate",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1069,6 +1081,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 4,
           "schema:name": "wage_ctrlstr_ipolate",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1077,6 +1092,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 5,
           "schema:name": "wage_cashier_ipolate",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1085,6 +1103,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 6,
           "schema:name": "wage_cashier_usd",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1093,6 +1114,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 7,
           "schema:name": "gdp_retail_propn",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1101,6 +1125,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 8,
           "schema:name": "tax",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1109,6 +1136,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 9,
           "schema:name": "gdp_pc",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1117,6 +1147,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 10,
           "schema:name": "popn_mm",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1152,6 +1185,9 @@
       },
       "cdif:hasPhysicalMapping": [
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 0,
           "schema:name": "id",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1160,6 +1196,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 1,
           "schema:name": "session",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1168,6 +1207,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 2,
           "schema:name": "total_excess",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1176,6 +1218,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 3,
           "schema:name": "correct_ans",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1184,6 +1229,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 4,
           "schema:name": "total_ans",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1192,6 +1240,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 5,
           "schema:name": "rmssd",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1200,6 +1251,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 6,
           "schema:name": "rmssd_base",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1208,6 +1262,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 7,
           "schema:name": "rmssd_1",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1216,6 +1273,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 8,
           "schema:name": "rmssd_2",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1224,6 +1284,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 9,
           "schema:name": "rmssd_3",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1232,6 +1295,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 10,
           "schema:name": "rmssd_math",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1240,6 +1306,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 11,
           "schema:name": "math",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1248,6 +1317,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 12,
           "schema:name": "confidence",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1256,6 +1328,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 13,
           "schema:name": "risk",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1264,6 +1339,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 14,
           "schema:name": "male",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1272,6 +1350,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 15,
           "schema:name": "retail_exp",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1280,6 +1361,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 16,
           "schema:name": "retailexpmths",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1288,6 +1372,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 17,
           "schema:name": "extraversion",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1296,6 +1383,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 18,
           "schema:name": "agreeableness",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1304,6 +1394,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 19,
           "schema:name": "conscientiousness",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1312,6 +1405,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 20,
           "schema:name": "neuroticism",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1320,6 +1416,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 21,
           "schema:name": "openness",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1328,6 +1427,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 22,
           "schema:name": "cash",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1336,6 +1438,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 23,
           "schema:name": "rmssd_delta",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1344,6 +1449,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 24,
           "schema:name": "age",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1379,6 +1487,9 @@
       },
       "cdif:hasPhysicalMapping": [
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 0,
           "schema:name": "cashier",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1387,6 +1498,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 1,
           "schema:name": "relwage",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1395,6 +1509,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 2,
           "schema:name": "choice",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1403,6 +1520,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 3,
           "schema:name": "risk",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1411,6 +1531,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 4,
           "schema:name": "passion",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1419,6 +1542,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 5,
           "schema:name": "stress",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1427,6 +1553,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 6,
           "schema:name": "satisfy",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1435,6 +1564,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 7,
           "schema:name": "attitude",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1443,6 +1575,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 8,
           "schema:name": "foreign",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1451,6 +1586,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 9,
           "schema:name": "tenure",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1459,6 +1597,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 10,
           "schema:name": "tenure_ln",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1467,6 +1608,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 11,
           "schema:name": "age",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1475,6 +1619,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 12,
           "schema:name": "age_ln",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1483,6 +1630,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 13,
           "schema:name": "eduyr",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1491,6 +1641,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 14,
           "schema:name": "eduyr_ln",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1499,6 +1652,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 15,
           "schema:name": "bmi",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1507,6 +1663,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 16,
           "schema:name": "exper",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1515,6 +1674,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 17,
           "schema:name": "exper_ln",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1523,6 +1685,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 18,
           "schema:name": "selfpay",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1531,6 +1696,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 19,
           "schema:name": "edulv",
           "cdif:physicalDataType": "xsd:string",
@@ -1539,6 +1707,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 20,
           "schema:name": "jobstart",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1547,6 +1718,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 21,
           "schema:name": "cashierstart",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1555,6 +1729,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 22,
           "schema:name": "selfpaystart",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1563,6 +1740,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 23,
           "schema:name": "mode_pref",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1571,6 +1751,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 24,
           "schema:name": "risk1",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1579,6 +1762,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 25,
           "schema:name": "risk2",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1587,6 +1773,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 26,
           "schema:name": "risk3",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1595,6 +1784,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 27,
           "schema:name": "wage_premium",
           "cdif:physicalDataType": "xsd:string",
@@ -1603,6 +1795,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 28,
           "schema:name": "reason_card",
           "cdif:physicalDataType": "xsd:string",
@@ -1611,6 +1806,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 29,
           "schema:name": "store",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1619,6 +1817,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 30,
           "schema:name": "local",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1627,6 +1828,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 31,
           "schema:name": "viet",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1635,6 +1839,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 32,
           "schema:name": "prc",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1643,6 +1850,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 33,
           "schema:name": "mal",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1651,6 +1861,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 34,
           "schema:name": "inconsistent",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1659,6 +1872,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 35,
           "schema:name": "risk2aversion",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1667,6 +1883,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 36,
           "schema:name": "risk3aversion",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1675,6 +1894,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 37,
           "schema:name": "riskaversion",
           "cdif:physicalDataType": "xsd:decimal",
@@ -1683,6 +1905,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 38,
           "schema:name": "risk_miss",
           "cdif:physicalDataType": "xsd:decimal",

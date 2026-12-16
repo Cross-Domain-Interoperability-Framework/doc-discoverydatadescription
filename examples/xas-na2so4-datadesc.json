@@ -69,6 +69,9 @@
       "cdifq:nColumns": 3,
       "cdif:hasPhysicalMapping": [
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 0,
           "schema:name": "energy",
           "cdif:physicalDataType": "xsd:decimal",
@@ -77,6 +80,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 1,
           "schema:name": "itrans",
           "cdif:physicalDataType": "xsd:decimal",
@@ -85,6 +91,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 2,
           "schema:name": "i0",
           "cdif:physicalDataType": "xsd:decimal",

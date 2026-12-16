@@ -328,6 +328,9 @@
       "cdifq:nColumns": 2,
       "cdif:hasPhysicalMapping": [
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 0,
           "schema:name": "SiO2_wt_pct",
           "cdif:physicalDataType": "xsd:decimal",
@@ -336,6 +339,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 1,
           "schema:name": "Al2O3_wt_pct",
           "cdif:physicalDataType": "xsd:decimal",
@@ -371,6 +377,9 @@
       },
       "cdif:hasPhysicalMapping": [
         {
+          "@type": [
+            "cdif:LocatorMapping"
+          ],
           "cdif:index": 0,
           "schema:name": "SiO2",
           "cdif:physicalDataType": "xsd:decimal",
@@ -380,6 +389,9 @@
           }
         },
         {
+          "@type": [
+            "cdif:LocatorMapping"
+          ],
           "cdif:index": 1,
           "schema:name": "Al2O3",
           "cdif:physicalDataType": "xsd:decimal",

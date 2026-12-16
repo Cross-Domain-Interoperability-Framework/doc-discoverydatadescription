@@ -57,120 +57,180 @@
       ],
       "cdif:hasPhysicalMapping": [
         {
+          "@type": [
+            "cdif:PhysicalMapping"
+          ],
           "cdi:formats_InstanceVariable": {
             "@id": "ex:var-ResultIdentifier"
           },
           "cdi:index": 0
         },
         {
+          "@type": [
+            "cdif:PhysicalMapping"
+          ],
           "cdi:formats_InstanceVariable": {
             "@id": "ex:var-ResultMeasureValue"
           },
           "cdi:index": 1
         },
         {
+          "@type": [
+            "cdif:PhysicalMapping"
+          ],
           "cdi:formats_InstanceVariable": {
             "@id": "ex:var-UOM"
           },
           "cdi:index": 2
         },
         {
+          "@type": [
+            "cdif:PhysicalMapping"
+          ],
           "cdi:formats_InstanceVariable": {
             "@id": "ex:var-Characteristic"
           },
           "cdi:index": 3
         },
         {
+          "@type": [
+            "cdif:PhysicalMapping"
+          ],
           "cdi:formats_InstanceVariable": {
             "@id": "ex:var-CharacteristicURI"
           },
           "cdi:index": 4
         },
         {
+          "@type": [
+            "cdif:PhysicalMapping"
+          ],
           "cdi:formats_InstanceVariable": {
             "@id": "ex:var-ActivityIdentifier"
           },
           "cdi:index": 5
         },
         {
+          "@type": [
+            "cdif:PhysicalMapping"
+          ],
           "cdi:formats_InstanceVariable": {
             "@id": "ex:var-ActivityDateTime"
           },
           "cdi:index": 6
         },
         {
+          "@type": [
+            "cdif:PhysicalMapping"
+          ],
           "cdi:formats_InstanceVariable": {
             "@id": "ex:var-ProjectName"
           },
           "cdi:index": 7
         },
         {
+          "@type": [
+            "cdif:PhysicalMapping"
+          ],
           "cdi:formats_InstanceVariable": {
             "@id": "ex:var-ActivityConductingOrganizationText"
           },
           "cdi:index": 8
         },
         {
+          "@type": [
+            "cdif:PhysicalMapping"
+          ],
           "cdi:formats_InstanceVariable": {
             "@id": "ex:var-MonitoringLocationIdentifier"
           },
           "cdi:index": 9
         },
         {
+          "@type": [
+            "cdif:PhysicalMapping"
+          ],
           "cdi:formats_InstanceVariable": {
             "@id": "ex:var-Latitude"
           },
           "cdi:index": 10
         },
         {
+          "@type": [
+            "cdif:PhysicalMapping"
+          ],
           "cdi:formats_InstanceVariable": {
             "@id": "ex:var-Longitude"
           },
           "cdi:index": 11
         },
         {
+          "@type": [
+            "cdif:PhysicalMapping"
+          ],
           "cdi:formats_InstanceVariable": {
             "@id": "ex:var-SampleCollectionMethod"
           },
           "cdi:index": 12
         },
         {
+          "@type": [
+            "cdif:PhysicalMapping"
+          ],
           "cdi:formats_InstanceVariable": {
             "@id": "ex:var-ResultSampleFractionText"
           },
           "cdi:index": 13
         },
         {
+          "@type": [
+            "cdif:PhysicalMapping"
+          ],
           "cdi:formats_InstanceVariable": {
             "@id": "ex:var-ResultValueTypeName"
           },
           "cdi:index": 14
         },
         {
+          "@type": [
+            "cdif:PhysicalMapping"
+          ],
           "cdi:formats_InstanceVariable": {
             "@id": "ex:var-ResultCommentText"
           },
           "cdi:index": 15
         },
         {
+          "@type": [
+            "cdif:PhysicalMapping"
+          ],
           "cdi:formats_InstanceVariable": {
             "@id": "ex:var-DepthMeasure"
           },
           "cdi:index": 16
         },
         {
+          "@type": [
+            "cdif:PhysicalMapping"
+          ],
           "cdi:formats_InstanceVariable": {
             "@id": "ex:var-ResultAnalyticalMethod"
           },
           "cdi:index": 17
         },
         {
+          "@type": [
+            "cdif:PhysicalMapping"
+          ],
           "cdi:formats_InstanceVariable": {
             "@id": "ex:var-MethodName"
           },
           "cdi:index": 18
         },
         {
+          "@type": [
+            "cdif:PhysicalMapping"
+          ],
           "cdi:formats_InstanceVariable": {
             "@id": "ex:var-LastUpdated"
           },

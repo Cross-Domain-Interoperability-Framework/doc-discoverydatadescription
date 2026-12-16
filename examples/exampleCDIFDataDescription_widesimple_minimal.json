@@ -31,36 +31,54 @@
       "cdif:isDelimited": true,
       "cdif:hasPhysicalMapping": [
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 0,
           "cdif:formatsInstanceVariable": {
             "@id": "ex:var-station"
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 1,
           "cdif:formatsInstanceVariable": {
             "@id": "ex:var-sample-date"
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 2,
           "cdif:formatsInstanceVariable": {
             "@id": "ex:var-ph"
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 3,
           "cdif:formatsInstanceVariable": {
             "@id": "ex:var-temperature"
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 4,
           "cdif:formatsInstanceVariable": {
             "@id": "ex:var-salinity"
           }
         },
         {
+          "@type": [
+            "cdif:TextMapping"
+          ],
           "cdif:index": 5,
           "cdif:formatsInstanceVariable": {
             "@id": "ex:var-oxygen"
